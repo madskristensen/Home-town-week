@@ -261,17 +261,11 @@
   heading_id: "annie-jr"
   when: "Fri Dec 11 through Sun Dec 20"
   blurbs:
-  - "A junior version of Annie for families, from Bellevue Youth Theatre. Tickets are $15, seats are reserved,\
-    \ and sales are final. The sensory-friendly show is Sat Dec 12 at 5:00 p.m. Other shows are Fri Dec\
-    \ 11 at 7:00 p.m., Sun Dec 13 at 2:00 p.m., Fri Dec 18 at 7:00 p.m., Sat Dec 19 at 2:00 and 7:00 p.m.,\
-    \ and Sun Dec 20 at 2:00 p.m."
+  - "A junior version of Annie for families, from Bellevue Youth Theatre, with a sensory-friendly show Sat Dec 12 at 5:00 p.m. Tickets were $15, and the theater now lists the whole run as sold out."
   links:
   - href: "https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre/bellevue-youth-theatre-productions"
     label: "Performances"
-  description: "A junior version of Annie for families, from Bellevue Youth Theatre. Tickets are $15,\
-    \ seats are reserved, and sales are final. The sensory-friendly show is Sat Dec 12 at 5:00 p.m. Other\
-    \ shows are Fri Dec 11 at 7:00 p.m., Sun Dec 13 at 2:00 p.m., Fri Dec 18 at 7:00 p.m., Sat Dec 19\
-    \ at 2:00 and 7:00 p.m., and Sun Dec 20 at 2:00 p.m."
+  description: "A junior version of Annie for families, from Bellevue Youth Theatre, with a sensory-friendly show Sat Dec 12 at 5:00 p.m. Tickets were $15, and the theater now lists the whole run as sold out."
   hub_blurb: "A junior version of Annie for families, from Bellevue Youth Theatre."
 - name: "Solstice Stroll"
   cost: "Free"
@@ -296,54 +290,6 @@
   description: "A free ranger walk for all ages on the shortest day of the year, with a warm drink. Register\
     \ each child and adult."
   hub_blurb: "A free ranger walk for all ages on the shortest day of the year, with a warm drink."
-- name: "KidsQuest Gingerbread Workshops"
-  cost: "$42"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "christmas"
-  start: "2026-11-28T10:00:00-08:00"
-  end: "2026-11-28T16:00:00-08:00"
-  place: "Hyatt Regency Bellevue, 900 Bellevue Way NE"
-  same_as: "https://www.kidsquestmuseum.org/programs/gingerbread-events/"
-  card: "kidsquest-gingerbread-workshops"
-  heading_id: "kidsquest-gingerbread-workshops"
-  heading_id: "kidsquest-gingerbread-workshops"
-  when: "Fri Nov 27 and Sat Nov 28 · sessions from 10:00 a.m."
-  blurbs:
-  - "KidsQuest's yearly family gingerbread build, with a candy buffet and all the supplies. $42 for one\
-    \ house, $12 per extra guest. A Nutcracker session with a ballet performance is Friday evening. Sessions\
-    \ sell out, so book ahead."
-  links:
-  - href: "https://www.kidsquestmuseum.org/programs/gingerbread-events/"
-    label: "Gingerbread Workshops"
-  description: "KidsQuest's yearly family gingerbread build, with a candy buffet and all the supplies.\
-    \ $42 for one house, $12 per extra guest. A Nutcracker session with a ballet performance is Friday\
-    \ evening. Sessions sell out, so book ahead."
-  hub_blurb: "The yearly KidsQuest family gingerbread house build."
-- name: "Turkey Waddle"
-  cost: "$35"
-  setting: "Outdoor"
-  signup: true
-  tags:
-  - "thanksgiving"
-  organizer: "Backpack Brigade"
-  start: "2026-11-28T08:30:00-08:00"
-  end: "2026-11-28T10:30:00-08:00"
-  place: "Crossroads Park, 16000 NE 10th St"
-  same_as: "https://secure.qgiv.com/for/turkeywaddle/event/turkeywaddle/"
-  card: "turkey-waddle"
-  heading_id: "turkey-waddle"
-  when: "Sat Nov 28 · 8:30 a.m."
-  blurbs:
-  - "A family walk around Crossroads Park with treat tents, face painting, and a kids dash, raising money\
-    \ for Backpack Brigade's weekend meals. $35 adults, $20 youth, under 2 free."
-  links:
-  - href: "https://secure.qgiv.com/for/turkeywaddle/event/turkeywaddle/"
-    label: "Turkey Waddle"
-  description: "A family walk around Crossroads Park with treat tents, face painting, and a kids dash,\
-    \ raising money for Backpack Brigade's weekend meals. $35 adults, $20 youth, under 2 free."
-  hub_blurb: "A family fundraiser walk with treats and a kids dash."
 - name: "Bellevue Downtown Ice Rink"
   cost: "$12"
   setting: "Outdoor"

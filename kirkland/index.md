@@ -5,5 +5,5 @@ city: kirkland
 state: wa
 hook_first: true
 description: Upcoming family events in Kirkland on the Eastside.
-hook: "The Christmas Ship stops at O.O. Denny Park Nov 28, the same day as WinterFest at Kirkland Urban. Elf Workshops start Nov 28 at The Village at Totem Lake, and Google Lights switch on Dec 4."
+hook: "Google Lights switch on Dec 4, the same night as the Kirkland Snowflake Ball. Elf Workshops are back at The Village at Totem Lake Dec 5, and the Christmas Ship stops at Juanita Beach Park Dec 12."
 ---

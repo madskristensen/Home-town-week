@@ -1,27 +1,32 @@
-# Home-page picks for Friday Nov 27 through Sunday Nov 29, 2026
-# (Thanksgiving weekend). The build skips a pick once it has ended.
+# Home-page picks. Sunday Nov 29, 2026 first (today), then Friday Dec 4
+# through Sunday Dec 6, 2026. The build skips a pick once it has ended,
+# so the Dec 4-6 picks take over on Monday.
 # Names match _data/{city}_events.yml.
-- city: bellevue
-  name: Snowflake Lane
-- city: kirkland
-  name: Christmas Ship at O.O. Denny Park
-- city: north-bend
-  name: North Pole Limited Santa Train
-- city: bellevue
-  name: Garden d'Lights
-- city: kirkland
-  name: WinterFest at Kirkland Urban
-- city: renton
-  name: Museum Tree Lighting
-- city: duvall
-  name: Novelty Hill Farm Christmas Tree Lighting
-- city: issaquah
-  name: Issaquah Reindeer Festival
-- city: bellevue
-  name: Robin Hood
 - city: issaquah
   name: Historically Hip Author Fair
-- city: snoqualmie
-  name: Snoqualmie Winter Lights
+- city: bellevue
+  name: Snowflake Lane
+- city: bellevue
+  name: Robin Hood
+- city: kirkland
+  name: Google Lights Lighting Night
 - city: redmond
-  name: Santa Photos at Redmond Town Center
+  name: Redmond Lights
+- city: bothell
+  name: Bothell Tree Lighting Festival
+- city: renton
+  name: Clam Lights
+- city: bellevue
+  name: Holiday Barn Lighting
+- city: woodinville
+  name: Winterfest Holiday Fair and Tree Lighting
+- city: north-bend
+  name: Holly Days Winter Festival and Tree Lighting
+- city: snoqualmie
+  name: Snoqualmie Tree Lighting
+- city: issaquah
+  name: Downtown Issaquah Menorah Lighting
+- city: mercer-island
+  name: The Nutcracker and the Mouse King
+- city: kenmore
+  name: Winterfest

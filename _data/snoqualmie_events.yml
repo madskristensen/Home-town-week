@@ -52,26 +52,6 @@
   description: "Lit trees along Snoqualmie Parkway in Snoqualmie Ridge. The city pairs this drive with\
     \ the downtown light walk, and it runs from Thanksgiving through New Year's."
   hub_blurb: "Lit trees along Snoqualmie Parkway in Snoqualmie Ridge."
-- name: "LEGO Builders"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Indoor"
-  tags:
-  - "free"
-  start: "2026-11-28T15:00:00-08:00"
-  end: "2026-11-28T16:30:00-08:00"
-  place: "Snoqualmie Library, 7824 Center Boulevard SE"
-  same_as: "https://kcls.bibliocommons.com/events/6ad02a599d27a000455108bb"
-  card: "lego-builders-nov-28"
-  heading_id: "lego-builders-nov-28"
-  when: "Sat Nov 28 · 3:00–4:30 p.m."
-  blurbs:
-  - "An open building session with LEGO and other construction toys. Stay the whole time or pop in. All ages. Free, no registration."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6ad02a599d27a000455108bb"
-    label: "LEGO Builders"
-  description: "An open building session with LEGO and other construction toys. Stay the whole time or pop in. All ages. Free, no registration."
-  hub_blurb: "Open LEGO building for all ages over Thanksgiving weekend."
 - name: "Yuletide Express Santa Train"
   cost: "$30"
   setting: "Outdoor"
@@ -87,19 +67,11 @@
   heading_id: "yuletide-express-santa-train"
   when: "Fri Dec 4 through Fri Dec 18"
   blurbs:
-  - "A Santa train for families from the Snoqualmie Depot, $30 for ages 2 and up, and no ticket under\
-    \ 2. The round trip past Snoqualmie Falls is about 40 minutes. Santa visits each family on board,\
-    \ and riders get a small gift and a peppermint. It runs Friday, Dec 4, Dec 11, and Dec 18. Tickets\
-    \ are on sale now. Buy ahead. Trains run rain or shine, and the museum does not refund tickets unless\
-    \ the train does not run."
+  - "A 40-minute Santa train for families from the Snoqualmie Depot up past Snoqualmie Falls, with Santa visiting each family on board. $30 for ages 2 and up, on Fridays Dec 4, 11 and 18. The museum now lists every date as fully booked."
   links:
   - href: "https://trainmuseum.org/upcoming-events/santa/"
     label: "Santa Train"
-  description: "A Santa train for families from the Snoqualmie Depot, $30 for ages 2 and up, and no ticket\
-    \ under 2. The round trip past Snoqualmie Falls is about 40 minutes. Santa visits each family on board,\
-    \ and riders get a small gift and a peppermint. It runs Friday, Dec 4, Dec 11, and Dec 18. Tickets\
-    \ are on sale now. Buy ahead. Trains run rain or shine, and the museum does not refund tickets unless\
-    \ the train does not run."
+  description: "A 40-minute Santa train for families from the Snoqualmie Depot up past Snoqualmie Falls, with Santa visiting each family on board. $30 for ages 2 and up, on Fridays Dec 4, 11 and 18. The museum now lists every date as fully booked."
   hub_blurb: "A Santa train for families from the Snoqualmie Depot, $30 for ages 2 and up, and no ticket\
     \ under 2."
 - name: "Snoqualmie Tree Lighting"

@@ -203,3 +203,23 @@
     label: Register
   description: IslandWood and King County host a free family morning making ornaments and winter decorations from recycled and forest materials. Best for ages 6 to 12 with an adult. Register ahead; space is limited.
   hub_blurb: A free family morning of recycled winter crafts at Brightwater.
+- name: "Reading with Rover at Woodinville Library"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  tags:
+  - "free"
+  start: "2026-12-09T15:30:00-08:00"
+  end: "2026-12-09T16:30:00-08:00"
+  place: "Woodinville Library, 17105 Avondale Road NE"
+  same_as: "https://kcls.bibliocommons.com/events/6938e8234be11d3d00d75129"
+  card: "woodinville-reading-with-rover-dec-9"
+  heading_id: "woodinville-reading-with-rover-dec-9"
+  when: "Wed Dec 9 · 3:30–4:30 p.m."
+  blurbs:
+  - "Kids ages 6 to 12 build reading confidence by reading aloud to a calm, certified therapy dog. Free, no registration, but space is limited."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6938e8234be11d3d00d75129"
+    label: "Reading with Rover"
+  description: "Kids ages 6 to 12 build reading confidence by reading aloud to a calm, certified therapy dog. Free, no registration, but space is limited."
+  hub_blurb: "Kids read aloud to a certified therapy dog."

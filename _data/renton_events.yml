@@ -147,35 +147,6 @@
     at shops, then a giant menorah lighting, fire truck gelt drop, and DJ at 4:15 p.m. Free with an advance
     RSVP.'
   hub_blurb: A giant menorah lighting and fire truck gelt drop at The Landing, 4:15 p.m.
-- name: Museum Tree Lighting
-  cost: Free
-  setting: Outdoor
-  tags:
-  - free
-  - tree-lighting
-  - christmas
-  start: '2026-11-28T17:00:00-08:00'
-  end: '2026-11-28T18:30:00-08:00'
-  place: Renton History Museum, 235 Mill Ave S
-  same_as: https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/2026-Museum-Tree-Lighting
-  card: renton-museum-tree-lighting-2026
-  heading_id: renton-museum-tree-lighting-2026
-  when: Sat Nov 28 · 5:00–6:30 p.m.
-  blurbs:
-  - Hot cocoa, ornament making, and the annual tree lighting outside the Renton History Museum downtown.
-    Free.
-  links:
-  - href: https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/2026-Museum-Tree-Lighting
-    label: Museum Tree Lighting
-  photo:
-    src: /assets/images/hubs/christmas/christmas-tree-lights.jpg
-    alt: A Christmas tree covered in blue and white lights at night.
-    credit: 'Photo: Hullian111, CC BY-SA 4.0'
-    source: https://commons.wikimedia.org/wiki/File:Kirk_Ella_%27Golden_Mile%27_Christmas_Lights_2023,_West_Ella_Christmas_Tree.jpg
-    license: CC BY-SA 4.0
-  description: Hot cocoa, ornament making, and the annual tree lighting outside the Renton History Museum
-    downtown. Free.
-  hub_blurb: Hot cocoa, ornament making, and a tree lighting at the Renton History Museum.
 - name: 'Battle of the Badges: Holiday Lights'
   cost: Free
   setting: Outdoor
@@ -233,34 +204,6 @@
     license: "organizer"
   description: "Free photos with Santa at the Renton Civic Theatre downtown on the first three Saturdays of December. Pets are welcome in the picture too."
   hub_blurb: "Free photos with Santa, pets welcome, at the Renton Civic Theatre."
-- name: "Small Business Saturday at Legacy Square"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Outdoor"
-  tags:
-  - "free"
-  - "christmas"
-  - "holiday-lights"
-  start: "2026-11-28T11:00:00-08:00"
-  end: "2026-11-28T18:00:00-08:00"
-  place: "Legacy Square, 510 S 3rd St, Renton"
-  same_as: "https://visitrenton.com/event/small-business-saturday/604/"
-  card: "renton-small-business-saturday-2026"
-  heading_id: "renton-small-business-saturday-2026"
-  when: "Sat Nov 28 · from 11:00 a.m."
-  blurbs:
-  - "Downtown Renton's shop-small day centers on Legacy Square, with court games, mini golf on Logan Avenue S, holiday lights, and a movie on the big screen. The first 200 visitors get a free tote of local deals."
-  links:
-  - href: "https://visitrenton.com/event/small-business-saturday/604/"
-    label: "Small Business Saturday"
-  photo:
-    src: "/assets/images/renton/small-business-saturday-2026.webp"
-    alt: "Small Business Saturday flyer for Renton with a tote bag."
-    credit: "Image: Visit Renton"
-    source: "https://visitrenton.com/event/small-business-saturday/604/"
-    license: "organizer"
-  description: "Downtown Renton's shop-small day centers on Legacy Square, with court games, mini golf on Logan Avenue S, holiday lights, and a movie on the big screen. The first 200 visitors get a free tote of local deals."
-  hub_blurb: "Mini golf, court games, holiday lights, and a big-screen movie downtown."
 - name: "Tuesday Crafternoon at Renton Library"
   cost: "Free"
   ages: "Kids"
