@@ -1,6 +1,7 @@
 ---
 layout: article
 title: Christmas tree farms near Bellevue and Redmond
+seo_title: "U-Cut Christmas Tree Farms Near Bellevue and Redmond (2026)"
 description: U-cut Christmas tree farms near the Eastside for 2026, from Redmond and Issaquah to Carnation, Duvall, Fall City, North Bend, and Maple Valley, with opening days, hours, and what each farm has besides trees.
 intro: U-cut and pre-cut Christmas tree farms in and near the Eastside, with the 2026 opening days each farm has posted on its own site so far.
 article_id: christmas-tree-farms
