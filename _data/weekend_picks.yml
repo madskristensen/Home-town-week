@@ -1,9 +1,6 @@
-# Home-page picks. Sunday Nov 29, 2026 first (today), then Friday Dec 4
-# through Sunday Dec 6, 2026. The build skips a pick once it has ended,
-# so the Dec 4-6 picks take over on Monday.
+# Home-page picks for Friday Dec 4 through Sunday Dec 6, 2026.
+# The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
-- city: issaquah
-  name: Historically Hip Author Fair
 - city: bellevue
   name: Snowflake Lane
 - city: bellevue
