@@ -46,12 +46,12 @@ places:
     credit: "Photo: Ronincmc, CC BY-SA 4.0"
     image_source: https://commons.wikimedia.org/wiki/File:Cougar_mountain_zoo_0236.JPG
   - name: Holiday Tree Lighting
-    blurb: A free tree lighting at Mercerdale Park on December 3, 2026. A time is not posted yet.
+    blurb: A free tree lighting at Mercerdale Park on December 3, 2026, with booths from 5 p.m. and performances from 5:30 p.m.
     place: Mercerdale Park
     city: Mercer Island
     city_id: mercer-island
     cost: Free
-    href: https://www.mercerisland.gov/parksrec/page/city-special-events
+    href: https://www.mercerisland.gov/Calendar.aspx?EID=1666
     external: true
     image: /assets/images/mercer-island/mercerdale.webp
     alt: The lawn and path at Mercerdale Park on Mercer Island, with downtown beyond the trees.
@@ -111,7 +111,7 @@ The free nights are mostly one-evening tree lightings. The visits that run for w
 
 ### Mercer Island and Snoqualmie
 
-Mercer Island lists a free [holiday tree lighting](https://www.mercerisland.gov/parksrec/page/city-special-events) at Mercerdale Park on December 3, 2026. A time is not posted. Check the 2026 schedule.
+Mercer Island lists a free [holiday tree lighting](https://www.mercerisland.gov/Calendar.aspx?EID=1666) at Mercerdale Park on December 3, 2026. Booths open at 5 p.m. and performances start at 5:30 p.m.
 
 Snoqualmie lists a free [tree lighting](https://www.snoqualmiewa.gov/927/Snoqualmie-Winter-Lights) at the Railroad Park gazebo on Saturday, December 5, 2026. A time is not posted. Kids can drop a wish list in the Santa letter box during the winter lights walk. Check the 2026 schedule for the lighting time.
 
