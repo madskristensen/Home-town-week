@@ -816,11 +816,11 @@
   tagline: "An island city in Lake Washington."
   sources:
     - name: "City of Mercer Island calendar"
-      url: "https://www.mercerisland.gov/calendar"
+      url: "https://www.mercerisland.gov/calendar.aspx?CID=14"
       type: city_hall
       format: ical
-      feed_url: "https://www.mercerisland.gov/calendar/ical/%2A/calendar.ics"
-      notes: "City parks, Luther Burbank, and community events."
+      feed_url: "https://www.mercerisland.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
+      notes: "City parks, Luther Burbank, and community events. The city moved to CivicPlus in late 2026; the old /calendar/ical and /parksrec/page/ URLs now 404. Event pages are Calendar.aspx?EID=N (the iCal UID)."
     - name: "Mercer Island Farmers Market"
       url: "https://www.mifarmersmarket.org/"
       type: market
@@ -844,9 +844,11 @@
       type: theater
       notes: "Youth theater at 4400 86th Ave SE. Public shows include The Queen in the Cave, It's a Wonderful Life, Nutcracker and the Mouse King, MacBeth, Urinetown, James and the Giant Peach Jr., and Chaos Theory performances. Skip weekday school shows, rehearsals, and camps."
     - name: "Mercer Island Parks special events"
-      url: "https://www.mercerisland.gov/parksrec/page/city-special-events"
+      url: "https://www.mercerisland.gov/calendar.aspx?CID=26"
       type: parks
-      notes: "Parks family events. Town Center trick-or-treat is Friday, October 30, 2026, 4:00 to 6:00 p.m."
+      format: ical
+      feed_url: "https://www.mercerisland.gov/common/modules/iCalendar/iCalendar.aspx?catID=26&feed=calendar"
+      notes: "Parks family events (CivicPlus Parks & Recreation calendar). Town Center trick-or-treat is Friday, October 30, 2026, 4:00 to 6:00 p.m."
     - name: "AllEvents Mercer Island"
       url: "https://allevents.in/mercer-island"
       type: allevents

@@ -973,3 +973,24 @@
     label: "Teen Art Circle"
   description: "A monthly art hangout for middle and high schoolers, with a set project or room to work on your own drawing, writing, knitting, or bracelets. Free, just drop in."
   hub_blurb: "A monthly drop-in art hangout for teens at the library."
+- name: "Chocolate Dipping 101 for Teens at Newport Way Library"
+  cost: "Free"
+  ages: "Teens"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "free"
+  start: "2026-12-23T14:00:00-08:00"
+  end: "2026-12-23T15:00:00-08:00"
+  place: "Newport Way Library, 14250 SE Newport Way"
+  same_as: "https://kcls.bibliocommons.com/events/6afcbc6f899b610033145089"
+  card: "chocolate-dipping-teens-newport-way"
+  heading_id: "chocolate-dipping-teens-newport-way"
+  when: "Wed Dec 23 · 2:00–3:00 p.m."
+  blurbs:
+  - "A winter break treat for teens 11 to 18: a chocolatier shares the story of cacao, then everyone dips treats and takes a box home. Free, 20 seats, tickets at the desk from 1:45."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6afcbc6f899b610033145089"
+    label: "Chocolate Dipping 101"
+  description: "A winter break treat for teens 11 to 18: a chocolatier shares the story of cacao, then everyone dips treats and takes a box home. Free, 20 seats, tickets at the desk from 1:45."
+  hub_blurb: "Free chocolate dipping for teens 11 to 18 at Newport Way Library."

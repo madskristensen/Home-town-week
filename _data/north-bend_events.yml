@@ -188,3 +188,23 @@
     label: "Teen Maker Thursday"
   description: "An after-school maker hangout for ages 11 to 18, with art, science, and tech projects to pick from or your own work to bring. Free, and teens can arrive and leave when they like."
   hub_blurb: "A free after-school art and tech hangout for teens."
+- name: "Early Release Friday Teen Hangout"
+  cost: "Free"
+  ages: "Teens"
+  setting: "Indoor"
+  tags:
+  - "free"
+  start: "2027-01-08T13:00:00-08:00"
+  end: "2027-01-08T15:00:00-08:00"
+  place: "North Bend Library, 115 E 4th St"
+  same_as: "https://kcls.bibliocommons.com/events/6b0b9e9514ad16002cb6f46f"
+  card: "early-release-teen-hangout-north-bend-jan-8"
+  heading_id: "early-release-teen-hangout-north-bend-jan-8"
+  when: "Fri Jan 8 · 1:00–3:00 p.m."
+  blurbs:
+  - "A drop-in hangout for teens after early release, with bracelet making, art, board games, Nintendo Switch and free snacks from the Friends of the library. Free."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b0b9e9514ad16002cb6f46f"
+    label: "Early Release Friday: Teen Hangout"
+  description: "A drop-in hangout for teens after early release, with bracelet making, art, board games, Nintendo Switch and free snacks from the Friends of the library. Free."
+  hub_blurb: "Early release drop-in hangout for teens at the library."
