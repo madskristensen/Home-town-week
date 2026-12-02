@@ -424,6 +424,22 @@
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
   source_label: "YMCA page"
   last_verified: "2026-10-03"
+- id: code-ninjas-sammamish
+  name: Code Ninjas Sammamish
+  town: sammamish
+  type: stem
+  age_groups: [preschool, kids, tweens, teens]
+  age_label: "Ages 5 to 14+"
+  day_label: "Half day or full day"
+  full_day: true
+  location: "Pine Lake Village, 3056 Issaquah Pine Lake Road SE, Sammamish"
+  lat: 47.581861
+  lng: -122.032992
+  weeks: "The center listed ten weeks, June 21 to August 25, 2027. Those weeks are not on the camp calendar yet."
+  hint: "Morning and afternoon sessions can be paired for a full day. Themes include Minecraft, robotics, AI, 3D printing, game development, digital art, and web and mobile apps."
+  source: "https://www.codeninjas.com/wa-sammamish/camps"
+  source_label: "Camp page"
+  last_verified: "2026-12-02"
 - id: ymca-outdoor
   name: YMCA Outdoor Day Camp at Camp Terry
   town: preston
