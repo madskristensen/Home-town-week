@@ -208,3 +208,22 @@
     label: "Early Release Friday: Teen Hangout"
   description: "A drop-in hangout for teens after early release, with bracelet making, art, board games, Nintendo Switch and free snacks from the Friends of the library. Free."
   hub_blurb: "Early release drop-in hangout for teens at the library."
+- name: "Willy Wonka and the Chocolate Factory at North Bend Theatre"
+  cost: "$5"
+  setting: "Indoor"
+  tags:
+  - "movie"
+  start: "2026-12-10T18:30:00-08:00"
+  end: "2026-12-10T20:10:00-08:00"
+  place: "North Bend Theatre, 125 Bendigo Blvd N"
+  same_as: "https://tix.northbendtheatre.com/event/willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating--cooling"
+  card: "willy-wonka-north-bend-dec-10"
+  heading_id: "willy-wonka-north-bend-dec-10"
+  when: "Thu Dec 10 · 6:30 p.m."
+  blurbs:
+  - "A sponsored $5 screening of the 1971 Willy Wonka (rated G) at the historic North Bend Theatre. A sweet pick for a family movie night, with open seating."
+  links:
+  - href: "https://tix.northbendtheatre.com/event/willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating--cooling"
+    label: "Willy Wonka tickets"
+  description: "A sponsored $5 screening of the 1971 Willy Wonka (rated G) at the historic North Bend Theatre. A sweet pick for a family movie night, with open seating."
+  hub_blurb: "A $5 family screening of the 1971 Willy Wonka."

@@ -5,5 +5,5 @@ city: carnation
 state: wa
 hook_first: true
 description: Upcoming family events in Carnation on the Eastside.
-hook: "Stealth Robotics STEM night is Dec 1 at the library, kids can decorate felt cookies Dec 4, and the Holiday Market is Dec 12."
+hook: "Kids can decorate felt cookies at the library Dec 4 and make needle felted animals Dec 8. The Carnation Farms Holiday Market is Dec 12."
 ---
