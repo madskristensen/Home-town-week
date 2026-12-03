@@ -920,3 +920,27 @@
     label: "Chocolate Dipping 101"
   description: "A winter break treat for teens 11 to 18: a chocolatier shares the story of cacao, then everyone dips treats and takes a box home. Free, 20 seats, tickets at the desk from 1:45."
   hub_blurb: "Free chocolate dipping for teens 11 to 18 at Newport Way Library."
+- name: "SparkED Community Showcase"
+  cost: "Free"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "free"
+  - "nature"
+  - "books"
+  organizer: "SparkED Education Services"
+  organizer_url: "https://sparked-education.vercel.app/"
+  start: "2026-12-12T09:45:00-08:00"
+  end: "2026-12-12T13:00:00-08:00"
+  place: "Bellevue Botanical Garden Education Center, 12001 Main St"
+  same_as: "https://sparked-education.vercel.app/showcase-2026.html"
+  card: "sparked-community-showcase-2026"
+  heading_id: "sparked-community-showcase-2026"
+  when: "Sat Dec 12 · 9:45 a.m.–1:00 p.m."
+  blurbs:
+  - "A free morning from a local nonprofit where young authors share their books, kids do nature crafts and games in the garden, and parents can join a panel. Snacks and a light lunch are provided. Register ahead."
+  links:
+  - href: "https://sparked-education.vercel.app/showcase-2026.html"
+    label: "Community Showcase"
+  description: "A free morning from a local nonprofit where young authors share their books, kids do nature crafts and games in the garden, and parents can join a panel. Snacks and a light lunch are provided. Register ahead."
+  hub_blurb: "Young authors, nature crafts, and a light lunch at the Botanical Garden, free with registration."

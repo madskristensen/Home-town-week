@@ -612,3 +612,25 @@
     label: "Beading Crafts for Kids"
   description: "A winter break bead session where kids 3 and up design simple jewelry or a beaded creation to take home. Materials provided, free, no registration."
   hub_blurb: "Kids 3 and up make beaded jewelry to take home."
+- name: "Excerpts from The Nutcracker by Island Youth Ballet"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "christmas"
+  - "holiday-show"
+  organizer: "Island Youth Ballet"
+  organizer_url: "https://www.childrensdance.org/"
+  start: "2026-12-11T19:00:00-08:00"
+  end: "2026-12-13T18:30:00-08:00"
+  place: "Mercer Island High School Performing Arts Center, 9100 SE 42nd St"
+  same_as: "https://www.childrensdance.org/nutcracker"
+  card: "island-youth-ballet-nutcracker-2026"
+  heading_id: "island-youth-ballet-nutcracker-2026"
+  when: "Fri Dec 11 through Sun Dec 13 · Fri 7:00 p.m., Sat 5:00 p.m., Sun 1:00 and 5:00 p.m."
+  blurbs:
+  - "Island Youth Ballet's students dance highlights from The Nutcracker in a short holiday show for all ages, now in its 22nd year. Two casts alternate, and tickets are required."
+  links:
+  - href: "https://www.childrensdance.org/nutcracker"
+    label: "Excerpts from The Nutcracker"
+  description: "Island Youth Ballet's students dance highlights from The Nutcracker in a short holiday show for all ages, now in its 22nd year. Two casts alternate, and tickets are required."
+  hub_blurb: "Island Youth Ballet's short student Nutcracker at the Mercer Island High School theater."
