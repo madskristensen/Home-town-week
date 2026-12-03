@@ -1,29 +1,6 @@
 # Upcoming events for this city, earliest first.
 # Delete an event after it ends. Do not group these by week.
 # Optional labels: cost, ages, setting, drop_off, signup, sensory. Library, park, and community center events are Free unless a price is listed. Library, museum, theater, and community center events are Indoor unless the event is outdoors.
-- name: "Rainbow Youth Group"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "free"
-  organizer: "Lambert House"
-  organizer_url: "https://www.lamberthouse.org/"
-  start: "2026-12-02T16:00:00-08:00"
-  end: "2026-12-02T17:30:00-08:00"
-  place: "Woodinville Library, 17105 Avondale Road NE"
-  same_as: "https://kcls.bibliocommons.com/events/69585df86724c63d00e9ec52"
-  card: "rainbow-youth-group-woodinville-dec-2"
-  heading_id: "rainbow-youth-group-woodinville-dec-2"
-  when: "Wed Dec 2 · 4:00–5:30 p.m."
-  blurbs:
-  - "A monthly social for LGBTQIA+ youth and friends ages 11 to 22, with Lambert House volunteers and a new activity each month. Free. Parent permission needed for younger teens."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/69585df86724c63d00e9ec52"
-    label: "Rainbow Youth Group"
-  description: "A monthly social for LGBTQIA+ youth and friends ages 11 to 22, with Lambert House volunteers and a new activity each month. Free. Parent permission needed for younger teens."
-  hub_blurb: "A monthly LGBTQIA+ youth social with Lambert House at Woodinville Library."
 - name: "Winterfest Holiday Fair and Tree Lighting"
   setting: "Outdoor"
   tags:
