@@ -44,6 +44,7 @@ worth_the_drive:
     - Seattle
     - Kent
     - Tacoma
+    - Federal Way
   venues:
     - Craven Farm
     - Bob's Corn and Pumpkin Farm
@@ -58,9 +59,14 @@ worth_the_drive:
     - Pfaff's Christmas Trees
     - Point Defiance Zoo
     - Washington State Fair
+    - Pacific Bonsai Museum
   # Standing sources for Worth the Drive, same fields as a city source in
   # cities.yml. Do not add Seattle or other drive towns as cities there.
   sources:
+    - name: "Pacific Bonsai Museum"
+      url: "https://pacificbonsaimuseum.org/events/"
+      type: museum
+      notes: "Free bonsai museum in Federal Way (2515 S 336th St). Family pick each December is Winter Bonsai Solstice, a free lit evening with cocoa (Dec 12, 2026, 4-7 p.m.). Skip adult workshops and classes."
     - name: "Downtown Seattle Association events"
       url: "https://downtownseattle.org/events/"
       type: downtown

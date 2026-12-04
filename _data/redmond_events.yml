@@ -288,3 +288,22 @@
     label: "Redmond Town Center event page"
   description: "A holiday race morning at Redmond Town Center, with a short noncompetitive Little Elf Run for kids at 8:30 a.m. ($15) before the 5K and 12K. Costumes encouraged, register ahead."
   hub_blurb: "A holiday fun run with a Little Elf Run for kids."
+- name: "Redmond's Frozen Over"
+  cost: "$10"
+  setting: "Indoor"
+  signup: true
+  start: "2026-12-13T10:00:00-08:00"
+  end: "2026-12-13T17:40:00-08:00"
+  place: "Redmond High School Performing Arts Center, 17272 NE 104th St"
+  same_as: "https://form.jotform.com/redmondchoirs/redmonds-frozen-over-2026"
+  organizer: "Redmond High School Performing Arts"
+  card: "redmonds-frozen-over-dec-13"
+  heading_id: "redmonds-frozen-over-dec-13"
+  when: "Sun Dec 13 · 10 a.m., 2 p.m., and 5 p.m."
+  blurbs:
+  - "Redmond High School's band, choir, drama, and orchestra put on a 40-minute winter show with music from Frozen, then a photo booth and cocoa. Kids can dress up. $10, or $30 for a family of five, lap kids free."
+  links:
+  - href: "https://form.jotform.com/redmondchoirs/redmonds-frozen-over-2026"
+    label: "Redmond's Frozen Over tickets"
+  description: "Redmond High School's band, choir, drama, and orchestra put on a 40-minute winter show with music from Frozen, then a photo booth and cocoa. Kids can dress up. $10, or $30 for a family of five, lap kids free."
+  hub_blurb: "A 40-minute Frozen-themed winter show by Redmond High School's music and drama students."

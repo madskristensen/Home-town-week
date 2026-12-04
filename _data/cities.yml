@@ -448,6 +448,11 @@
     A foothill city at the south end of Lake Sammamish.
   tagline: "A foothill city at the south end of Lake Sammamish."
   sources:
+    - name: "Chabad of the Central Cascades"
+      url: "https://www.chabadissaquah.com/templates/section_cdo/aid/7562943/jewish/Chanukah-5787.htm"
+      type: community
+      format: html
+      notes: "Issaquah Chabad. Each Hanukkah it runs free public menorah lightings around the Issaquah, Sammamish, Snoqualmie, and North Bend area (2026: Railroad Park in Snoqualmie on Dec 7). Plain curl gets a Cloudflare challenge, so read the page with a web fetch. Check each fall for the new Chanukah page. Skip classes, services, and Hebrew school."
     - name: "City of Issaquah calendar"
       url: "https://www.issaquahwa.gov/m/calendar"
       type: city_hall
