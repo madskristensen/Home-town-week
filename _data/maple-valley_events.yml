@@ -1,25 +1,3 @@
-- name: "Gnometown Holidays Tree Lighting"
-  setting: "Outdoor"
-  tags:
-  - "tree-lighting"
-  - "santa"
-  start: "2026-12-03T18:00:00-08:00"
-  end: "2026-12-03T20:00:00-08:00"
-  place: "4 Corners, Maple Valley"
-  same_as: "https://www.maplevalleywa.gov/government/departments/parks_and_recreation/special_events/maple_valley_hometown_holidays.php"
-  card: "gnometown-holidays-tree-lighting"
-  order: "25"
-  heading_id: "gnometown-holidays-tree-lighting"
-  when: "Thu Dec 3 · 6:00–8:00 p.m."
-  blurbs:
-  - "A family tree lighting. The ceremony and the mayor’s welcome are at 6:15 p.m. Santa, live reindeer,\
-    \ a mini train, a wagon ride, and the youth symphony are part of the night."
-  links:
-  - href: "https://www.maplevalleywa.gov/government/departments/parks_and_recreation/special_events/maple_valley_hometown_holidays.php"
-    label: "Gnometown Holidays"
-  description: "A family tree lighting. The ceremony and the mayor's welcome are at 6:15 p.m. Santa, live\
-    \ reindeer, a mini train, a wagon ride, and the youth symphony are part of the night."
-  hub_blurb: "A family tree lighting."
 - name: "Community Tree Lighting"
   setting: "Outdoor"
   cost: "Free"

@@ -432,3 +432,26 @@
     label: "LEGO Block Party"
   description: "The library supplies the bricks for an open building session. Stay the whole time or drop in for a few minutes. Ages 4 and up, free, no registration."
   hub_blurb: "Drop-in LEGO building at the Fall City Library, ages 4 and up."
+- name: "Dungeons & Dragons Winter Break Campaign at Fall City Library"
+  cost: "Free"
+  ages: "Teens"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "free"
+  - "games"
+  - "winter-break"
+  start: "2026-12-28T13:00:00-08:00"
+  end: "2026-12-30T14:30:00-08:00"
+  place: "Fall City Library, 33415 SE 42nd Pl, Fall City"
+  same_as: "https://kcls.bibliocommons.com/events/6ada8280e06996003a8556be"
+  card: "dnd-winter-break-fall-city-2026"
+  heading_id: "dnd-winter-break-fall-city-2026"
+  when: "Mon Dec 28 to Wed Dec 30 · 1:00–2:30 p.m."
+  blurbs:
+  - "Library volunteers run a three-day Dungeons & Dragons story over winter break, and each session builds on the last. Ages 10 to 16, free. Register, with drop-ins as space allows."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6ada8280e06996003a8556be"
+    label: "D&D Winter Break Campaign"
+  description: "Library volunteers run a three-day Dungeons & Dragons story over winter break, and each session builds on the last. Ages 10 to 16, free. Register, with drop-ins as space allows."
+  hub_blurb: "A three-day D&D campaign at the Fall City Library, ages 10 to 16."

@@ -422,6 +422,10 @@
       url: "https://duvallchamberofcommerce.com/duvall-events/"
       type: downtown
       notes: "Downtown family events, including the Halloween Kids Party. Confirm the year. Older writeups are not a 2026 date."
+    - name: "Duvall Performing Arts"
+      url: "https://go.dpadance.com/family"
+      type: theater
+      notes: "Youth dance studio. The December Nutcracker plays at Cedarcrest High School Theater; ticket dates are on the RegFox page (duvallperformingarts.regfox.com). Skip classes and camps."
     - name: "AllEvents Duvall"
       url: "https://allevents.in/duvall"
       type: allevents
