@@ -1,4 +1,4 @@
-# Home-page picks for Friday Dec 4 through Sunday Dec 6, 2026.
+# Home-page picks for Saturday Dec 5 through Sunday Dec 6, 2026.
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
@@ -6,7 +6,7 @@
 - city: bellevue
   name: Robin Hood
 - city: kirkland
-  name: Google Lights Lighting Night
+  name: Glow Menorah Lighting at Kirkland Marina Park
 - city: redmond
   name: Redmond Lights
 - city: bothell

@@ -1,32 +1,3 @@
-- name: "Google Lights Lighting Night"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Outdoor"
-  tags:
-  - "holiday-lights"
-  - "free"
-  organizer: "Kirkland Downtown Association"
-  organizer_url: "https://kirklanddowntown.org/events/kirkland-downtown-winter-events/"
-  start: "2026-12-04T17:00:00-08:00"
-  end: "2026-12-04T19:00:00-08:00"
-  place: "Feriton Spur Park, 509 6th St S"
-  same_as: "https://kirklanddowntown.org/events/kirkland-downtown-winter-events/"
-  card: "google-lights-lighting-night"
-  heading_id: "google-lights-lighting-night"
-  when: "Fri Dec 4 · 5:00–7:00 p.m."
-  blurbs:
-  - "More than 10,000 lights switch on at Feriton Spur Park and the Google campus along the Eastrail. Expect holiday music, a petting area with friendly animals by the pickleball court, and a surprise guest. Free."
-  links:
-  - href: "https://kirklanddowntown.org/events/kirkland-downtown-winter-events/"
-    label: "Kirkland Downtown winter events"
-  photo:
-    src: "/assets/images/themes/lights-cold.webp"
-    alt: "Cold white lights on a tree at night."
-    credit: "Photo: waferboard, CC BY 2.0"
-    source: "https://commons.wikimedia.org/wiki/File:Cold_White_Christmas_lights_(8322726666).jpg"
-    license: "CC BY 2.0"
-  description: "More than 10,000 lights switch on at Feriton Spur Park and the Google campus along the Eastrail. Expect holiday music, a petting area with friendly animals by the pickleball court, and a surprise guest. Free."
-  hub_blurb: "Over 10,000 lights, music, and a petting area at Feriton Spur Park."
 - name: "After School Art: Watercolor Circles"
   cost: "Free"
   ages: "Kids"
@@ -357,7 +328,7 @@
   card: "silent-santa-village-totem-lake"
   heading_id: "silent-santa-village-totem-lake"
   heading_id: "silent-santa-village-totem-lake"
-  when: "Sun Nov 29, Dec 6 and Dec 13 · 10:00–11:30 a.m."
+  when: "Sun Dec 6 and Dec 13 · 10:00–11:30 a.m."
   blurbs:
   - "Quiet, sensory-friendly Santa photo visits before the shopping center opens, in 15-minute slots with only two families each. Book ahead; a $19.99 deposit goes toward photo packages from $39.99."
   links:
@@ -510,7 +481,7 @@
   same_as: "https://thevillageattotemlake.com/events/elf-storytime"
   card: "elf-storytime-totem-lake-2026"
   heading_id: "elf-storytime-totem-lake-2026"
-  when: "Tuesdays Dec 1, 8 and 15 · 11:00 a.m."
+  when: "Tuesdays Dec 8 and 15 · 11:00 a.m."
   blurbs:
   - "Santa's elves read a holiday story at Barnes & Noble in The Village at Totem Lake. A short, free morning stop for little listeners."
   links:
@@ -538,7 +509,7 @@
   same_as: "https://www.eventbrite.com/e/elf-workshops-tickets-2004685311732"
   card: "elf-workshops-totem-lake"
   heading_id: "elf-workshops-totem-lake"
-  when: "Sat Nov 28, Dec 5, and Dec 12 · noon–2:00 p.m."
+  when: "Sat Dec 5 and Dec 12 · noon–2:00 p.m."
   blurbs:
   - "Kids make a hands-on holiday craft with Santa's elves inside Santa's Workshop at The Village. Free, but each child needs a 20-minute time slot; grown-ups helping do not."
   links:
@@ -666,29 +637,6 @@
     label: "After School Hangout"
   description: "Middle and high schoolers play games, make crafts, do homework, or just hang out at Kingsgate Library. Free snacks, no registration."
   hub_blurb: "Games, crafts, and snacks for middle and high schoolers."
-- name: Kirkland Snowflake Ball
-  cost: $37
-  ages: Kids
-  setting: Indoor
-  signup: true
-  tags:
-  - christmas
-  organizer: City of Kirkland
-  organizer_url: https://www.kirklandwa.gov/
-  start: '2026-12-04T18:30:00-08:00'
-  end: '2026-12-04T20:30:00-08:00'
-  place: North Kirkland Community Center, 12421 103rd Ave NE
-  same_as: https://secure.rec1.com/WA/city-of-kirkland/catalog/index/3f293bb209b4ae45417eab4b21efd44e?filter=c2VhcmNoPXNub3dmbGFrZSUyMGJhbGw=
-  card: kirkland-snowflake-ball-dec-4
-  heading_id: kirkland-snowflake-ball-dec-4
-  when: Fri Dec 4 · 6:30–8:30 p.m.
-  blurbs:
-  - Dress up for a winter dance at North Kirkland Community Center, with music, a craft, light snacks, and a free professional photo. Ages 3 to 10 with one adult; $37 per child and caregiver pair.
-  links:
-  - href: https://secure.rec1.com/WA/city-of-kirkland/catalog/index/3f293bb209b4ae45417eab4b21efd44e?filter=c2VhcmNoPXNub3dmbGFrZSUyMGJhbGw=
-    label: Register
-  description: Dress up for a winter dance at North Kirkland Community Center, with music, a craft, light snacks, and a free professional photo. Ages 3 to 10 with one adult; $37 per child and caregiver pair.
-  hub_blurb: A dress-up winter dance with a craft and a free photo, ages 3 to 10.
 - name: Cereal with Santa
   cost: $15
   ages: Kids
@@ -781,3 +729,47 @@
     license: "organizer"
   description: "A biscuit breakfast at Serious Pie while Santa and friends visit the tables, with all proceeds going to the Kirkland Community Foundation. You buy a whole table: $60 for 2, $120 for 4, $180 for 6. Kids under 2 free."
   hub_blurb: "A biscuit breakfast with Santa at Totem Lake that benefits a local foundation."
+- name: "Glow Menorah Lighting at Kirkland Marina Park"
+  cost: "Free"
+  setting: "Outdoor"
+  tags:
+  - "free"
+  - "hanukkah"
+  organizer: "Chabad of Kirkland"
+  organizer_url: "https://www.jewishkirkland.com/"
+  start: "2026-12-06T16:15:00-08:00"
+  end: "2026-12-06T17:15:00-08:00"
+  place: "Marina Park Pavilion, 25 Lakeshore Plaza Dr"
+  same_as: "https://www.jewishkirkland.com/templates/section_cdo/aid/4531129/jewish/Chanukah-2026.htm"
+  card: "kirkland-glow-menorah-lighting-dec-6"
+  heading_id: "kirkland-glow-menorah-lighting-dec-6"
+  when: "Sun Dec 6 · 4:15–5:15 p.m."
+  blurbs:
+  - "Chabad of Kirkland's 10th yearly Hanukkah party lights a giant LED menorah at the Marina Park pavilion, with a DJ and light show, glow balloons, dreidels, treats and giveaways. Free, and RSVP is welcome."
+  links:
+  - href: "https://www.jewishkirkland.com/templates/section_cdo/aid/4531129/jewish/Chanukah-2026.htm"
+    label: "Chabad of Kirkland Chanukah"
+  description: "Chabad of Kirkland's 10th yearly Hanukkah party lights a giant LED menorah at the Marina Park pavilion, with a DJ and light show, glow balloons, dreidels, treats and giveaways. Free, and RSVP is welcome."
+  hub_blurb: "A giant LED menorah, light show and glow balloons at Marina Park."
+- name: "Chanukah Festival at The Village at Totem Lake"
+  cost: "Free"
+  setting: "Outdoor"
+  tags:
+  - "free"
+  - "hanukkah"
+  organizer: "Chabad of Kirkland"
+  organizer_url: "https://www.jewishkirkland.com/"
+  start: "2026-12-09T17:30:00-08:00"
+  end: "2026-12-09T18:30:00-08:00"
+  place: "The Village at Totem Lake, 11901 NE Village Plaza"
+  same_as: "https://www.jewishkirkland.com/templates/section_cdo/aid/4531129/jewish/Chanukah-2026.htm"
+  card: "totem-lake-chanukah-festival-dec-9"
+  heading_id: "totem-lake-chanukah-festival-dec-9"
+  when: "Wed Dec 9 · 5:30 p.m."
+  blurbs:
+  - "A grand menorah lighting on the lawn in front of Cinemark for the sixth night of Hanukkah, with a Judah Maccabee mascot, klezmer music and dancing, an LED photo booth, doughnuts, dreidels and gelt. Free, hosted by Chabad of Kirkland."
+  links:
+  - href: "https://www.jewishkirkland.com/templates/section_cdo/aid/4531129/jewish/Chanukah-2026.htm"
+    label: "Chabad of Kirkland Chanukah"
+  description: "A grand menorah lighting on the lawn in front of Cinemark for the sixth night of Hanukkah, with a Judah Maccabee mascot, klezmer music and dancing, an LED photo booth, doughnuts, dreidels and gelt. Free, hosted by Chabad of Kirkland."
+  hub_blurb: "A menorah lighting with klezmer, doughnuts and dreidels at Totem Lake."

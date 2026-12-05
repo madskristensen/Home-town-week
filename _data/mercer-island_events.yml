@@ -330,7 +330,7 @@
   same_as: "https://www.islandbooks.com/event/2026-12-05/saturday-morning-story-time-nancy-stewart"
   card: "island-books-nancy-stewart"
   heading_id: "island-books-nancy-stewart"
-  when: "Sat Nov 28 and Sat Dec 5 · 9:30–10:00 a.m."
+  when: "Sat Dec 5 · 9:30–10:00 a.m."
   blurbs:
   - "Mercer Island's award-winning children's singer Nancy Stewart leads songs and stories at Island Books, made for ages 1 to 4. Free, just drop in."
   links:
@@ -544,7 +544,7 @@
   same_as: "https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef0"
   card: "playdate-library-mercer-island-dec-22"
   heading_id: "playdate-library-mercer-island-dec-22"
-  when: "Tue Dec 22 · 10:00–11:00 a.m."
+  when: "Tue Dec 22 and Dec 29 · 10:00–11:00 a.m."
   blurbs:
   - "Play-centered drop-in time for newborns to age 5 and their grown-ups, with older siblings welcome. Meet other families over winter break. Free, no registration."
   links:
@@ -552,6 +552,18 @@
     label: "Playdate at the Library"
   description: "Play-centered drop-in time for newborns to age 5 and their grown-ups, with older siblings welcome. Meet other families over winter break. Free, no registration."
   hub_blurb: "Drop-in play for newborns to age 5 at the library."
+- name: "Playdate at the Library"
+  cost: "Free"
+  ages: "Toddlers"
+  setting: "Indoor"
+  tags:
+  - "free"
+  start: "2026-12-29T10:00:00-08:00"
+  end: "2026-12-29T11:00:00-08:00"
+  place: "Mercer Island Library, 4400 88th Ave SE"
+  same_as: "https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef1"
+  card: "playdate-library-mercer-island-dec-22"
+  heading_id: "playdate-library-mercer-island-dec-22"
 - name: "Community Holiday Party"
   setting: "Indoor"
   tags:

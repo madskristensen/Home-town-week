@@ -738,6 +738,10 @@
       url: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
       type: venue
       notes: "Late Nov to Dec 23. Free shoreline choir stops from the lighted Christmas Ship at O.O. Denny, Juanita Beach, Kirkland Marina Park, Medina, and Yarrow Point. An asterisk means a public bonfire or shore event. Skip private-event stops and onboard ticketed sailings. Add each public Kirkland stop with its time."
+    - name: "Chabad of Kirkland"
+      url: "https://www.jewishkirkland.com/templates/section_cdo/aid/4531129/jewish/Chanukah-2026.htm"
+      type: venue
+      notes: "Kirkland Chabad (JewishKirkland.com). Each Hanukkah it runs free public menorah lightings: 2026 had Kirkland Marina Park (Dec 6), DeYoung Park in Woodinville (Dec 7), and The Village at Totem Lake (Dec 9). The Chanukah page lists no times in plain HTML; the volunteer page names the dates. Plain curl gets a 403, so read the page with a web fetch. Check each fall for the new Chanukah page. Skip classes and services."
     - name: "AllEvents Kirkland"
       url: "https://allevents.in/kirkland"
       type: allevents

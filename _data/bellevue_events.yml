@@ -103,28 +103,6 @@
     \ for 2026 are still to come."
   hub_blurb: "Garden d'Lights is a ticketed after-dark walk through Bellevue Botanical Garden, with lights\
     \ shaped into plants, animals, and waterfalls."
-- name: "Hanukkah Stories with Rabbi Yo"
-  setting: "Indoor"
-  cost: "Free"
-  tags:
-  - "hanukkah"
-  - "story-time"
-  organizer: "Kol Ami"
-  organizer_url: "https://www.kolaminw.org/"
-  start: "2026-12-04T14:30:00-08:00"
-  end: "2026-12-04T15:00:00-08:00"
-  place: "Crossroads Community Center, 16000 NE 10th St"
-  same_as: "https://www.kolaminw.org/copy-of-community-events"
-  card: "hanukkah-stories-rabbi-yo-dec-4"
-  heading_id: "hanukkah-stories-rabbi-yo-dec-4"
-  when: "Fri Dec 4 · 2:30–3:00 p.m."
-  blurbs:
-  - "A short Hanukkah story time with Kol Ami's Rabbi Yo in the Mirror Room at Crossroads Community Center, on the first day of Hanukkah. Families of all backgrounds are welcome."
-  links:
-  - href: "https://www.kolaminw.org/copy-of-community-events"
-    label: "Kol Ami Hanukkah season"
-  description: "A short Hanukkah story time with Kol Ami's Rabbi Yo in the Mirror Room at Crossroads Community Center, on the first day of Hanukkah. Families of all backgrounds are welcome."
-  hub_blurb: "Hanukkah stories with Rabbi Yo at Crossroads Community Center."
 - name: "Nature Club for Teens"
   cost: "Free"
   ages: "Teens"
@@ -332,7 +310,7 @@
   card: "silent-santa-marketplace-factoria"
   heading_id: "silent-santa-marketplace-factoria"
   heading_id: "silent-santa-marketplace-factoria"
-  when: "Sun Nov 29, Dec 6 and Dec 13 · 10:00–11:30 a.m."
+  when: "Sun Dec 6 and Dec 13 · 10:00–11:30 a.m."
   blurbs:
   - "Quiet, sensory-friendly Santa photo visits before the regular Sunday hours, for kids who do better without crowds and noise. Book ahead; photo packages are paid."
   links:
@@ -367,7 +345,7 @@
   card: "santa-paws-marketplace-factoria"
   heading_id: "santa-paws-marketplace-factoria"
   heading_id: "santa-paws-marketplace-factoria"
-  when: "Tue Dec 1, Dec 8 and Dec 15 · 3:00–7:00 p.m."
+  when: "Tue Dec 8 and Dec 15 · 3:00–7:00 p.m."
   blurbs:
   - "Pet night with Santa: bring the family dog or cat for a holiday portrait together. Book a time or walk up; photo packages are paid."
   links:
@@ -410,27 +388,6 @@
     label: "City listing"
   description: "The Old Bellevue Merchants Association hosts a holiday stroll down Main Street with photos with Santa, letters to Santa, crafts, and hot cocoa. Free."
   hub_blurb: "Free photos with Santa, crafts, and cocoa along Old Bellevue's Main Street."
-- name: "Grand Connection Winter Market"
-  cost: "Free"
-  setting: "Outdoor"
-  tags:
-  - "free"
-  - "holiday-market"
-  - "christmas"
-  start: "2026-12-04T16:00:00-08:00"
-  end: "2026-12-04T21:00:00-08:00"
-  place: "Grand Connection, NE 6th St & 106th Ave NE"
-  same_as: "https://bellevuewa.gov/events/grand-connection-winter-market"
-  card: "grand-connection-winter-market"
-  heading_id: "grand-connection-winter-market"
-  when: "Fri Dec 4 · 4:00–9:00 p.m."
-  blurbs:
-  - "The Bellevue Downtown Association fills the Grand Connection with local makers, a DJ, hot chocolate, and free hands-on crafts for kids. Pair it with the ice rink or Snowflake Lane. Free to attend."
-  links:
-  - href: "https://bellevuewa.gov/events/grand-connection-winter-market"
-    label: "Grand Connection Winter Market"
-  description: "The Bellevue Downtown Association fills the Grand Connection with local makers, a DJ, hot chocolate, and free hands-on crafts for kids. Pair it with the ice rink or Snowflake Lane. Free to attend."
-  hub_blurb: "A free evening winter market with kids' crafts and cocoa in downtown Bellevue."
 - name: "Holidays on the Hill"
   cost: "$20"
   ages: "All ages"

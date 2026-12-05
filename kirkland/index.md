@@ -5,5 +5,5 @@ city: kirkland
 state: wa
 hook_first: true
 description: Upcoming family events in Kirkland on the Eastside.
-hook: "Google Lights switch on Dec 4, the same night as the Kirkland Snowflake Ball. Elf Workshops are back at The Village at Totem Lake Dec 5, and the Christmas Ship stops at Juanita Beach Park Dec 12."
+hook: "Elf Workshops are back at The Village at Totem Lake Dec 5, and Chabad of Kirkland lights a giant glow menorah at Marina Park Dec 6. The Christmas Ship stops at Juanita Beach Park Dec 12."
 ---
