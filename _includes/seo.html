@@ -56,7 +56,7 @@
 {%- elsif page.layout == "city" and city -%}
 {%- capture head_title -%}Things to Do with Kids in {{ city.name }} This Week{%- endcapture -%}
 {%- elsif page.layout == "home" -%}
-{%- capture head_title -%}Things to do with kids on the Eastside | {{ site.title }}{%- endcapture -%}
+{%- capture head_title -%}Things to do with kids on the Eastside{%- endcapture -%}
 {%- elsif page.title_plain -%}
 {%- capture head_title -%}{{ seo_title }}{%- endcapture -%}
 {%- elsif seo_title == site.title -%}

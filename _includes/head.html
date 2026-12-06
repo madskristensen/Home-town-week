@@ -30,6 +30,15 @@
 {%- if preload_src.size > 0 -%}
 {%- include responsive-img.html src=preload_src sizes="20rem" preload=true -%}
 {%- endif -%}
+{%- elsif page.layout == "home" -%}
+{%- assign preload_hero = nil -%}
+{%- for row in site.data.page_heroes -%}
+{%- if row.path == page.url -%}{%- assign preload_hero = row -%}{%- endif -%}
+{%- endfor -%}
+{%- assign preload_src = preload_hero.image | append: "" | strip -%}
+{%- if preload_src.size > 0 -%}
+{%- include responsive-img.html src=preload_src sizes="(min-width: 47rem) 44rem, calc(100vw - 3rem)" hero="1" preload=true -%}
+{%- endif -%}
 {%- endif -%}
 {%- include stylesheets.html -%}
 <meta name="mobile-web-app-capable" content="yes">

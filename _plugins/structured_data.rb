@@ -139,6 +139,10 @@ module EastsideCalendar
       page.output = html.sub("</body>", "#{script}</body>")
     end
 
+    def typed_ref(type, id)
+      { "@type" => type, "@id" => id }
+    end
+
     def website_node(site, root, site_id, org_id, person_id)
       {
         "@type" => "WebSite",
@@ -147,8 +151,8 @@ module EastsideCalendar
         "name" => site.config["title"].to_s,
         "description" => site.config["description"].to_s,
         "inLanguage" => "en-US",
-        "publisher" => { "@id" => org_id },
-        "author" => { "@id" => person_id }
+        "publisher" => typed_ref("Organization", org_id),
+        "author" => typed_ref("Person", person_id)
       }
     end
 
@@ -262,7 +266,7 @@ module EastsideCalendar
           "url" => canonical,
           "mainEntityOfPage" => canonical,
           "inLanguage" => "en-US",
-          "isPartOf" => { "@id" => site_id },
+          "isPartOf" => typed_ref("WebSite", site_id),
           "datePublished" => published,
           "dateModified" => modified_day(page, published),
           "author" => {
@@ -296,8 +300,8 @@ module EastsideCalendar
         "description" => description,
         "url" => canonical,
         "inLanguage" => "en-US",
-        "isPartOf" => { "@id" => site_id },
-        "publisher" => { "@id" => org_id }
+        "isPartOf" => typed_ref("WebSite", site_id),
+        "publisher" => typed_ref("Organization", org_id)
       }
       node["image"] = image unless image.empty?
       node["mainEntity"] = { "@id" => list["@id"] } if list
@@ -317,7 +321,7 @@ module EastsideCalendar
       if page.data["layout"].to_s == "city"
         "Family events and things to do with kids in #{city_name(page)} | #{page.site.config["title"]}"
       elsif page.url == "/"
-        "Things to do with kids on the Eastside | #{page.site.config["title"]}"
+        "Things to do with kids on the Eastside"
       elsif page.data["title_plain"]
         page.data["title"].to_s
       elsif page.data["title"].to_s == page.site.config["title"].to_s

@@ -528,6 +528,7 @@ if ("scrollRestoration" in history) history.scrollRestoration = "auto";
   picker.type = "file";
   picker.accept = "image/*";
   picker.hidden = true;
+  picker.setAttribute("aria-label", "Suggest a better photo of this place");
   document.body.appendChild(picker);
   var note = document.createElement("p");
   note.className = "photo-note";
@@ -593,6 +594,7 @@ if ("scrollRestoration" in history) history.scrollRestoration = "auto";
     button.type = "button";
     button.className = "photo-swap";
     button.title = "Suggest a better photo of this place";
+    button.setAttribute("aria-label", "Suggest a better photo of this place");
     strip.appendChild(button);
   });
 

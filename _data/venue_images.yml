@@ -555,7 +555,7 @@ venues:
     source: https://kcls.org/locations/kirkland/
   - keys: ["marina park"]
     image: /assets/images/kirkland/marina-fall.webp
-    alt: Marina Park in fall, with yellow and orange trees along the shore of Lake Washington and the Seattle skyline across the water.
+    alt: Marina Park in fall, with yellow and orange trees along Lake Washington and the Seattle skyline across the water.
     credit: "Photo: City of Kirkland"
     license: organizer
     source: https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/PCS-Photo-Galleries/Marina-Park-Photo-Gallery
