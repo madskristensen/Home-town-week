@@ -23,31 +23,6 @@
     \ p.m., Sunday at 4:00 p.m."
   hub_blurb: "A radio-play version of the holiday story, performed by Youth Theatre Northwest for grades\
     \ 5 through 12."
-- name: "Holiday Makers Market"
-  setting: "Indoor"
-  cost: "Free"
-  tags:
-  - "holiday-market"
-  start: "2026-12-05T10:00:00-08:00"
-  end: "2026-12-05T15:00:00-08:00"
-  place: "Mercer Island Community and Event Center, 8236 SE 24th St"
-  organizer: "Mercer Island Chamber of Commerce"
-  organizer_url: "https://www.mercerislandchamber.com/"
-  same_as: "https://www.mercerislandchamber.com/holiday-market"
-  card: "holiday-makers-market"
-  order: "24"
-  heading_id: "holiday-makers-market"
-  when: "Sat Dec 5 · 10:00 a.m.–3:00 p.m."
-  blurbs:
-  - "A free makers market for families at the Community and Event Center, held with the Mercer Island\
-    \ Chamber of Commerce."
-  links:
-  - href: "https://www.mercerislandchamber.com/holiday-market"
-    label: "Holiday Market"
-  description: "A free makers market for families at the Community and Event Center, held with the Mercer\
-    \ Island Chamber of Commerce."
-  hub_blurb: "A free makers market for families at the Community and Event Center, held with the Mercer\
-    \ Island Chamber of Commerce."
 - name: "The Nutcracker and the Mouse King"
   setting: "Indoor"
   tags:
@@ -316,47 +291,6 @@
     label: "Hanukkah Grandfriend Time"
   description: "Grandparents and grandfriends bring little ones ages 0 to 3 for Hanukkah stories, songs, treats, crafts, and playtime. Free; registration required."
   hub_blurb: "Hanukkah stories, songs, and crafts for grandparents and kids 0 to 3."
-- name: "Saturday Morning Story Time with Nancy Stewart"
-  cost: "Free"
-  ages: "Toddlers"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "storytime"
-  - "music"
-  start: "2026-12-05T09:30:00-08:00"
-  end: "2026-12-05T10:00:00-08:00"
-  place: "Island Books, 3014 78th Ave SE, Mercer Island"
-  same_as: "https://www.islandbooks.com/event/2026-12-05/saturday-morning-story-time-nancy-stewart"
-  card: "island-books-nancy-stewart"
-  heading_id: "island-books-nancy-stewart"
-  when: "Sat Dec 5 · 9:30–10:00 a.m."
-  blurbs:
-  - "Mercer Island's award-winning children's singer Nancy Stewart leads songs and stories at Island Books, made for ages 1 to 4. Free, just drop in."
-  links:
-  - href: "https://www.islandbooks.com/event/2026-11-28/saturday-morning-story-time-nancy-stewart"
-    label: "Story Time with Nancy Stewart"
-  description: "Mercer Island's award-winning children's singer Nancy Stewart leads songs and stories at Island Books, made for ages 1 to 4. Free, just drop in."
-  hub_blurb: "Songs and stories with Nancy Stewart for ages 1 to 4 at Island Books."
-- name: "December Parents Night Out at the J"
-  cost: "$62 to $69"
-  drop_off: true
-  signup: true
-  setting: "Indoor"
-  start: "2026-12-05T17:00:00-08:00"
-  end: "2026-12-05T21:00:00-08:00"
-  place: "Stroum Jewish Community Center, 3801 East Mercer Way"
-  same_as: "https://sjcc.org/event/december-parents-night-out/"
-  card: "sjcc-parents-night-out-dec"
-  heading_id: "sjcc-parents-night-out-dec"
-  when: "Sat Dec 5 · 5:00–9:00 p.m."
-  blurbs:
-  - "Drop the kids at the SJCC for four hours of swimming, dinner, games, and a Trolls movie while you take the evening. Open to members and guests. $62 to $69, register ahead."
-  links:
-  - href: "https://sjcc.org/event/december-parents-night-out/"
-    label: "December Parents Night Out"
-  description: "Drop the kids at the SJCC for four hours of swimming, dinner, games, and a Trolls movie while you take the evening. Open to members and guests. $62 to $69, register ahead."
-  hub_blurb: "Swimming, dinner, games, and Trolls for the kids while you take the evening."
 - name: "Gingerbread House Fun"
   cost: "Free"
   ages: "Kids"

@@ -1,33 +1,40 @@
-# Home-page picks for Saturday Dec 5 through Sunday Dec 6, 2026.
-# The build skips a pick once it has ended.
+# Home-page picks. Sunday Dec 6, 2026 first (today), then Friday Dec 11
+# through Sunday Dec 13, 2026. The build skips a pick once it has ended,
+# so the Dec 11-13 picks take over on Monday.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Snowflake Lane
+- city: kirkland
+  name: Glow Menorah Lighting at Kirkland Marina Park
+- city: renton
+  name: Chanukah Village at The Landing
 - city: bellevue
   name: Robin Hood
 - city: kirkland
-  name: Glow Menorah Lighting at Kirkland Marina Park
+  name: Reindeer and Reels
 - city: redmond
-  name: Redmond Lights
-- city: bothell
-  name: Bothell Tree Lighting Festival
+  name: Redmond's Frozen Over
+- city: carnation
+  name: Holiday Market
 - city: renton
   name: Clam Lights
-- city: bellevue
-  name: Holiday Barn Lighting
 - city: woodinville
-  name: Winterfest Holiday Fair and Tree Lighting
-- city: north-bend
-  name: Holly Days Winter Festival and Tree Lighting
-- city: snoqualmie
-  name: Snoqualmie Tree Lighting
-- city: carnation
-  name: Christmas in Carnation
-- city: issaquah
-  name: Downtown Issaquah Menorah Lighting
+  name: Woodinville Winterfest Car Parade and Festival
+- city: sammamish
+  name: "Frosty Fest: Magical Movie in a Winter Wonderland"
+- city: kirkland
+  name: Christmas Ship at Juanita Beach Park
 - city: mercer-island
   name: The Nutcracker and the Mouse King
+- city: issaquah
+  name: Issaquah Farmers Market Holiday Gift Market
+- city: duvall
+  name: The Nutcracker by Duvall Performing Arts
+- city: snoqualmie
+  name: Snoqualmie Winter Lights
 - city: kenmore
-  name: Winterfest
-- city: mercer-island
-  name: Frozen Glow-Stick Sing-Along with Crafts and Latkes
+  name: Community Carol Sing-Along
+- city: north-bend
+  name: Snoqualmie Point Park Stargazing
+- city: bothell
+  name: Evergreen Christmas Lights

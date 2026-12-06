@@ -1,28 +1,3 @@
-- name: "Redmond Lights"
-  cost: "Free"
-  setting: "Outdoor"
-  tags:
-  - "holiday-lights"
-  start: "2026-12-05T16:00:00-08:00"
-  end: "2026-12-05T20:00:00-08:00"
-  place: "Downtown Park, 16101 Redmond Way"
-  same_as: "https://www.redmond.gov/1139/Redmond-Lights"
-  card: "redmond-lights"
-  order: "29"
-  heading_id: "redmond-lights"
-  when: "Sat Dec 5 · 4:00–8:00 p.m."
-  blurbs:
-  - "A Redmond Lights kickoff for families at Downtown Park, with free crafts, light art, music, and snowfall.\
-    \ The night also has a luminary trail, a family lights promenade, and a kids light fashion show. Light\
-    \ art in the park continues through Jan 4."
-  links:
-  - href: "https://www.redmond.gov/1139/Redmond-Lights"
-    label: "Redmond Lights"
-  description: "A Redmond Lights kickoff for families at Downtown Park, with free crafts, light art, music,\
-    \ and snowfall. The night also has a luminary trail, a family lights promenade, and a kids light fashion\
-    \ show. Light art in the park continues through Jan 4."
-  hub_blurb: "A Redmond Lights kickoff for families at Downtown Park, with free crafts, light art, music,\
-    \ and snowfall."
 - name: "Solstice at the Farm"
   cost: "$15 to $18"
   ages: "All ages"
@@ -285,3 +260,24 @@
     label: "Redmond's Frozen Over tickets"
   description: "Redmond High School's band, choir, drama, and orchestra put on a 40-minute winter show with music from Frozen, then a photo booth and cocoa. Kids can dress up. $10, or $30 for a family of five, lap kids free."
   hub_blurb: "A 40-minute Frozen-themed winter show by Redmond High School's music and drama students."
+- name: "STEMsters: Hands-On STEM"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "stem"
+  start: "2026-12-13T16:30:00-08:00"
+  end: "2026-12-13T17:30:00-08:00"
+  place: "Redmond Library, 15990 NE 85th St"
+  same_as: "https://kcls.bibliocommons.com/events/6ac5826ee06996003a81d0cd"
+  card: "stemsters-redmond-dec-13"
+  heading_id: "stemsters-redmond-dec-13"
+  when: "Sun Dec 13 · 4:30–5:30 p.m."
+  blurbs:
+  - "Teen volunteers lead hands-on science, tech, engineering, and math experiments for kids about 6 to 11 at the Redmond Library. Free, sponsored by the Friends of the Redmond Library."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6ac5826ee06996003a81d0cd"
+    label: "STEMsters: Hands-On STEM"
+  description: "Teen volunteers lead hands-on science, tech, engineering, and math experiments for kids about 6 to 11 at the Redmond Library. Free, sponsored by the Friends of the Redmond Library."
+  hub_blurb: "Teen volunteers lead hands-on STEM experiments for kids 6 to 11."

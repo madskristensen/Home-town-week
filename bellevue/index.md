@@ -4,7 +4,7 @@ title: Bellevue
 city: bellevue
 state: wa
 description: Upcoming family events in Bellevue on the Eastside.
-hook: "Bellevue Youth Theatre's Robin Hood plays through Dec 6, and Snowflake Lane's free nightly parade runs on Bellevue Way. Garden d'Lights glows at the Botanical Garden, and Kelsey Creek Farm lights its barn Dec 5."
+hook: "Snowflake Lane's free nightly parade runs on Bellevue Way through Dec 24, and Garden d'Lights glows at the Botanical Garden. Annie JR. and The Nutcracker open Dec 11, and the Christmas Ship stops at Meydenbauer Bay Park Dec 12."
 ---
 
 

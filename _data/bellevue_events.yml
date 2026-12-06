@@ -103,54 +103,6 @@
     \ for 2026 are still to come."
   hub_blurb: "Garden d'Lights is a ticketed after-dark walk through Bellevue Botanical Garden, with lights\
     \ shaped into plants, animals, and waterfalls."
-- name: "Nature Club for Teens"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "free"
-  start: "2026-12-05T14:30:00-08:00"
-  end: "2026-12-05T16:30:00-08:00"
-  place: "Newport Way Library, 14250 SE Newport Way"
-  same_as: "https://kcls.bibliocommons.com/events/6aeac1c9de685359098dd45d"
-  card: "nature-club-teens-newport-way-dec-5"
-  heading_id: "nature-club-teens-newport-way-dec-5"
-  when: "Sat Dec 5 · 2:30–4:30 p.m."
-  blurbs:
-  - "Students in grades 5 to 9 look at how backyards change as the days get shorter, with time outside and a hands-on craft at Newport Way Library. Bring a coat. Free; register, walk-ins if space allows."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6aeac1c9de685359098dd45d"
-    label: "Nature Club for Teens"
-  description: "Students in grades 5 to 9 look at how backyards change as the days get shorter, with time outside and a hands-on craft at Newport Way Library. Bring a coat. Free; register, walk-ins if space allows."
-  hub_blurb: "A nature club with outdoor time and a craft for grades 5 to 9."
-- name: "Holiday Barn Lighting"
-  cost: "Free"
-  setting: "Outdoor"
-  tags:
-  - "holiday-lights"
-  - "santa"
-  start: "2026-12-05T17:00:00-08:00"
-  end: "2026-12-05T18:30:00-08:00"
-  place: "Kelsey Creek Farm, 410 130th Pl SE"
-  same_as: "https://bellevuewa.gov/city-government/departments/parks/community-centers/kelsey-creek-farm/events/holiday-barn-lighting"
-  card: "holiday-barn-lighting"
-  order: "48"
-  heading_id: "holiday-barn-lighting"
-  when: "Sat Dec 5 · 5:00–6:30 p.m."
-  blurbs:
-  - "A family barn lighting at Kelsey Creek Farm with free admission, carols, Santa, and a countdown.\
-    \ Some activities are ticketed on site. Parking on the farm is limited, with more at International\
-    \ School, 445 128th Ave SE. Families can also meet the animals and watch them eat dinner inside the\
-    \ barn."
-  links:
-  - href: "https://bellevuewa.gov/city-government/departments/parks/community-centers/kelsey-creek-farm/events/holiday-barn-lighting"
-    label: "Holiday Barn Lighting"
-  description: "A family barn lighting at Kelsey Creek Farm with free admission, carols, Santa, and a\
-    \ countdown. Some activities are ticketed on site. Parking on the farm is limited, with more at International\
-    \ School, 445 128th Ave SE. Families can also meet the animals and watch them eat dinner inside the\
-    \ barn."
-  hub_blurb: "A family barn lighting at Kelsey Creek Farm with free admission, carols, Santa, and a countdown."
 - name: "All Ages Inclusive Board Game Afternoon"
   cost: "Free"
   setting: "Indoor"
@@ -378,7 +330,7 @@
   same_as: "https://bellevuewa.gov/events/santa-saturdays-old-bellevue"
   card: "santa-saturdays-old-bellevue"
   heading_id: "santa-saturdays-old-bellevue"
-  when: "Saturdays Dec 5, 12 and 19 · 1:00–3:00 p.m."
+  when: "Saturdays Dec 12 and 19 · 1:00–3:00 p.m."
   blurbs:
   - "The Old Bellevue Merchants Association hosts a holiday stroll down Main Street with photos with Santa, letters to Santa, crafts, and hot cocoa. Free."
   links:
@@ -388,49 +340,6 @@
     label: "City listing"
   description: "The Old Bellevue Merchants Association hosts a holiday stroll down Main Street with photos with Santa, letters to Santa, crafts, and hot cocoa. Free."
   hub_blurb: "Free photos with Santa, crafts, and cocoa along Old Bellevue's Main Street."
-- name: "Holidays on the Hill"
-  cost: "$20"
-  ages: "All ages"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "christmas"
-  - "santa"
-  start: "2026-12-05T08:00:00-08:00"
-  end: "2026-12-05T11:30:00-08:00"
-  place: "South Bellevue Community Center, 14509 SE Newport Way"
-  same_as: "https://bellevuewa.gov/events/holidays-hill-0"
-  card: "holidays-on-the-hill"
-  heading_id: "holidays-on-the-hill"
-  when: "Sat Dec 5 · 8:00–9:30 a.m. or 10:00–11:30 a.m."
-  blurbs:
-  - "A pancake breakfast with Santa at South Bellevue Community Center, plus live reindeer, holiday games, crafts, and music. Two seatings. $20, register ahead."
-  links:
-  - href: "https://bellevuewa.gov/events/holidays-hill-0"
-    label: "Holidays on the Hill"
-  description: "A pancake breakfast with Santa at South Bellevue Community Center, plus live reindeer, holiday games, crafts, and music. Two seatings. $20, register ahead."
-  hub_blurb: "Pancakes with Santa, live reindeer, and crafts at South Bellevue Community Center."
-- name: "Chocolate Dipping 101 for Teens"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "free"
-  start: "2026-12-05T14:00:00-08:00"
-  end: "2026-12-05T15:00:00-08:00"
-  place: "Lake Hills Library, 15590 Lake Hills Blvd"
-  same_as: "https://kcls.bibliocommons.com/events/6afcad9fec8cc5003a249f16"
-  card: "chocolate-dipping-teens-lake-hills"
-  heading_id: "chocolate-dipping-teens-lake-hills"
-  when: "Sat Dec 5 · 2:00–3:00 p.m."
-  blurbs:
-  - "Teens 11 to 18 learn the story of cacao from a local chocolatier, then dip their own treats and take a box home. Free, 20 seats, tickets at the desk from 1:45."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6afcad9fec8cc5003a249f16"
-    label: "Chocolate Dipping 101"
-  description: "Teens 11 to 18 learn the story of cacao from a local chocolatier, then dip their own treats and take a box home. Free, 20 seats, tickets at the desk from 1:45."
-  hub_blurb: "Free chocolate dipping for teens 11 to 18 at Lake Hills Library."
 - name: "The Spring District Holiday Market"
   cost: "Free"
   ages: "All ages"
@@ -901,25 +810,3 @@
     label: "Community Showcase"
   description: "A free morning from a local nonprofit where young authors share their books, kids do nature crafts and games in the garden, and parents can join a panel. Snacks and a light lunch are provided. Register ahead."
   hub_blurb: "Young authors, nature crafts, and a light lunch at the Botanical Garden, free with registration."
-- name: "Theatre33 Holiday Craft Fair"
-  cost: "Free"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "holiday-market"
-  organizer: "Theatre33"
-  organizer_url: "https://www.theatre33wa.org/"
-  start: "2026-12-05T12:00:00-08:00"
-  end: "2026-12-05T17:00:00-08:00"
-  place: "Studio33, 13259 NE 20th St, Bellevue"
-  same_as: "https://bellevuewa.gov/events/theatre33s-annual-craft-fair"
-  card: "theatre33-holiday-craft-fair-2026"
-  heading_id: "theatre33-holiday-craft-fair-2026"
-  when: "Sat Dec 5 · noon–5:00 p.m."
-  blurbs:
-  - "Theatre33's yearly holiday market fills Studio33 with local makers, snacks, and kids' activities, plus carolers outside and a visit from Grandfather Frost. Free to drop in."
-  links:
-  - href: "https://bellevuewa.gov/events/theatre33s-annual-craft-fair"
-    label: "Theatre33 Craft Fair"
-  description: "Theatre33's yearly holiday market fills Studio33 with local makers, snacks, and kids' activities, plus carolers outside and a visit from Grandfather Frost. Free to drop in."
-  hub_blurb: "Local makers, kids' activities, carolers, and Grandfather Frost at Studio33, free."

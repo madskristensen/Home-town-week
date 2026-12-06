@@ -389,35 +389,6 @@
     label: "Book Santa photos"
   description: "A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online to skip the line or just walk up. Print and digital packages are paid."
   hub_blurb: "Santa photos at The Village, booked ahead or walk-up."
-- name: "Big Tots Hanukkah Shabbat"
-  cost: "Free"
-  ages: "Toddlers"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "hanukkah"
-  organizer: "Kol Ami"
-  organizer_url: "https://www.kolaminw.org/"
-  start: "2026-12-05T09:15:00-08:00"
-  end: "2026-12-05T10:15:00-08:00"
-  place: "Kol Ami at Northlake UUC, 308 4th Ave S"
-  same_as: "https://www.kolaminw.org/events-1/in-person-big-tots-hanukkah-shabbat-2026-12-05-09-15"
-  card: "big-tots-hanukkah-shabbat-dec-5"
-  heading_id: "big-tots-hanukkah-shabbat-dec-5"
-  when: "Sat Dec 5 · 9:15–10:15 a.m."
-  blurbs:
-  - "Hanukkah songs, stories, and blessings for babies through first graders with their grown-ups, led by Annie Erlich and friends. Free drop-in; all families welcome."
-  links:
-  - href: "https://www.kolaminw.org/events-1/in-person-big-tots-hanukkah-shabbat-2026-12-05-09-15"
-    label: "Kol Ami Hanukkah Tot Shabbat"
-  photo:
-    src: "/assets/images/kirkland/kol-ami-tot-shabbat.png"
-    alt: "Kol Ami Tot Shabbat flyer with a hand-drawn hamsa and program details."
-    credit: "Image: Kol Ami"
-    source: "https://www.kolaminw.org/events-1/in-person-big-tots-hanukkah-shabbat-2026-12-05-09-15"
-    license: "organizer"
-  description: "Hanukkah songs, stories, and blessings for babies through first graders with their grown-ups, led by Annie Erlich and friends. Free drop-in; all families welcome."
-  hub_blurb: "Free Hanukkah songs and stories for babies through first graders with their grown-ups."
 - name: Reindeer and Reels
   cost: Free
   setting: Outdoor
@@ -503,13 +474,13 @@
   - "free"
   - "christmas"
   - "crafts"
-  start: "2026-12-05T12:00:00-08:00"
-  end: "2026-12-05T14:00:00-08:00"
+  start: "2026-12-12T12:00:00-08:00"
+  end: "2026-12-12T14:00:00-08:00"
   place: "Santa's Workshop, The Village at Totem Lake, Kirkland"
   same_as: "https://www.eventbrite.com/e/elf-workshops-tickets-2004685311732"
   card: "elf-workshops-totem-lake"
   heading_id: "elf-workshops-totem-lake"
-  when: "Sat Dec 5 and Dec 12 · noon–2:00 p.m."
+  when: "Sat Dec 12 · noon–2:00 p.m."
   blurbs:
   - "Kids make a hands-on holiday craft with Santa's elves inside Santa's Workshop at The Village. Free, but each child needs a 20-minute time slot; grown-ups helping do not."
   links:
@@ -523,19 +494,6 @@
     license: "organizer"
   description: "Kids make a hands-on holiday craft with Santa's elves inside Santa's Workshop at The Village. Free, but each child needs a 20-minute time slot; grown-ups helping do not."
   hub_blurb: "A free holiday craft with Santa's elves; book a 20-minute slot."
-- name: "Elf Workshops at The Village at Totem Lake"
-  cost: "Free"
-  signup: true
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "christmas"
-  - "crafts"
-  start: "2026-12-12T12:00:00-08:00"
-  end: "2026-12-12T14:00:00-08:00"
-  place: "Santa's Workshop, The Village at Totem Lake, Kirkland"
-  same_as: "https://www.eventbrite.com/e/elf-workshops-tickets-2004685311732"
-  card: "elf-workshops-totem-lake"
 - name: "Story Time with Mrs. Claus at Barnes & Noble Totem Lake"
   ages: "Kids"
   setting: "Indoor"
@@ -677,27 +635,6 @@
   same_as: https://secure.rec1.com/WA/city-of-kirkland/catalog/index/1fc4d76c6da6b9b5e19b8c494e086e39?filter=c2VhcmNoPWNlcmVhbCUyMHdpdGglMjBzYW50YQ==
   card: kirkland-cereal-with-santa-dec-12
   heading_id: kirkland-cereal-with-santa-dec-12
-- name: "Reading with Rover at Kingsgate Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "free"
-  start: "2026-12-05T13:00:00-08:00"
-  end: "2026-12-05T14:00:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6af244339dbc2b002c948484"
-  card: "kingsgate-reading-with-rover-dec-5"
-  heading_id: "kingsgate-reading-with-rover-dec-5"
-  when: "Sat Dec 5 · 1:00–2:00 p.m."
-  blurbs:
-  - "Kids sign up for a 15-minute slot to read aloud to a certified therapy dog, with slots at 1:00, 1:15, 1:30 and 1:45. Free, registration required."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6af244339dbc2b002c948484"
-    label: "Reading with Rover"
-  description: "Kids sign up for a 15-minute slot to read aloud to a certified therapy dog, with slots at 1:00, 1:15, 1:30 and 1:45. Free, registration required."
-  hub_blurb: "Book a 15-minute slot to read aloud to a therapy dog."
 - name: "Breakfast with Santa at Serious Pie"
   cost: "$60"
   setting: "Indoor"
@@ -773,3 +710,24 @@
     label: "Chabad of Kirkland Chanukah"
   description: "A grand menorah lighting on the lawn in front of Cinemark for the sixth night of Hanukkah, with a Judah Maccabee mascot, klezmer music and dancing, an LED photo booth, doughnuts, dreidels and gelt. Free, hosted by Chabad of Kirkland."
   hub_blurb: "A menorah lighting with klezmer, doughnuts and dreidels at Totem Lake."
+- name: "Teen Book Talk at Kirkland Library"
+  cost: "Free"
+  ages: "Teens"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "books"
+  start: "2026-12-16T14:30:00-08:00"
+  end: "2026-12-16T15:30:00-08:00"
+  place: "Kirkland Library, 308 Kirkland Ave"
+  same_as: "https://kcls.bibliocommons.com/events/6a960cce69166f088b96560f"
+  card: "kirkland-teen-book-talk-dec-16"
+  heading_id: "kirkland-teen-book-talk-dec-16"
+  when: "Wed Dec 16 · 2:30–3:30 p.m."
+  blurbs:
+  - "Tweens and teens bring whatever they are reading to the Kirkland Library to swap opinions and recommendations. No assigned book, with snacks from the Friends of the Library. Free."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6a960cce69166f088b96560f"
+    label: "Teen Book Talk"
+  description: "Tweens and teens bring whatever they are reading to the Kirkland Library to swap opinions and recommendations. No assigned book, with snacks from the Friends of the Library. Free."
+  hub_blurb: "Tweens and teens swap book picks, no assigned reading."

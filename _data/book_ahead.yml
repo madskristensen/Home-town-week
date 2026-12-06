@@ -22,22 +22,6 @@
     alt: Light sculptures along a path at Bellevue Botanical Garden.
     credit: "Photo: Steven Pavlov, CC BY 4.0"
     credit_url: "https://commons.wikimedia.org/wiki/File:Garden_d%E2%80%99Lights_2008_at_the_Bellevue_Botanical_Garden,_img011.jpg"
-- id: north-pole-limited
-  name: North Pole Limited Santa Train
-  city: north-bend
-  address: "North Bend Depot, 205 E McClellan St"
-  start: "2026-11-28"
-  end: "2026-12-20"
-  when: "Sat Nov 28 and Sun Nov 29, Sat Dec 5 to Mon Dec 7, Sat Dec 12 and Sun Dec 13, and Sat Dec 19 and Sun Dec 20"
-  description: "A Santa train from the North Bend Depot, about two hours, with time in the Train Shed, a visit with Santa in the Chapel Car, a gift, cookies, and a hot drink. Tickets are $39 for ages 2 and up. Children under 2 do not need a ticket. These usually sell out before the first departure. The museum does not refund a ticket unless the train does not run."
-  source: https://shop.trainmuseum.org/Events.aspx
-  source_label: Tickets
-  last_verified: "2026-10-01"
-  photo:
-    image: /assets/images/snoqualmie/train-shed.webp
-    alt: Historic rail cars inside the Train Shed Exhibit Hall at the Northwest Railway Museum in Snoqualmie.
-    credit: "Photo: Steven Pavlov, CC BY-SA 4.0"
-    credit_url: "https://commons.wikimedia.org/wiki/File:2025-05-24,_Train_Shed_Exhibit_Hall,_Northwest_Railway_Museum_(Snoqualmie,_Washington),_142029.jpg"
 - id: kidstage-footloose
   name: Village Theatre KIDSTAGE Footloose
   city: issaquah
