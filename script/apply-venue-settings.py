@@ -57,7 +57,7 @@ NOT_FREE_RE = re.compile(
 )
 NO_SIGNUP_RE = re.compile(
     r"no registration|registration is not required|registration not required|"
-    r"no advance registration|no tickets|not a ticket|walk-?up|"
+    r"no advance registration|no tickets?|not a ticket|walk-?up|"
     r"(?:do not|don't|does not) need (?:a )?tickets?",
     re.I,
 )

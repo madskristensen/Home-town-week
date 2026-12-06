@@ -25,7 +25,9 @@ def load(name, filename):
 
 match_score = load("check_events", "check-events.py").match_score
 infer_date = load("prune_past_events", "prune-past-events.py").infer_date
-infer_setting = load("apply_venue_settings", "apply-venue-settings.py").infer_setting
+venue_settings = load("apply_venue_settings", "apply-venue-settings.py")
+infer_setting = venue_settings.infer_setting
+confirmed_signup = venue_settings.confirmed_signup
 
 RULES = json.loads((ROOT / "test" / "fixtures" / "rules.json").read_text(encoding="utf-8"))
 MONTHS = {
@@ -63,7 +65,20 @@ def main():
         label = infer_setting(row["name"], row["place"], row["blurb"], row["tags"], row["same_as"])
         if label != row["label"]:
             raise SystemExit(f"setting {row['name']!r}: {label!r} != {row['label']!r}")
-    print(f"shared rules ok ({len(RULES['match_score'])} names, {len(RULES['year'])} years, {len(RULES['dst'])} dst, {len(RULES['settings'])} settings)")
+    signup_cases = [
+        ("Train Shed Story Time", "No ticket needed.", False),
+        ("Free Wednesday at the Train Shed", "No ticket and no reservation.", False),
+        ("Story Time", "No ticket purchase necessary.", False),
+        ("Free Admission Wednesdays", "No tickets required.", False),
+        ("Yuletide Express", "Everyone age 2 and up needs a ticket.", True),
+        ("North Pole Limited", "Everyone age 2 and up needs a ticket. North Pole Limited is fully booked.", True),
+        ("Library program", "Free, no registration.", False),
+    ]
+    for name, blurb, expected in signup_cases:
+        got = confirmed_signup(None, blurb, name)
+        if got != expected:
+            raise SystemExit(f"signup {name!r} {blurb!r}: {got!r} != {expected!r}")
+    print(f"shared rules ok ({len(RULES['match_score'])} names, {len(RULES['year'])} years, {len(RULES['dst'])} dst, {len(RULES['settings'])} settings, {len(signup_cases)} signup)")
     return 0
 
 
