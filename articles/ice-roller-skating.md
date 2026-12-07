@@ -115,7 +115,7 @@ places:
     image_source: https://www.bowlandskate.com/hours
 ---
 
-Skating is one of the best wet-weather outings around here. There is one big outdoor holiday rink in Bellevue, three year-round ice rinks run by Sno-King, and a roller rink in Issaquah, with two more roller rinks a drive away. Every detail below is from each rink's own site.
+Sammamish and Issaquah have no ice rink of their own. The closest ice is one of Sno-King's three year-round arenas in Snoqualmie, Kirkland, and Renton, or the covered holiday rink in Bellevue Downtown Park through January 18. For roller skating, Rock and Roll Rink is on East Lake Sammamish Parkway in Issaquah, with two more roller rinks a drive away. Every detail below is from each rink's own site.
 
 A few things hold almost everywhere. Book online, since most rinks sell timed sessions and walk-up spots can run out. Bring warm socks, gloves, and a helmet if your kids have one. Most rinks will not let you carry a toddler while you skate, so very little ones do better with a walker or a parent holding their hands.
 
