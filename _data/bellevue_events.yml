@@ -45,33 +45,6 @@
     \ snow, music, toy drummers, and dancers run every night from Nov 27 through Dec 24. Parking in the\
     \ Collection garages is free."
   hub_blurb: "A free nightly parade on Bellevue Way for all ages, starting at 7:00 p.m."
-- name: "Robin Hood"
-  cost: "$15"
-  ages: "All ages"
-  signup: true
-  sensory: true
-  setting: "Indoor"
-  start: "2026-11-27T19:00:00-08:00"
-  end: "2026-12-06T14:00:00-08:00"
-  place: "Bellevue Youth Theatre, 16051 NE 10th St"
-  same_as: "https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre/bellevue-youth-theatre-productions"
-  card: "robin-hood"
-  order: "46"
-  heading_id: "robin-hood"
-  when: "Fri Nov 27 through Sun Dec 6"
-  blurbs:
-  - "Bellevue Youth Theatre’s Robin Hood, for audiences of all ages. Tickets are $15, seats are reserved,\
-    \ and sales are final. The sensory-friendly show is Sat Nov 28 at 5:00 p.m. Other shows are Fri Nov\
-    \ 27 at 7:00 p.m., Sun Nov 29 at 2:00 p.m., Fri Dec 4 at 7:00 p.m., Sat Dec 5 at 2:00 and 7:00 p.m.,\
-    \ and Sun Dec 6 at 2:00 p.m."
-  links:
-  - href: "https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre/bellevue-youth-theatre-productions"
-    label: "Performances"
-  description: "Bellevue Youth Theatre's Robin Hood, for audiences of all ages. Tickets are $15, seats\
-    \ are reserved, and sales are final. The sensory-friendly show is Sat Nov 28 at 5:00 p.m. Other shows\
-    \ are Fri Nov 27 at 7:00 p.m., Sun Nov 29 at 2:00 p.m., Fri Dec 4 at 7:00 p.m., Sat Dec 5 at 2:00\
-    \ and 7:00 p.m., and Sun Dec 6 at 2:00 p.m."
-  hub_blurb: "Bellevue Youth Theatre's Robin Hood, for audiences of all ages."
 - name: "Garden d'Lights"
   setting: "Outdoor"
   signup: true
@@ -255,14 +228,15 @@
   - "santa"
   organizer: "Souvenir Photograph"
   organizer_url: "https://www.spphotostation.com/"
-  start: "2026-12-06T10:00:00-08:00"
-  end: "2026-12-06T11:30:00-08:00"
+  start: "2026-12-13T10:00:00-08:00"
+  end: "2026-12-13T11:30:00-08:00"
   place: "Marketplace at Factoria, 4053 Factoria Mall SE"
   same_as: "https://www.spphotostation.com/book/marketplace-at-factoria"
   card: "silent-santa-marketplace-factoria"
   heading_id: "silent-santa-marketplace-factoria"
   heading_id: "silent-santa-marketplace-factoria"
-  when: "Sun Dec 6 and Dec 13 · 10:00–11:30 a.m."
+  heading_id: "silent-santa-marketplace-factoria"
+  when: "Sun Dec 13 · 10:00–11:30 a.m."
   blurbs:
   - "Quiet, sensory-friendly Santa photo visits before the regular Sunday hours, for kids who do better without crowds and noise. Book ahead; photo packages are paid."
   links:
@@ -270,20 +244,6 @@
     label: "Book Silent Santa"
   description: "Quiet, sensory-friendly Santa photo visits before the regular Sunday hours, for kids who do better without crowds and noise. Book ahead; photo packages are paid."
   hub_blurb: "Quiet, sensory-friendly Santa photos on Sunday mornings."
-- name: "Silent Santa at Marketplace at Factoria"
-  setting: "Indoor"
-  signup: true
-  sensory: true
-  tags:
-  - "santa"
-  organizer: "Souvenir Photograph"
-  organizer_url: "https://www.spphotostation.com/"
-  start: "2026-12-13T10:00:00-08:00"
-  end: "2026-12-13T11:30:00-08:00"
-  place: "Marketplace at Factoria, 4053 Factoria Mall SE"
-  same_as: "https://www.spphotostation.com/book/marketplace-at-factoria"
-  card: "silent-santa-marketplace-factoria"
-  heading_id: "silent-santa-marketplace-factoria"
 - name: "Santa Paws at Marketplace at Factoria"
   setting: "Indoor"
   tags:
@@ -374,14 +334,14 @@
   - "christmas"
   - "holiday-lights"
   organizer: "SplashTimesFun"
-  organizer_url: "https://facebook.com/events/s/holiday-lights-snow-a-mini-gol/3032965487037778/"
-  start: "2026-12-06T14:00:00-08:00"
-  end: "2026-12-06T16:00:00-08:00"
+  organizer_url: "https://facebook.com/events/s/holiday-lights-snow-a-mini-gol/1159677076393215/"
+  start: "2026-12-13T14:00:00-08:00"
+  end: "2026-12-13T16:00:00-08:00"
   place: "Crossroads Park, 999 164th Ave NE, Bellevue"
-  same_as: "https://bellevuewa.gov/events/holiday-lights-snow-mini-golf-experience"
+  same_as: "https://bellevuewa.gov/events/holiday-lights-snow-mini-golf-experience-0"
   card: "holiday-mini-golf-crossroads-park"
   heading_id: "holiday-mini-golf-crossroads-park"
-  when: "Sun Dec 6 and Sun Dec 13 · 2:00–4:00 p.m."
+  when: "Sun Dec 13 · 2:00–4:00 p.m."
   blurbs:
   - "A free nine-hole holiday mini golf course pops up on the Crossroads Park plaza, with LED lights, decorations, silly obstacles, and snow bubbles. Drop in for a round with the kids."
   links:
@@ -389,21 +349,6 @@
     label: "Holiday Lights and Snow Mini Golf"
   description: "A free nine-hole holiday mini golf course pops up on the Crossroads Park plaza, with LED lights, decorations, silly obstacles, and snow bubbles. Drop in for a round with the kids."
   hub_blurb: "Free holiday mini golf with lights and snow bubbles at Crossroads Park."
-- name: "Holiday Lights and Snow Mini Golf"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Outdoor"
-  tags:
-  - "free"
-  - "christmas"
-  - "holiday-lights"
-  organizer: "SplashTimesFun"
-  organizer_url: "https://facebook.com/events/s/holiday-lights-snow-a-mini-gol/1159677076393215/"
-  start: "2026-12-13T14:00:00-08:00"
-  end: "2026-12-13T16:00:00-08:00"
-  place: "Crossroads Park, 999 164th Ave NE, Bellevue"
-  same_as: "https://bellevuewa.gov/events/holiday-lights-snow-mini-golf-experience-0"
-  card: "holiday-mini-golf-crossroads-park"
 - name: "Bellevue New Year's Eve Night Market"
   cost: "Free"
   setting: "Outdoor"
@@ -441,7 +386,7 @@
   heading_id: "bellevue-festival-of-the-nativity"
   when: "Sat Dec 5 through Sun Dec 13 · 1:00–9:00 p.m."
   blurbs:
-  - "More than 500 nativity sets from around the world, nearly 150 Christmas trees, and daily live music, plus kid-friendly nativities and a costume photo backdrop. Free. The Messiah sing-along is Dec 6 at 7 p.m."
+  - "More than 500 nativity sets from around the world, nearly 150 Christmas trees, and daily live music, plus kid-friendly nativities and a costume photo backdrop. Free."
   links:
   - href: "https://www.bellevuefestivalofthenativity.com/"
     label: "Festival of the Nativity"
@@ -451,7 +396,7 @@
     credit: "Image: Bellevue Festival of the Nativity"
     source: "https://www.bellevuefestivalofthenativity.com/"
     license: "organizer"
-  description: "More than 500 nativity sets from around the world, nearly 150 Christmas trees, and daily live music, plus kid-friendly nativities and a costume photo backdrop. Free. The Messiah sing-along is Dec 6 at 7 p.m."
+  description: "More than 500 nativity sets from around the world, nearly 150 Christmas trees, and daily live music, plus kid-friendly nativities and a costume photo backdrop. Free."
   hub_blurb: "500 nativity sets, Christmas trees, music, and kids' activities."
 - name: "Christmas Ship at Meydenbauer Bay Park"
   cost: "Free"
@@ -502,28 +447,6 @@
     label: "LEGO Block Party"
   description: "An open LEGO build where the library brings the bricks. Stay the whole time or pop in for a few minutes. Ages 4 and up, free, no registration, and space is limited."
   hub_blurb: "A drop-in LEGO build at Newport Way Library."
-- name: Hanukkah Menorah Lighting in Downtown Bellevue
-  cost: Free
-  setting: "Outdoor"
-  tags:
-  - free
-  - hanukkah
-  organizer: Chabad of Downtown Bellevue
-  organizer_url: https://www.chabaddowntownbellevue.org/
-  start: '2026-12-06T16:30:00-08:00'
-  end: '2026-12-06T17:30:00-08:00'
-  place: 510 Bellevue Way NE, Bellevue (former Bellevue Arts Museum)
-  same_as: https://www.chabaddowntownbellevue.org/menorah
-  card: chabad-downtown-bellevue-menorah-dec-6
-  heading_id: chabad-downtown-bellevue-menorah-dec-6
-  when: Sun Dec 6 · 4:30 p.m.
-  blurbs:
-  - Chabad of Downtown Bellevue lights a public menorah on the third night of Hanukkah, with songs, hot drinks, and Hanukkah giveaways for the whole family. Free; RSVP on the Chabad page helps them plan.
-  links:
-  - href: https://www.chabaddowntownbellevue.org/menorah
-    label: Chabad of Downtown Bellevue
-  description: Chabad of Downtown Bellevue lights a public menorah on the third night of Hanukkah, with songs, hot drinks, and Hanukkah giveaways for the whole family. Free; RSVP on the Chabad page helps them plan.
-  hub_blurb: A free family menorah lighting with songs and hot drinks.
 - name: Dinner and Dancing at KidsQuest
   cost: $10 to $20
   setting: Indoor
@@ -718,31 +641,6 @@
     label: Register
   description: Kids ages 4 to 8 ride toy tractors, sit in a real one for a photo, watch farm equipment work, and make a tractor craft. One child and one adult per team; $25 residents, $30 others (program 16098).
   hub_blurb: Toy tractors, a real tractor photo, and a craft for ages 4 to 8.
-- name: Creature Crafts at Lewis Creek Park
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  signup: true
-  tags:
-  - free
-  - nature
-  - crafts
-  start: '2026-12-06T10:30:00-08:00'
-  end: '2026-12-06T11:30:00-08:00'
-  place: Lewis Creek Park Visitor Center, 5808 Lakemont Blvd SE
-  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
-  card: lewis-creek-creature-crafts-dec-6
-  heading_id: lewis-creek-creature-crafts-dec-6
-  when: Sun Dec 6 · 10:30–11:30 a.m.
-  blurbs:
-  - A free nature craft hour at Lewis Creek for ages 3 to 7, with a take-home craft and hands-on activities about a new animal topic. Register each child and adult (program 15872).
-  links:
-  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
-    label: Activity guide
-  - href: https://register.bellevuewa.gov
-    label: Register
-  description: A free nature craft hour at Lewis Creek for ages 3 to 7, with a take-home craft and hands-on activities about a new animal topic. Register each child and adult (program 15872).
-  hub_blurb: A free nature craft hour for ages 3 to 7.
 - name: "Crafternoon and Supply Swap at Newport Way Library"
   cost: "Free"
   ages: "All ages"
@@ -810,3 +708,23 @@
     label: "Community Showcase"
   description: "A free morning from a local nonprofit where young authors share their books, kids do nature crafts and games in the garden, and parents can join a panel. Snacks and a light lunch are provided. Register ahead."
   hub_blurb: "Young authors, nature crafts, and a light lunch at the Botanical Garden, free with registration."
+- name: LEGO Brick Builders at Bellevue Library
+  cost: Free
+  setting: Indoor
+  tags:
+  - free
+  - stem
+  start: '2026-12-09T13:30:00-08:00'
+  end: '2026-12-09T14:30:00-08:00'
+  place: Bellevue Library, 1111 110th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6a921fad2dac6e0037228090
+  card: lego-brick-builders-bellevue-dec-9
+  heading_id: lego-brick-builders-bellevue-dec-9
+  when: Wed Dec 9 · 1:30–2:30 p.m.
+  blurbs:
+  - An open LEGO build at the Bellevue Library. Stay the full hour or stop in for a few minutes; the library supplies the bricks. All ages with an adult, free, no registration.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6a921fad2dac6e0037228090
+    label: LEGO Brick Builders
+  description: An open LEGO build at the Bellevue Library. Stay the full hour or stop in for a few minutes; the library supplies the bricks. All ages with an adult, free, no registration.
+  hub_blurb: Drop-in LEGO building for all ages at the Bellevue Library.

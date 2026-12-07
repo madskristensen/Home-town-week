@@ -159,3 +159,23 @@
     label: "Willy Wonka tickets"
   description: "A sponsored $5 screening of the 1971 Willy Wonka (rated G) at the historic North Bend Theatre. A sweet pick for a family movie night, with open seating."
   hub_blurb: "A $5 family screening of the 1971 Willy Wonka."
+- name: North Bend Menorah Lighting
+  cost: Free
+  setting: Outdoor
+  tags:
+  - free
+  - hanukkah
+  start: '2026-12-10'
+  end: '2026-12-10'
+  place: Si View Park, 400 SE Orchard Dr, North Bend
+  same_as: https://www.chabadissaquah.com/templates/section_cdo/aid/7562943/jewish/Chanukah-5787.htm
+  card: north-bend-menorah-lighting-dec-10
+  heading_id: north-bend-menorah-lighting-dec-10
+  when: Thu Dec 10
+  blurbs:
+  - Chabad of the Central Cascades lights a menorah at Si View Park on the seventh night of Hanukkah, with music, donuts, and squishy giveaways. Free.
+  links:
+  - href: https://www.chabadissaquah.com/templates/section_cdo/aid/7562943/jewish/Chanukah-5787.htm
+    label: Chabad of the Central Cascades Chanukah
+  description: Chabad of the Central Cascades lights a menorah at Si View Park on the seventh night of Hanukkah, with music, donuts, and squishy giveaways. Free.
+  hub_blurb: A free menorah lighting with music and donuts at Si View Park.

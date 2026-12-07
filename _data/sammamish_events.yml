@@ -1,23 +1,3 @@
-- name: "Elementary Kid Crafternoon on Dec 6"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
-  tags:
-  - "free"
-  start: "2026-12-06T16:30:00-08:00"
-  end: "2026-12-06T17:30:00-08:00"
-  place: "Sammamish Library, 825 228th Ave SE"
-  same_as: "https://kcls.bibliocommons.com/events/6adac707901b02002cc48a9e"
-  card: "elementary-kid-crafternoon-sammamish-dec-6"
-  heading_id: "elementary-kid-crafternoon-sammamish-dec-6"
-  when: "Sun Dec 6 · 4:30–5:30 p.m."
-  blurbs:
-  - "Drop in to craft with other elementary schoolers ages 6 to 12, for a few minutes or the whole hour. The library has materials while they last, or bring your own project. Free."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6adac707901b02002cc48a9e"
-    label: "Elementary Kid Crafternoon"
-  description: "Drop in to craft with other elementary schoolers ages 6 to 12, for a few minutes or the whole hour. The library has materials while they last, or bring your own project. Free."
-  hub_blurb: "Drop-in crafting for ages 6 to 12 at the library."
 - name: "Teens Around the Fire"
   cost: "Free"
   ages: "Teens"
@@ -60,33 +40,6 @@
     label: "Frosty Fest 2026"
   description: "Sammamish Parks' free family night: wear cozy pajamas, make an ornament, meet Frozen characters, then settle in for a movie with popcorn and cocoa. Food trucks on site. The city lists both 4 to 7 and 5 to 8 p.m., so check before you go."
   hub_blurb: "A free pajama movie night with Frozen characters, cocoa, and crafts."
-- name: "Holidays in Sammamish: Sammamish Symphony Orchestra"
-  cost: "$20"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "christmas"
-  - "music"
-  start: "2026-12-06T14:00:00-08:00"
-  end: "2026-12-06T16:00:00-08:00"
-  place: "Eastlake Performing Arts Center, 400 228th Ave NE"
-  same_as: "https://www.sammamishsymphony.org/"
-  card: "holidays-in-sammamish-symphony-2026"
-  heading_id: "holidays-in-sammamish-symphony-2026"
-  when: "Sun Dec 6 · 2:00 p.m."
-  blurbs:
-  - "The community orchestra's holiday concert mixes carols, holiday songs from big movies, Hansel and Gretel excerpts, and a few surprises. Adults $20; youth 5 to 18 get in free."
-  links:
-  - href: "https://www.sammamishsymphony.org/"
-    label: "Sammamish Symphony Orchestra"
-  photo:
-    src: "/assets/images/sammamish/sammamish-symphony-holidays-2026.png"
-    alt: "Holidays in Sammamish concert poster with an old engraving of a family gathered around a candlelit Christmas tree."
-    credit: "Image: Sammamish Symphony Orchestra"
-    source: "https://www.sammamishsymphony.org/"
-    license: "organizer"
-  description: "The community orchestra's holiday concert mixes carols, holiday songs from big movies, Hansel and Gretel excerpts, and a few surprises. Adults $20; youth 5 to 18 get in free."
-  hub_blurb: "A holiday orchestra concert with movie songs and carols; youth 5 to 18 free."
 - name: "Elementary Kid Crafternoon on Dec 13"
   cost: "Free"
   ages: "Kids"
@@ -108,3 +61,44 @@
     label: "Elementary Kid Crafternoon"
   description: "Elementary schoolers ages 6 to 12 drop in to craft together, for a few minutes or the full hour. The library sets out materials while they last, or bring your own project. Free."
   hub_blurb: "Drop-in crafting for ages 6 to 12 at the library."
+- name: Dungeons & Dragons Club for Teens and Tweens at Sammamish Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - games
+  start: '2026-12-18T16:00:00-08:00'
+  end: '2026-12-18T17:30:00-08:00'
+  place: Sammamish Library, 825 228th Ave SE
+  same_as: https://kcls.bibliocommons.com/events/6a5e91441bbbb30f3e80a7db
+  card: dnd-club-sammamish-dec-18
+  heading_id: dnd-club-sammamish-dec-18
+  when: Fri Dec 18 · 4:00–5:30 p.m.
+  blurbs:
+  - A drop-in Dungeons & Dragons table for ages 11 to 17, with librarians helping form parties by age and skill. The library brings the dice and books. Free, no registration, space limited.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6a5e91441bbbb30f3e80a7db
+    label: Dungeons & Dragons Club
+  description: A drop-in Dungeons & Dragons table for ages 11 to 17, with librarians helping form parties by age and skill. The library brings the dice and books. Free, no registration, space limited.
+  hub_blurb: Drop-in D&D for ages 11 to 17 at the library.
+- name: 'Sammamish Teen Talks: India on the Runway'
+  cost: Free
+  setting: Indoor
+  tags:
+  - free
+  - crafts
+  start: '2026-12-19T14:00:00-08:00'
+  end: '2026-12-19T16:00:00-08:00'
+  place: Sammamish Library, 825 228th Ave SE
+  same_as: https://kcls.bibliocommons.com/events/6b11b3e1a2cc91003a520aa1
+  card: india-on-the-runway-sammamish-dec-19
+  heading_id: india-on-the-runway-sammamish-dec-19
+  when: Sat Dec 19 · 2:00–4:00 p.m.
+  blurbs:
+  - A teen-led workshop and exhibit on Indian fabrics and fashion history at the Sammamish Library. Families can try henna-style beading, bracelet making, and stamping with natural dyes. Free.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b11b3e1a2cc91003a520aa1
+    label: India on the Runway
+  description: A teen-led workshop and exhibit on Indian fabrics and fashion history at the Sammamish Library. Families can try henna-style beading, bracelet making, and stamping with natural dyes. Free.
+  hub_blurb: Teen-led Indian fashion workshop with bracelet making and natural-dye stamping.

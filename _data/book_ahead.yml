@@ -55,23 +55,6 @@
     alt: The historic Snoqualmie Depot, home of the Northwest Railway Museum.
     credit: "Photo: Joe Mabel, CC BY-SA 3.0"
     credit_url: https://commons.wikimedia.org/wiki/File:Snoqualmie_Depot_01.jpg
-- id: issaquah-nutcracker
-  name: Issaquah Dance Theatre Ensemble The Nutcracker
-  city: issaquah
-  address: "Longman Performing Arts Center, Issaquah High School"
-  start: "2026-12-05"
-  end: "2026-12-06"
-  when: "Sat Dec 5 and Sun Dec 6"
-  ticket_line: "A ticket price is not posted yet."
-  description: "Issaquah Dance Theatre Ensemble's Nutcracker at Longman Performing Arts Center. Each day has an 11 a.m. one-hour show for a young audience, plus full shows at 1:30 p.m. and 5:30 p.m. A ticket price is not posted yet. Children under 2 on a lap do not need a ticket. Sales are final, and an exchange is $15."
-  source: https://www.issaquahdance.com/nutcracker
-  source_label: Tickets
-  last_verified: "2026-10-01"
-  photo:
-    image: /assets/images/issaquah/issaquah-high-school.webp
-    alt: Issaquah High School, a long brick building with a covered walkway.
-    credit: "Photo: Nrunje, CC BY-SA 4.0"
-    credit_url: https://commons.wikimedia.org/wiki/File:Issaquah_High_School.jpg
 - id: ibt-nutcracker
   name: International Ballet Theatre The Nutcracker
   city: bellevue

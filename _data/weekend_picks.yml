@@ -1,15 +1,14 @@
-# Home-page picks. Sunday Dec 6, 2026 first (today), then Friday Dec 11
-# through Sunday Dec 13, 2026. The build skips a pick once it has ended,
-# so the Dec 11-13 picks take over on Monday.
+# Home-page picks for Friday Dec 11 through Sunday Dec 13, 2026.
+# The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Snowflake Lane
-- city: kirkland
-  name: Glow Menorah Lighting at Kirkland Marina Park
-- city: renton
-  name: Chanukah Village at The Landing
 - city: bellevue
-  name: Robin Hood
+  name: Christmas Ship at Meydenbauer Bay Park
+- city: renton
+  name: Santa House
+- city: kirkland
+  name: A Christmas Story
 - city: kirkland
   name: Reindeer and Reels
 - city: redmond
