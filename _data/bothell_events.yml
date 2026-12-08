@@ -75,7 +75,7 @@
   cost: "Free"
   ages: "All ages"
   setting: "Outdoor"
-  signup: true
+  signup: false
   tags:
   - "free"
   - "nature"
@@ -90,11 +90,11 @@
   heading_id: "cosee-christmas-bird-count-dec-19"
   when: "Sat Dec 19 · 8:30 a.m.–12:30 p.m."
   blurbs:
-  - "Join UW Bothell's CoSEE for a community science bird count across the campus habitats, starting in front of the Activities and Recreation Center. Stay for 1, 2, or 4 hours. Beginners welcome, with a few binoculars to borrow. All ages. Free, with a ticket on Eventbrite."
+  - "Join UW Bothell's CoSEE for a community science bird count across the campus habitats. Stay for 1, 2, or 4 hours. Beginners welcome, and a few binoculars are available to borrow. All ages, free."
   links:
   - href: "https://www.eventbrite.com/e/christmas-bird-count-tickets-2005987003126"
     label: "Christmas Bird Count with CoSEE"
-  description: "Join UW Bothell's CoSEE for a community science bird count across the campus habitats, starting in front of the Activities and Recreation Center. Stay for 1, 2, or 4 hours. Beginners welcome, with a few binoculars to borrow. All ages. Free, with a ticket on Eventbrite."
+  description: "Join UW Bothell's CoSEE for a community science bird count across the campus habitats. Stay for 1, 2, or 4 hours. Beginners welcome, and a few binoculars are available to borrow. All ages, free."
   hub_blurb: "A free community science bird count on the UW Bothell campus, beginners welcome."
 - name: "Little Builders at Bothell Library"
   cost: "Free"
