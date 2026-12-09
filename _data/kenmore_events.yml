@@ -133,3 +133,23 @@
     label: "Scarf Making Event"
   description: "Neighbors tie no-sew fleece scarves and write cheerful notes for families staying at Mary's Place. Kids of any age can cut tassels or decorate cards, and all supplies are provided. Gently used winter coats, hats, and gloves are welcome too. Free."
   hub_blurb: "Tie fleece scarves and decorate cards for families at Mary's Place."
+- name: "Family Play Day at Kenmore Library"
+  cost: "Free"
+  ages: "Toddlers"
+  setting: "Indoor"
+  tags:
+  - "free"
+  start: "2027-01-13T10:00:00-08:00"
+  end: "2027-01-13T12:00:00-08:00"
+  place: "Kenmore Library, 6531 NE 181st St"
+  same_as: "https://kcls.bibliocommons.com/events/6b185168c3c08a00336a8713"
+  card: "family-play-day-kenmore-jan-13"
+  heading_id: "family-play-day-kenmore-jan-13"
+  when: "Wed Jan 13 · 10:00 a.m.–noon"
+  blurbs:
+  - "A relaxed morning of free play with toys, blocks, and stuffies for kids 3 to 6 and their grown-ups, and a nice way to meet other local families. Free, no registration, space is limited."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b185168c3c08a00336a8713"
+    label: "Family Play Day"
+  description: "A relaxed morning of free play with toys, blocks, and stuffies for kids 3 to 6 and their grown-ups, and a nice way to meet other local families. Free, no registration, space is limited."
+  hub_blurb: "Free play with toys and blocks for kids 3 to 6 and their grown-ups."

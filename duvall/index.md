@@ -4,5 +4,5 @@ title: Duvall
 city: duvall
 state: wa
 description: Upcoming family events in Duvall on the Eastside.
-hook: "Teens can draw over donuts at the library Dec 8, and the library's Art Cart rolls out Dec 9. Duvall Performing Arts opens The Nutcracker Dec 12, and a LEGO Block Party is Dec 17."
+hook: "Duvall Performing Arts opens The Nutcracker Dec 12, and teens can join Anime Club at the library Dec 13. A LEGO Block Party is Dec 17, and kids can make a wonder jar Dec 21."
 ---
