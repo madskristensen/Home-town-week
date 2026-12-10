@@ -90,25 +90,6 @@
   source: "https://evergreenchristmaslights.com/"
   free: true
   last_verified: "2026-09-29"
-- id: keeners-christmas
-  name: "Keener's Christmas Lights"
-  type: house
-  map: true
-  city: bothell
-  address: "16504 112th Pl NE"
-  lat: 47.748037
-  lng: -122.191595
-  description: "A drive-through display on a looping driveway. Donations are welcome, including canned food, and visitors stay in the car."
-  nights: "Last seen 2025, Dec 1 to 31."
-  hours: "6 to 10 p.m., weather permitting"
-  photo:
-    image: /assets/images/lights/keeners.webp
-    alt: "A house covered in blue, red, and white Christmas lights at night."
-    credit: "Photo: Seattle Refined"
-    credit_url: "https://seattlerefined.com/holiday/keeners-christmas-bothell-seattle"
-  source: "https://www.parentmap.com/things-to-do/best-holiday-light-displays-seattle/"
-  free: true
-  last_verified: "2026-09-30"
 - id: lights-at-the-landing
   name: "Lights at the Landing"
   type: park
@@ -518,21 +499,6 @@
   nights: "Nov 22 to Dec 31"
   hours: "Musical show 7 to 10 p.m. Other lights 6 to 7 p.m. and 10 to 11 p.m. Hours may change. Check before you go."
   source: "https://bestxmaslights.com/display/4605-108th-ave-ne-kirkland-wa-98033/"
-  free: true
-  last_verified: "2026-09-30"
-- id: joneses-caroling-lanterns
-  name: "The Joneses' Caroling Christmas Lanterns"
-  type: house
-  map: true
-  trust: owner
-  city: kirkland
-  address: "14143 129th Ave NE"
-  lat: 47.728113
-  lng: -122.168897
-  description: "About 16,000 lights and paper lanterns, set to music on 91.9 FM."
-  nights: "Through Jan 7"
-  hours: "4:30 to 10 p.m. Hours may change. Check before you go."
-  source: "https://bestxmaslights.com/display/14143-129th-ave-ne-kirkland-wa-98034/"
   free: true
   last_verified: "2026-09-30"
 - id: border-collie-christmas
