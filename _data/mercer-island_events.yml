@@ -196,28 +196,6 @@
     label: "A Season for Singing"
   description: "Children's musician Nancy Stewart leads a sing-along about holiday traditions from around the world, like why we deck the halls with holly. Family program for all ages with a grown-up. Free, no registration."
   hub_blurb: "A free family holiday sing-along about winter traditions at Mercer Island Library."
-- name: "Hanukkah Grandfriend Time"
-  cost: "Free"
-  ages: "Toddlers"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "free"
-  - "hanukkah"
-  start: "2026-12-10T10:00:00-08:00"
-  end: "2026-12-10T11:30:00-08:00"
-  place: "Stroum Jewish Community Center, 3801 East Mercer Way"
-  same_as: "https://sjcc.org/event/grandfriend-time-december"
-  card: "sjcc-hanukkah-grandfriend-time-2026"
-  heading_id: "sjcc-hanukkah-grandfriend-time-2026"
-  when: "Thu Dec 10 · 10:00–11:30 a.m."
-  blurbs:
-  - "Grandparents and grandfriends bring little ones ages 0 to 3 for Hanukkah stories, songs, treats, crafts, and playtime. Free; registration required."
-  links:
-  - href: "https://sjcc.org/event/grandfriend-time-december"
-    label: "Hanukkah Grandfriend Time"
-  description: "Grandparents and grandfriends bring little ones ages 0 to 3 for Hanukkah stories, songs, treats, crafts, and playtime. Free; registration required."
-  hub_blurb: "Hanukkah stories, songs, and crafts for grandparents and kids 0 to 3."
 - name: "Gingerbread House Fun"
   cost: "Free"
   ages: "Kids"
