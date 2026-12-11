@@ -251,3 +251,25 @@
     label: Sunday Crafternoon
   description: An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful Actions. Free, no registration.
   hub_blurb: An all-ages seasonal craft at the Redmond Library.
+- name: "Noon Year's Eve Balloon Drop at My Gym"
+  cost: "$35"
+  ages: "Kids"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "new-years"
+  organizer: "My Gym Bellevue-Redmond"
+  start: "2026-12-31T11:00:00-08:00"
+  end: "2026-12-31T12:15:00-08:00"
+  place: "My Gym Bellevue-Redmond, 4070 148th Ave NE"
+  same_as: "https://www.mygym.com/bellevue/articles/20946"
+  card: "my-gym-noon-years-eve-2026"
+  heading_id: "my-gym-noon-years-eve-2026"
+  when: "Thu Dec 31 · 11:00 a.m.–12:15 p.m."
+  blurbs:
+  - "A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free play, then a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast."
+  links:
+  - href: "https://www.mygym.com/bellevue/articles/20946"
+    label: "Noon Year's Eve at My Gym"
+  description: "A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free play, then a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast."
+  hub_blurb: "A noon countdown and balloon drop for little kids."
