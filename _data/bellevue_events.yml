@@ -653,6 +653,7 @@
 - name: "Candyland Family New Year's Eve at Forum Social House"
   ages: "All ages"
   setting: "Indoor"
+  cost: "Free"
   signup: true
   tags:
   - "new-years"
