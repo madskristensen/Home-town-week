@@ -5,5 +5,5 @@ city: snoqualmie
 state: wa
 hook_first: true
 description: Upcoming family events in Snoqualmie on the Eastside.
-hook: "Winter Lights glow nightly through Jan 1, and the Yuletide Express Santa Train runs through Dec 18. Mount Si High's drama club stages A Midsummer Night's Dream Dec 10 to 12, and Santa visits Dec 13."
+hook: "Winter Lights glow nightly through Jan 1, and the Yuletide Express Santa Train runs through Dec 18. Mount Si High's drama club closes A Midsummer Night's Dream Dec 12, and Santa visits Dec 13."
 ---

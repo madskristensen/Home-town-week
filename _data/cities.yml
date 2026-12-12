@@ -245,11 +245,11 @@
   slogan: "Welcome to Bothell for a day, or a lifetime."
   sources:
     - name: "City of Bothell calendar"
-      url: "https://www.bothellwa.gov/m/calendar"
+      url: "https://www.bothellwa.gov/calendar.aspx"
       type: city_hall
       format: ical
       feed_url: "https://www.bothellwa.gov/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar"
-      notes: "City and parks events at City Hall Plaza and city parks. Cloud agents often get 403 or an empty calendar on the iCal URL. Fetch that feed from the Grok Bot box with a normal browser user-agent. The HTML browse page is the same url field."
+      notes: "City and parks events at City Hall Plaza and city parks. Cloud agents often get 403 or an empty calendar on the iCal URL. Fetch that feed from the Grok Bot box with a normal browser user-agent. The HTML browse page is the url field; /m/calendar returned 502 Dec 10 to 12, 2026, so it moved to calendar.aspx."
     - name: "Anderson School"
       url: "https://www.mcmenamins.com/anderson-school"
       type: venue
@@ -385,11 +385,11 @@
   tagline: "A river town at the north end of the Snoqualmie Valley."
   sources:
     - name: "City of Duvall calendar"
-      url: "https://www.duvallwa.gov/m/calendar"
+      url: "https://www.duvallwa.gov/calendar.aspx"
       type: city_hall
       format: rss
       feed_url: "https://www.duvallwa.gov/RSSFeed.aspx?ModID=58&CID=All-0"
-      notes: "calendar.aspx redirects here. Mostly field reservations and meetings. Use it for a dated public event, not a practice slot."
+      notes: "/m/calendar returned 502 Dec 10 to 12, 2026; calendar.aspx loads directly. Mostly field reservations and meetings. Use it for a dated public event, not a practice slot."
     - name: "Duvall Library"
       url: "https://kcls.org/locations/duvall/"
       type: library
@@ -776,7 +776,7 @@
     - name: "Maple Valley Farmers Market"
       url: "https://www.maplevalleyfarmersmarket.com/"
       type: market
-      notes: "Saturdays 9:00 a.m. to 2:00 p.m., May 2 through Oct 31, 2026, at the Legacy Site."
+      notes: "Saturdays 9:00 a.m. to 2:00 p.m., May 2 through Oct 31, 2026, at the Legacy Site. The main site returned 500 Dec 10 to 12, 2026 (off season); the market's own Square page https://maple-valley-farmers-market.square.site/ works as a fallback for hours and season."
     - name: "Maple Valley Library"
       url: "https://kcls.org/locations/maple-valley/"
       type: library

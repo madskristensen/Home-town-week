@@ -27,66 +27,6 @@
     \ gun, and the holiday obstacles include bunny pajamas, a department-store Santa, and a frozen flagpole.\
     \ The run may be extended."
   hub_blurb: "Studio East's musical for a cast in grades 3 through 12."
-- name: "Solo Night"
-  setting: "Indoor"
-  start: "2026-12-11"
-  place: "Lake Washington High School Performing Arts Center, 12033 NE 80th St"
-  same_as: "https://www.lwhstheatre.com/"
-  card: "solo-night"
-  order: "41"
-  heading_id: "solo-night"
-  when: "Fri Dec 11"
-  blurbs:
-  - "Lake Washington High School students perform solos for a live audience."
-  links:
-  - href: "https://www.lwhstheatre.com/"
-    label: "LWHS Theatre"
-  description: "Lake Washington High School students perform solos for a live audience."
-  hub_blurb: "Lake Washington High School students perform solos for a live audience."
-- name: "Japanese Story Time at Kingsgate Library"
-  cost: "Free"
-  ages: "Toddlers"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "story-time"
-  start: "2026-12-11T10:30:00-08:00"
-  end: "2026-12-11T11:00:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6af245129dbc2b002c9484d3"
-  card: "japanese-story-time-kingsgate-dec-11"
-  heading_id: "japanese-story-time-kingsgate-dec-11"
-  when: "Fri Dec 11 · 10:30–11:00 a.m."
-  blurbs:
-  - "Picture books, songs, rhymes, and movement in Japanese for little ones, with all ages welcome alongside a grown-up. Free."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6af245129dbc2b002c9484d3"
-    label: "Japanese Story Time"
-  description: "Picture books, songs, rhymes, and movement in Japanese for little ones, with all ages welcome alongside a grown-up. Free."
-  hub_blurb: "Stories, songs, and rhymes in Japanese for little ones."
-- name: "Kids Hanukkah Glow Party"
-  cost: "Free"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "free"
-  - "hanukkah"
-  organizer: "Kol Ami"
-  organizer_url: "https://www.kolaminw.org/"
-  start: "2026-12-11T17:30:00-08:00"
-  end: "2026-12-11T18:30:00-08:00"
-  place: "Kol Ami, 308 4th Ave S"
-  same_as: "https://www.kolaminw.org/copy-of-community-events"
-  card: "kids-hanukkah-glow-party-dec-11"
-  heading_id: "kids-hanukkah-glow-party-dec-11"
-  when: "Fri Dec 11 · 5:30–6:30 p.m."
-  blurbs:
-  - "A free glow party for kids during Kol Ami's Hanukkah celebration, before a latke dinner (paid) and the grand menorah lighting at 7:30 p.m. RSVP on the Kol Ami page."
-  links:
-  - href: "https://www.kolaminw.org/copy-of-community-events"
-    label: "Kol Ami Hanukkah season"
-  description: "A free glow party for kids during Kol Ami's Hanukkah celebration, before a latke dinner (paid) and the grand menorah lighting at 7:30 p.m. RSVP on the Kol Ami page."
-  hub_blurb: "A free kids glow party at Kol Ami's Hanukkah celebration."
 - name: "Family Dance Party"
   cost: "Free"
   ages: "Kids"
@@ -337,34 +277,6 @@
     label: "Book Santa photos"
   description: "A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online to skip the line or just walk up. Print and digital packages are paid."
   hub_blurb: "Santa photos at The Village, booked ahead or walk-up."
-- name: Reindeer and Reels
-  cost: Free
-  setting: Outdoor
-  tags:
-  - free
-  - christmas
-  start: '2026-12-11T17:30:00-08:00'
-  end: '2026-12-11T20:30:00-08:00'
-  place: Peter Kirk Park, 202 3rd St
-  same_as: https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Reindeer-and-Reels
-  card: reindeer-and-reels-2026
-  heading_id: reindeer-and-reels-2026
-  when: Fri Dec 11 · 5:30–8:30 p.m.
-  blurbs:
-  - 'Kirkland''s new winter night in Peter Kirk Park: kids crafts, food trucks, real reindeer, a surprise
-    princess visit, and Frozen on the big outdoor screen. Free.'
-  links:
-  - href: https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Reindeer-and-Reels
-    label: Reindeer and Reels
-  photo:
-    src: /assets/images/themes/santa-reindeer.webp
-    alt: Statues of Santa Claus and a reindeer in the snow.
-    credit: 'Photo: Artaxerxes, CC BY 4.0'
-    source: https://commons.wikimedia.org/wiki/File:Santa_Claus_reindeer_statues_Swanzey_NH_January_2025.jpg
-    license: CC BY 4.0
-  description: 'Kirkland''s new winter night in Peter Kirk Park: kids crafts, food trucks, real reindeer,
-    a surprise princess visit, and Frozen on the big outdoor screen. Free.'
-  hub_blurb: Real reindeer, kids crafts, and Frozen on an outdoor screen in Peter Kirk Park.
 - name: "LEGO Brick Party at Kingsgate Library"
   cost: "Free"
   ages: "Kids"
@@ -442,40 +354,6 @@
     license: "organizer"
   description: "Kids make a hands-on holiday craft with Santa's elves inside Santa's Workshop at The Village. Free, but each child needs a 20-minute time slot; grown-ups helping do not."
   hub_blurb: "A free holiday craft with Santa's elves; book a 20-minute slot."
-- name: "Story Time with Mrs. Claus at Barnes & Noble Totem Lake"
-  ages: "Kids"
-  setting: "Indoor"
-  tags:
-  - "christmas"
-  - "story-time"
-  organizer: "The Village at Totem Lake"
-  start: "2026-12-11T17:00:00-08:00"
-  end: "2026-12-11T18:00:00-08:00"
-  place: "Barnes & Noble, The Village at Totem Lake, Kirkland"
-  same_as: "https://thevillageattotemlake.com/events/storytime-with-mrs-claus-at-barnes-noble"
-  card: "mrs-claus-storytime-totem-lake"
-  heading_id: "mrs-claus-storytime-totem-lake"
-  when: "Fri Dec 11 · 5:00 and 7:00 p.m."
-  blurbs:
-  - "Mrs. Claus and her elves read holiday stories at Barnes & Noble in The Village at Totem Lake, with sessions at 5 and 7 p.m. Pajamas encouraged."
-  links:
-  - href: "https://thevillageattotemlake.com/events/storytime-with-mrs-claus-at-barnes-noble"
-    label: "Story time with Mrs. Claus"
-  description: "Mrs. Claus and her elves read holiday stories at Barnes & Noble in The Village at Totem Lake, with sessions at 5 and 7 p.m. Pajamas encouraged."
-  hub_blurb: "Mrs. Claus and the elves read holiday stories, pajamas welcome."
-- name: "Story Time with Mrs. Claus at Barnes & Noble Totem Lake"
-  ages: "Kids"
-  setting: "Indoor"
-  tags:
-  - "christmas"
-  - "story-time"
-  organizer: "The Village at Totem Lake"
-  start: "2026-12-11T19:00:00-08:00"
-  end: "2026-12-11T20:00:00-08:00"
-  place: "Barnes & Noble, The Village at Totem Lake, Kirkland"
-  same_as: "https://thevillageattotemlake.com/events/storytime-with-mrs-claus-at-barnes-noble"
-  card: "mrs-claus-storytime-totem-lake"
-  heading_id: "mrs-claus-storytime-totem-lake"
 - name: "Sewing Reusable Handwarmers"
   cost: "Free"
   ages: "Teens"
@@ -633,3 +511,45 @@
     label: "Holiday Sing-Along"
   description: "Kirkland Library turns into a holiday karaoke stage for an all-ages sing-along of seasonal favorites. Bring the kids, grab a mic or just join the chorus. Free."
   hub_blurb: "An all-ages holiday karaoke sing-along at Kirkland Library."
+- name: "Create with Cubelets at Kingsgate Library"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "stem"
+  start: "2027-01-16T11:30:00-08:00"
+  end: "2027-01-16T12:30:00-08:00"
+  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
+  same_as: "https://kcls.bibliocommons.com/events/6b1c806b7e8dd0230b8f0f86"
+  card: "kingsgate-cubelets-jan-16"
+  heading_id: "kingsgate-cubelets-jan-16"
+  when: "Sat Jan 16 · 11:30 a.m.–12:30 p.m."
+  blurbs:
+  - "Kids 6 and up snap together Cubelets, little magnetic robot blocks that sense, light up, and roll, and see what their creation can do. Free drop-in at the library while supplies last."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b1c806b7e8dd0230b8f0f86"
+    label: "Create with Cubelets"
+  description: "Kids 6 and up snap together Cubelets, little magnetic robot blocks that sense, light up, and roll, and see what their creation can do. Free drop-in at the library while supplies last."
+  hub_blurb: "Build moving, sensing robots from snap-together blocks."
+- name: "After School Art: Marble Art Painting at Kingsgate Library"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "crafts"
+  start: "2027-01-13T15:00:00-08:00"
+  end: "2027-01-13T16:00:00-08:00"
+  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
+  same_as: "https://kcls.bibliocommons.com/events/6b1c8062c3c08a00336b6680"
+  card: "kingsgate-marble-art-jan-13"
+  heading_id: "kingsgate-marble-art-jan-13"
+  when: "Wed Jan 13 · 3:00–4:00 p.m."
+  blurbs:
+  - "Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and up, all supplies provided, and it may get messy. Free drop-in while supplies last."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b1c8062c3c08a00336b6680"
+    label: "After School Art: Marble Art Painting"
+  description: "Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and up, all supplies provided, and it may get messy. Free drop-in while supplies last."
+  hub_blurb: "Roll paint-dipped marbles to make your own art."
