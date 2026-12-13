@@ -1,28 +1,6 @@
 # Upcoming events for this city, earliest first.
 # Delete an event after it ends. Do not group these by week.
 # Optional labels: cost, ages, setting, drop_off, signup, sensory. Library, park, and community center events are Free unless a price is listed. Library, museum, theater, and community center events are Indoor unless the event is outdoors.
-- name: "Holiday Market"
-  setting: "Outdoor"
-  cost: "Free"
-  signup: true
-  tags: [holiday-market]
-  start: "2026-12-12T10:00:00-08:00"
-  end: "2026-12-12T15:00:00-08:00"
-  place: "Carnation Farms, 28901 NE Carnation Farm Road"
-  same_as: "https://events.carnationfarms.org/event/2026-holiday-market/"
-  card: "holiday-market"
-  order: "21"
-  heading_id: "holiday-market"
-  when: "Sat Dec 12 · 10:00 a.m.–3:00 p.m."
-  blurbs:
-  - "The farm's yearly holiday market, with local makers, handmade gifts, seasonal treats, live music, and photos with Santa from 11 a.m. to 1 p.m. A free cookie swap (RSVP online) runs 10 to noon: bring two dozen homemade cookies and leave with a mixed box. Leave pets at home."
-  links:
-    - href: "https://events.carnationfarms.org/event/2026-holiday-market/"
-      label: "Holiday Market"
-    - href: "https://www.eventbrite.com/e/carnation-farms-community-cookie-swap-tickets-2003744865833"
-      label: "Community Cookie Swap"
-  description: "The farm's yearly holiday market, with local makers, handmade gifts, seasonal treats, live music, and photos with Santa from 11 a.m. to 1 p.m. A free cookie swap (RSVP online) runs 10 to noon: bring two dozen homemade cookies and leave with a mixed box. Leave pets at home."
-  hub_blurb: "The farm's yearly holiday market, with local makers and handmade gifts."
 - name: "LEGO Block Party at Carnation Library"
   cost: "Free"
   ages: "All ages"
@@ -44,27 +22,3 @@
     label: "LEGO Block Party"
   description: "Drop in to build with LEGO, Duplo, and blocks at the Carnation Library, solo or with friends. Stay the whole time or pop in. All ages, free, no registration."
   hub_blurb: "A drop-in LEGO and Duplo building hour for all ages."
-- name: "Bird Walk at Tolt-MacDonald Park"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Outdoor"
-  tags:
-  - "free"
-  - "nature"
-  - "birds"
-  organizer: "Eastside Audubon Society"
-  organizer_url: "https://www.eastsideaudubon.org/"
-  start: "2026-12-12T08:00:00-08:00"
-  end: "2026-12-12T10:30:00-08:00"
-  place: "Tolt-MacDonald Park, 31020 NE 40th St, Carnation"
-  same_as: "https://www.eastsideaudubon.org/calendar/2026/bird-walk-at-tolt-macdonald-xldtt-hff82-gj7n6-czf3b-jry68-aynjt-ry4pe"
-  card: "tolt-macdonald-bird-walk-dec-12"
-  heading_id: "tolt-macdonald-bird-walk-dec-12"
-  when: "Sat Dec 12 · 8:00 a.m."
-  blurbs:
-  - "A relaxed bird walk under 3 miles where the Tolt meets the Snoqualmie, looking for eagles, dippers, kingfishers and swans. Beginners welcome. Free, no registration. Kids 10 and up with a parent."
-  links:
-  - href: "https://www.eastsideaudubon.org/calendar/2026/bird-walk-at-tolt-macdonald-xldtt-hff82-gj7n6-czf3b-jry68-aynjt-ry4pe"
-    label: "Tolt-MacDonald bird walk"
-  description: "A relaxed bird walk under 3 miles where the Tolt meets the Snoqualmie, looking for eagles, dippers, kingfishers and swans. Beginners welcome. Free, no registration. Kids 10 and up with a parent."
-  hub_blurb: "A free beginner-friendly bird walk at the river confluence."

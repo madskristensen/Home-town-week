@@ -74,50 +74,6 @@
   description: "A 40-minute Santa train for families from the Snoqualmie Depot up past Snoqualmie Falls, with Santa visiting each family on board. $30 for ages 2 and up, on Fridays Dec 4, 11 and 18. The museum now lists every date as fully booked."
   hub_blurb: "A Santa train for families from the Snoqualmie Depot, $30 for ages 2 and up, and no ticket\
     \ under 2."
-- name: "A Midsummer Night's Dream"
-  cost: "$10 to $15"
-  setting: "Indoor"
-  signup: true
-  start: "2026-12-10T19:00:00-08:00"
-  end: "2026-12-12"
-  place: "Mount Si High School Performing Arts Center, 8651 Meadowbrook Way SE"
-  same_as: "https://mshsdrama.weebly.com/a-midsummer-nights-dream.html"
-  card: "a-midsummer-nights-dream"
-  order: "33"
-  heading_id: "a-midsummer-nights-dream"
-  title: "A Midsummer Night’s Dream"
-  when: "Thu Dec 10 through Sat Dec 12"
-  blurbs:
-  - "Mount Si High School’s student production of Shakespeare’s comedy. Shows are Thursday, Dec 10 and\
-    \ Friday, Dec 11 at 7:00 p.m., and Saturday, Dec 12 at 1:30 and 7:00 p.m. The drama club lists general\
-    \ admission at $15 and $10 for students and Mount Si staff."
-  links:
-  - href: "https://mshsdrama.weebly.com/a-midsummer-nights-dream.html"
-    label: "Mount Si Drama"
-  description: "Mount Si High School's student production of Shakespeare's comedy. Shows are Thursday,\
-    \ Dec 10 and Friday, Dec 11 at 7:00 p.m., and Saturday, Dec 12 at 1:30 and 7:00 p.m. The drama club\
-    \ lists general admission at $15 and $10 for students and Mount Si staff."
-  hub_blurb: "Mount Si High School's student production of Shakespeare's comedy."
-- name: "Frybread Workshop at Fall City Library"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
-  tags:
-  - "free"
-  start: "2026-12-12T12:00:00-08:00"
-  end: "2026-12-12T13:30:00-08:00"
-  place: "Fall City Library, 33415 SE 42nd Pl, Fall City"
-  same_as: "https://kcls.bibliocommons.com/events/6ada8283fee2d21deb252630"
-  card: "frybread-workshop-fall-city-dec-12"
-  heading_id: "frybread-workshop-fall-city-dec-12"
-  when: "Sat Dec 12 · 12:00–1:30 p.m."
-  blurbs:
-  - "Snoqualmie Tribal member and artist Bethany Fackrell shares the history of frybread and her grandmother's recipe. Tweens, teens, and adults taste it, then make dough to fry at home. Free."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6ada8283fee2d21deb252630"
-    label: "Frybread Workshop"
-  description: "Snoqualmie Tribal member and artist Bethany Fackrell shares the history of frybread and her grandmother's recipe. Tweens, teens, and adults taste it, then make dough to fry at home. Free."
-  hub_blurb: "Learn the history of frybread and make dough to take home, for tweens and up."
 - name: "Visit with Santa"
   cost: "Free"
   setting: "Indoor"
@@ -398,3 +354,25 @@
     label: "Play the Ancient Game of Go!"
   description: "Volunteers from the Seattle Go Center teach the classic board game of stones and territory, with free play for anyone who already knows how. Aimed at tweens, teens, and grown-ups. Free, no registration."
   hub_blurb: "Learn Go with Seattle Go Center volunteers, or just play."
+- name: "Creating Comics Workshop at Fall City Library"
+  cost: "Free"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "crafts"
+  - "books"
+  start: "2027-01-23T14:00:00-08:00"
+  end: "2027-01-23T15:30:00-08:00"
+  place: "Fall City Library, 33415 SE 42nd Pl, Fall City"
+  same_as: "https://kcls.bibliocommons.com/events/6b03d65345a85429746a4a05"
+  performer: "Michelle Jing Chan"
+  card: "fall-city-comics-workshop-jan-23"
+  heading_id: "fall-city-comics-workshop-jan-23"
+  when: "Sat Jan 23 · 2:00–3:30 p.m."
+  blurbs:
+  - "Author-illustrator Michelle Jing Chan shows how she makes picture books and graphic novels, then helps everyone draw a short comic of their own. Ages 10 and up, free, no registration."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b03d65345a85429746a4a05"
+    label: "Creating Comics Workshop"
+  description: "Author-illustrator Michelle Jing Chan shows how she makes picture books and graphic novels, then helps everyone draw a short comic of their own. Ages 10 and up, free, no registration."
+  hub_blurb: "Draw your own short comic with an author-illustrator."

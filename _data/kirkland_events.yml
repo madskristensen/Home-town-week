@@ -27,27 +27,6 @@
     \ gun, and the holiday obstacles include bunny pajamas, a department-store Santa, and a frozen flagpole.\
     \ The run may be extended."
   hub_blurb: "Studio East's musical for a cast in grades 3 through 12."
-- name: "Family Dance Party"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
-  tags:
-  - "free"
-  performer: "Sheleen Lepar"
-  start: "2026-12-12T14:00:00-08:00"
-  end: "2026-12-12T15:00:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St"
-  same_as: "https://kcls.bibliocommons.com/events/6af2454396ec3a003ae079f6"
-  card: "family-dance-party-kingsgate-dec-12"
-  heading_id: "family-dance-party-kingsgate-dec-12"
-  when: "Sat Dec 12 · 2:00–3:00 p.m."
-  blurbs:
-  - "Kids 4 to 8 and their grown-ups warm up, play dance games, and learn a short routine together with dance instructor Sheleen Lepar at the Kingsgate Library. Free, no registration."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6af2454396ec3a003ae079f6"
-    label: "Family Dance Party"
-  description: "Kids 4 to 8 and their grown-ups warm up, play dance games, and learn a short routine together with dance instructor Sheleen Lepar at the Kingsgate Library. Free, no registration."
-  hub_blurb: "A playful dance party for kids 4 to 8 and their families."
 - name: "The Nutcracker: Symphony of Lights"
   setting: "Indoor"
   tags:
@@ -153,56 +132,6 @@
   description: "Studio East's family musical for a cast in grades 1 through 8. James and a crew of oversized\
     \ insects ride a magic peach across the ocean."
   hub_blurb: "Studio East's family musical for a cast in grades 1 through 8."
-- name: "Muir Maker's Market and Auction"
-  setting: "Outdoor"
-  tags:
-  - "holiday-market"
-  start: "2026-12-12T10:00:00-08:00"
-  end: "2026-12-12T16:00:00-08:00"
-  place: "John Muir Elementary, 14012 132nd Ave NE"
-  organizer: "John Muir Elementary PTSA"
-  organizer_url: "https://www.muirptsa.org/"
-  same_as: "https://www.muirptsa.org/"
-  card: "muir-makers-market-and-auction"
-  order: "47"
-  heading_id: "muir-makers-market-and-auction"
-  when: "Sat Dec 12 · 10:00 a.m.–4:00 p.m."
-  blurbs:
-  - "The Muir PTSA's fourth annual market brings local makers, food, live music, and a winter scavenger hunt for kids. Sales and an online auction help send fifth graders to outdoor school."
-  links:
-  - href: "https://www.muirptsa.org/"
-    label: "John Muir Elementary PTSA"
-  hub_blurb: "Local makers, food, live music, and a winter scavenger hunt for kids at John Muir Elementary."
-- name: "Christmas Ship at Juanita Beach Park"
-  cost: "Free"
-  setting: "Outdoor"
-  tags:
-  - "christmas"
-  - "parade"
-  organizer: "Argosy Cruises"
-  organizer_url: "https://www.argosycruises.com/"
-  start: "2026-12-12T17:35:00-08:00"
-  end: "2026-12-12T17:55:00-08:00"
-  place: "Juanita Beach Park, 9703 NE Juanita Dr"
-  same_as: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
-  card: "christmas-ship-juanita-beach-park"
-  heading_id: "christmas-ship-juanita-beach-park"
-  when: "Sat Dec 12 · 5:35–5:55 p.m."
-  blurbs:
-  - "The lighted Argosy Christmas Ship stops off Juanita Beach Park and its choir sings carols you can hear from the beach. Kirkland Parks lights a free community bonfire on the shore, weather and burn bans allowing."
-  links:
-  - href: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
-    label: "Christmas Ship schedule"
-  - href: "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Recreation-Programs-Services/Community-Building-Events"
-    label: "Community bonfire details"
-  photo:
-    src: "/assets/images/themes/argosy-christmas-ship.webp"
-    alt: "The Argosy Christmas Ship lit up with strings of lights on the water at night."
-    credit: "Photo: Argosy Cruises"
-    source: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
-    license: "organizer"
-  description: "The lighted Argosy Christmas Ship stops off Juanita Beach Park and its choir sings carols you can hear from the beach. Kirkland Parks lights a free community bonfire on the shore, weather and burn bans allowing."
-  hub_blurb: "The lighted Christmas Ship and its choir, free to watch from Juanita Beach Park."
 - name: "Christmas Ship at Kirkland Marina Park"
   cost: "Free"
   setting: "Outdoor"
@@ -326,34 +255,6 @@
     license: "organizer"
   description: "Santa's elves read a holiday story at Barnes & Noble in The Village at Totem Lake. A short, free morning stop for little listeners."
   hub_blurb: "Santa's elves read a holiday story at Barnes & Noble Totem Lake."
-- name: "Elf Workshops at The Village at Totem Lake"
-  cost: "Free"
-  signup: true
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "christmas"
-  - "crafts"
-  start: "2026-12-12T12:00:00-08:00"
-  end: "2026-12-12T14:00:00-08:00"
-  place: "Santa's Workshop, The Village at Totem Lake, Kirkland"
-  same_as: "https://www.eventbrite.com/e/elf-workshops-tickets-2004685311732"
-  card: "elf-workshops-totem-lake"
-  heading_id: "elf-workshops-totem-lake"
-  when: "Sat Dec 12 · noon–2:00 p.m."
-  blurbs:
-  - "Kids make a hands-on holiday craft with Santa's elves inside Santa's Workshop at The Village. Free, but each child needs a 20-minute time slot; grown-ups helping do not."
-  links:
-  - href: "https://www.eventbrite.com/e/elf-workshops-tickets-2004685311732"
-    label: "Elf Workshops sign-up"
-  photo:
-    src: "/assets/images/kirkland/elf-workshops-totem-lake.webp"
-    alt: "Illustration of elves and teddy bears making crafts at a table."
-    credit: "Image: The Village at Totem Lake"
-    source: "https://www.eventbrite.com/e/elf-workshops-tickets-2004685311732"
-    license: "organizer"
-  description: "Kids make a hands-on holiday craft with Santa's elves inside Santa's Workshop at The Village. Free, but each child needs a 20-minute time slot; grown-ups helping do not."
-  hub_blurb: "A free holiday craft with Santa's elves; book a 20-minute slot."
 - name: "Sewing Reusable Handwarmers"
   cost: "Free"
   ages: "Teens"
@@ -397,77 +298,6 @@
     label: "After School Hangout"
   description: "Middle and high schoolers play games, make crafts, do homework, or just hang out at Kingsgate Library. Free snacks, no registration."
   hub_blurb: "Games, crafts, and snacks for middle and high schoolers."
-- name: Cereal with Santa
-  cost: $15
-  ages: Kids
-  setting: Indoor
-  signup: true
-  tags:
-  - christmas
-  - santa
-  organizer: City of Kirkland
-  organizer_url: https://www.kirklandwa.gov/
-  start: '2026-12-12T09:00:00-08:00'
-  end: '2026-12-12T10:00:00-08:00'
-  place: North Kirkland Community Center, 12421 103rd Ave NE
-  same_as: https://secure.rec1.com/WA/city-of-kirkland/catalog/index/1fc4d76c6da6b9b5e19b8c494e086e39?filter=c2VhcmNoPWNlcmVhbCUyMHdpdGglMjBzYW50YQ==
-  card: kirkland-cereal-with-santa-dec-12
-  heading_id: kirkland-cereal-with-santa-dec-12
-  when: Sat Dec 12 · 9:00 and 10:30 a.m.
-  blurbs:
-  - 'A pajama breakfast with Santa: pick from his favorite cereals, make a Santa craft, and take photos. Ages 2 to 9, two one-hour sessions; $15 per child and caregiver pair, register the child only.'
-  links:
-  - href: https://secure.rec1.com/WA/city-of-kirkland/catalog/index/1fc4d76c6da6b9b5e19b8c494e086e39?filter=c2VhcmNoPWNlcmVhbCUyMHdpdGglMjBzYW50YQ==
-    label: Register
-  description: 'A pajama breakfast with Santa: pick from his favorite cereals, make a Santa craft, and take photos. Ages 2 to 9, two one-hour sessions; $15 per child and caregiver pair, register the child only.'
-  hub_blurb: A pajama cereal breakfast with Santa, a craft, and photos.
-- name: Cereal with Santa
-  cost: $15
-  ages: Kids
-  setting: Indoor
-  signup: true
-  tags:
-  - christmas
-  - santa
-  organizer: City of Kirkland
-  organizer_url: https://www.kirklandwa.gov/
-  start: '2026-12-12T10:30:00-08:00'
-  end: '2026-12-12T11:30:00-08:00'
-  place: North Kirkland Community Center, 12421 103rd Ave NE
-  same_as: https://secure.rec1.com/WA/city-of-kirkland/catalog/index/1fc4d76c6da6b9b5e19b8c494e086e39?filter=c2VhcmNoPWNlcmVhbCUyMHdpdGglMjBzYW50YQ==
-  card: kirkland-cereal-with-santa-dec-12
-  heading_id: kirkland-cereal-with-santa-dec-12
-- name: "Breakfast with Santa at Serious Pie"
-  cost: "$60"
-  setting: "Indoor"
-  signup: true
-  tags:
-  - "christmas"
-  - "santa"
-  organizer: "Kirkland Community Foundation"
-  organizer_url: "https://kirklandcommunity.org/"
-  start: "2026-12-12T09:00:00-08:00"
-  end: "2026-12-12T10:00:00-08:00"
-  place: "Serious Pie, 12540 120th Ave NE, Suite 122, Kirkland"
-  same_as: "https://thevillageattotemlake.com/events/breakfast-with-santa"
-  card: "breakfast-with-santa-serious-pie-dec-12"
-  heading_id: "breakfast-with-santa-serious-pie-dec-12"
-  when: "Sat Dec 12 · 9:00–10:00 a.m."
-  blurbs:
-  - "A biscuit breakfast at Serious Pie while Santa and friends visit the tables, with all proceeds going to the Kirkland Community Foundation. You buy a whole table: $60 for 2, $120 for 4, $180 for 6. Kids under 2 free."
-  links:
-  - href: "https://thevillageattotemlake.com/events/breakfast-with-santa"
-    label: "Breakfast with Santa"
-  - href: "https://app.betterunite.com/kirklandcommunityfoundation-breakfastwithsantaatseriouspie"
-    label: "Tickets"
-  photo:
-    src: "/assets/images/kirkland/breakfast-with-santa-serious-pie.png"
-    alt: "Illustration of Santa at a breakfast table with two teddy bears."
-    credit: "Image: The Village at Totem Lake"
-    source: "https://thevillageattotemlake.com/events/breakfast-with-santa"
-    license: "organizer"
-  description: "A biscuit breakfast at Serious Pie while Santa and friends visit the tables, with all proceeds going to the Kirkland Community Foundation. You buy a whole table: $60 for 2, $120 for 4, $180 for 6. Kids under 2 free."
-  hub_blurb: "A biscuit breakfast with Santa at Totem Lake that benefits a local foundation."
 - name: "Teen Book Talk at Kirkland Library"
   cost: "Free"
   ages: "Teens"
@@ -553,3 +383,24 @@
     label: "After School Art: Marble Art Painting"
   description: "Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and up, all supplies provided, and it may get messy. Free drop-in while supplies last."
   hub_blurb: "Roll paint-dipped marbles to make your own art."
+- name: "Vision Boarding at Kirkland Library"
+  cost: "Free"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "crafts"
+  - "new-year"
+  start: "2027-01-09T13:00:00-08:00"
+  end: "2027-01-09T15:00:00-08:00"
+  place: "Kirkland Library, 308 Kirkland Ave, Kirkland"
+  same_as: "https://kcls.bibliocommons.com/events/6b1746c9c3c08a00336a624d"
+  card: "kirkland-vision-boarding-jan-9"
+  heading_id: "kirkland-vision-boarding-jan-9"
+  when: "Sat Jan 9 · 1:00–3:00 p.m."
+  blurbs:
+  - "Kids, tweens, and teens make a collage board of their goals and dreams for 2027. The library brings the craft supplies and the Friends of the Library bring snacks. Free drop-in."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b1746c9c3c08a00336a624d"
+    label: "Vision Boarding"
+  description: "Kids, tweens, and teens make a collage board of their goals and dreams for 2027. The library brings the craft supplies and the Friends of the Library bring snacks. Free drop-in."
+  hub_blurb: "Make a 2027 goals and dreams board, snacks included."

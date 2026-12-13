@@ -45,36 +45,6 @@
     license: "CC BY-SA 4.0"
   description: "Renton's free waterfront holiday lights at Gene Coulon Park, with lit walkways, trees, and reflections on Lake Washington. Lit nightly 4:00 to 9:00 p.m. from Dec 5 through Jan 3."
   hub_blurb: "Free waterfront holiday lights at Gene Coulon Park, lit nightly through Jan 3."
-- name: 'Battle of the Badges: Holiday Lights'
-  cost: Free
-  setting: Outdoor
-  tags:
-  - free
-  - holiday-lights
-  - christmas
-  start: '2026-12-12T17:30:00-08:00'
-  end: '2026-12-12T20:00:00-08:00'
-  place: Renton Technical College, Renton
-  same_as: https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Community-Engagement/Battle-of-the-Badges
-  card: battle-of-the-badges-2026
-  heading_id: battle-of-the-badges-2026
-  when: Sat Dec 12 · 5:30–8:00 p.m.
-  blurbs:
-  - Police, fire, and rescue crews from around the region light up their vehicles, and you walk through
-    and vote for a favorite. Holiday music and food trucks. Free; bring a food bank donation if you can.
-  links:
-  - href: https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Community-Engagement/Battle-of-the-Badges
-    label: Battle of the Badges
-  photo:
-    src: /assets/images/themes/lights-street-town.webp
-    alt: Christmas lights along a small-town street.
-    credit: 'Photo: mattbuck, CC BY-SA 3.0'
-    source: https://commons.wikimedia.org/wiki/File:Beeston_MMB_70.jpg
-    license: CC BY-SA 3.0
-  description: Police, fire, and rescue crews from around the region light up their vehicles, and you
-    walk through and vote for a favorite. Holiday music and food trucks. Free; bring a food bank donation
-    if you can.
-  hub_blurb: Lit-up police and fire vehicles to walk past and vote on, with food trucks.
 - name: "Santa House"
   cost: "Free"
   setting: "Indoor"
@@ -102,29 +72,6 @@
     license: "organizer"
   description: "Free photos with Santa at the Renton Civic Theatre downtown on the first three Saturdays of December. Pets are welcome in the picture too."
   hub_blurb: "Free photos with Santa, pets welcome, at the Renton Civic Theatre."
-- name: "Family Science Time with ESC"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "stem"
-  organizer: "Environmental Science Center"
-  organizer_url: "https://www.envsciencecenter.org/"
-  start: "2026-12-12T13:00:00-08:00"
-  end: "2026-12-12T15:00:00-08:00"
-  place: "Family First Community Center, 16200 116th Ave SE, Renton"
-  same_as: "https://www.envsciencecenter.org/event-details/family-science-time-18"
-  card: "esc-family-science-time-dec"
-  heading_id: "esc-family-science-time-dec"
-  when: "Thu Dec 10 · 5:30–7:30 p.m. and Sat Dec 12 · 1:00–3:00 p.m."
-  blurbs:
-  - "Drop-in hands-on STEM activities and crafts from the Environmental Science Center, with a new topic each month. Open to all ages and best for kids in grades K to 5. Free, no registration."
-  links:
-  - href: "https://www.envsciencecenter.org/event-details/family-science-time-17"
-    label: "Family Science Time"
-  description: "Drop-in hands-on STEM activities and crafts from the Environmental Science Center, with a new topic each month. Open to all ages and best for kids in grades K to 5. Free, no registration."
-  hub_blurb: "Drop-in hands-on science and crafts for K-5 kids in Renton."
 - name: "Theater Games at Renton Highlands Library"
   cost: "Free"
   ages: "Kids"
