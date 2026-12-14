@@ -101,7 +101,7 @@ places:
 
 Midwinter break 2027 is the week of Presidents Day. Bellevue, Issaquah, and Northshore are off Monday, February 15 through Friday, February 19. Lake Washington takes a shorter break a few days earlier: Thursday, February 11, Friday, February 12, and Presidents Day, Monday, February 15, with school back on Tuesday, February 16. The camps below have posted dates for that week, and the indoor guides cover the days you fill yourself.
 
-### Midwinter break 2027 dates by district
+## Midwinter break 2027 dates by district
 
 These come from each district's own 2026-27 calendar.
 
@@ -112,12 +112,12 @@ These come from each district's own 2026-27 calendar.
 
 Riverview, Renton, Snoqualmie Valley, Mercer Island, Tahoma, and Kent are on [School calendars](/no-school-days/), where you can pick your district and subscribe to its days off.
 
-### Break camps with posted dates
+## Break camps with posted dates
 
 Each camp below lists that week on its own page as of November 1, 2026. More camps post in December and January, and popular ones fill early. Check the camp's page for ages, price, and spots before you plan around it.
 
 {% include card-grid.html events=page.places show_city=true eager=2 priority=true %}
 
-### Indoor ideas for the week
+## Indoor ideas for the week
 
 February on the Eastside is usually wet. [Rainy-day indoor play](/articles/rainy-day-indoor-play/) is the short list of museums, libraries, and play spaces, and [Indoor play](/indoor-play/) has every indoor playground, drop-in gym, and toddler open play by town. [Indoor pools and swim lessons](/articles/indoor-pools-swim-lessons/) and [ice and roller skating](/articles/ice-roller-skating/) fill an afternoon. If the pass has snow, [snow play near the Eastside](/articles/snow-play/) covers tubing and sledding. [No-school day ideas](/articles/no-school-day-ideas/) has more for a long weekday, and the city pages, such as [Redmond](/redmond/), [Bellevue](/bellevue/), [Kirkland](/kirkland/), [Issaquah](/issaquah/), [Bothell](/bothell/), and [Woodinville](/woodinville/), list dated events as they are posted.
