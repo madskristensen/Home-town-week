@@ -162,30 +162,6 @@
     license: "organizer"
   description: "The lighted Argosy Christmas Ship stops off Kirkland Marina Park and its choir sings carols you can hear from the beach. Kirkland Parks lights a free community bonfire on the shore, weather and burn bans allowing."
   hub_blurb: "The lighted Christmas Ship and its choir, free to watch from Kirkland Marina Park."
-- name: "Silent Santa at The Village at Totem Lake"
-  cost: "$39.99"
-  setting: "Indoor"
-  signup: true
-  sensory: true
-  tags:
-  - "santa"
-  organizer: "Souvenir Photograph"
-  start: "2026-12-13T10:00:00-08:00"
-  end: "2026-12-13T11:30:00-08:00"
-  place: "The Village at Totem Lake, 12675 120th Ave NE, Suite 199"
-  same_as: "https://spphotostation.com/book/VILLAGE-AT-TOTEM-LAKE?service=d4d0fde6-10c0-4ae8-8a6a-d4858e805aea"
-  card: "silent-santa-village-totem-lake"
-  heading_id: "silent-santa-village-totem-lake"
-  heading_id: "silent-santa-village-totem-lake"
-  heading_id: "silent-santa-village-totem-lake"
-  when: "Sun Dec 13 · 10:00–11:30 a.m."
-  blurbs:
-  - "Quiet, sensory-friendly Santa photo visits before the shopping center opens, in 15-minute slots with only two families each. Book ahead; a $19.99 deposit goes toward photo packages from $39.99."
-  links:
-  - href: "https://spphotostation.com/book/VILLAGE-AT-TOTEM-LAKE?service=d4d0fde6-10c0-4ae8-8a6a-d4858e805aea"
-    label: "Book Silent Santa"
-  description: "Quiet, sensory-friendly Santa photo visits before the shopping center opens, in 15-minute slots with only two families each. Book ahead; a $19.99 deposit goes toward photo packages from $39.99."
-  hub_blurb: "Quiet, sensory-friendly Santa photos before the shops open."
 - name: "Photos with Santa at The Village at Totem Lake"
   setting: "Indoor"
   tags:

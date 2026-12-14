@@ -1,39 +1,47 @@
-# Home-page picks for Friday Dec 11 through Sunday Dec 13, 2026 (refreshed Sun Dec 13).
+# Home-page picks for Friday Dec 18 through Sunday Dec 20, 2026 (refreshed Mon Dec 14).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Snowflake Lane
 - city: bellevue
-  name: Holiday Lights and Snow Mini Golf
+  name: Santa Saturdays in Old Bellevue
+- city: bellevue
+  name: Winter Movie and Snacks at Crossroads
+- city: kirkland
+  name: Christmas Ship at Kirkland Marina Park
+- city: kenmore
+  name: Christmas Ship at Log Boom Park
+- city: redmond
+  name: "Holiday Movies in the Court: Elf"
+- city: redmond
+  name: A Mariachi Holiday at Redmond Library
 - city: renton
   name: Santa House
+- city: renton
+  name: Holiday Market and Free Santa Photos at Water's Table
 - city: kirkland
   name: A Christmas Story
-- city: kirkland
-  name: Silent Santa at The Village at Totem Lake
-- city: redmond
-  name: Redmond's Frozen Over
 - city: woodinville
   name: Christmas at the DeYoung House
 - city: renton
   name: Clam Lights
-- city: woodinville
-  name: Woodinville Winterfest Car Parade and Festival
-- city: sammamish
-  name: Elementary Kid Crafternoon on Dec 13
-- city: mercer-island
-  name: A Season for Singing with Nancy Stewart
-- city: mercer-island
-  name: The Nutcracker and the Mouse King
+- city: issaquah
+  name: Issaquah Reindeer Festival
+- city: north-bend
+  name: North Pole Limited Santa Train
 - city: snoqualmie
-  name: Visit with Santa
+  name: A Holiday Celebration with the Dickens Carolers and Fall City Strums
 - city: duvall
   name: The Nutcracker by Duvall Performing Arts
 - city: snoqualmie
   name: Snoqualmie Winter Lights
-- city: kenmore
-  name: Community Carol Sing-Along
-- city: redmond
-  name: 12Ks of Christmas
+- city: bothell
+  name: Santa Comes to Town at Anderson School
 - city: bothell
   name: Evergreen Christmas Lights
+- city: sammamish
+  name: "Sammamish Teen Talks: India on the Runway"
+- city: mercer-island
+  name: MacBeth
+- city: maple-valley
+  name: Hollydaze Swim

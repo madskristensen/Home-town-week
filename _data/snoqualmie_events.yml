@@ -74,32 +74,6 @@
   description: "A 40-minute Santa train for families from the Snoqualmie Depot up past Snoqualmie Falls, with Santa visiting each family on board. $30 for ages 2 and up, on Fridays Dec 4, 11 and 18. The museum now lists every date as fully booked."
   hub_blurb: "A Santa train for families from the Snoqualmie Depot, $30 for ages 2 and up, and no ticket\
     \ under 2."
-- name: "Visit with Santa"
-  cost: "Free"
-  setting: "Indoor"
-  tags:
-  - "santa"
-  start: "2026-12-13T13:30:00-08:00"
-  end: "2026-12-13T15:30:00-08:00"
-  place: "Mini Treehouse, 8050 Railroad Ave"
-  same_as: "https://www.snoqualmiewa.gov/calendar.aspx?EID=3418"
-  card: "visit-with-santa"
-  order: "34"
-  heading_id: "visit-with-santa"
-  when: "Sun Dec 13 · 1:30–3:30 p.m."
-  blurbs:
-  - "A free visit with Santa. The first 30 minutes are held for families with special needs."
-  links:
-  - href: "https://www.snoqualmiewa.gov/calendar.aspx?EID=3418"
-    label: "Visit with Santa"
-  photo:
-    src: "/assets/images/snoqualmie/mini-treehouse-santa.jpg"
-    alt: "Santa Claus by a decorated tree on a red flyer for Mini Treehouse."
-    credit: "Image: City of Snoqualmie"
-    source: "https://www.snoqualmiewa.gov/calendar.aspx?EID=3418"
-    license: "organizer"
-  description: "A free visit with Santa. The first 30 minutes are held for families with special needs."
-  hub_blurb: "A free visit with Santa."
 - name: "Snoqualmie Library Middle Grade Book Group"
   cost: "Free"
   ages: "Teens"
