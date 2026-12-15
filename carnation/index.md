@@ -5,5 +5,5 @@ city: carnation
 state: wa
 hook_first: true
 description: Upcoming family events in Carnation on the Eastside.
-hook: "Kids can build at the Carnation Library's LEGO Block Party Dec 15, a free drop-in after school. Pokemon Club starts at the library Jan 12, and a family game night follows Jan 26."
+hook: "Pokemon Club starts at the Carnation Library Jan 12, and the LEGO Block Party returns Jan 19 as a free after-school drop-in. A friends and family game night follows Jan 26."
 ---

@@ -1,24 +1,3 @@
-- name: Dungeons & Dragons Club for Teens and Tweens at Sammamish Library
-  cost: Free
-  ages: Teens
-  setting: Indoor
-  tags:
-  - free
-  - games
-  start: '2026-12-18T16:00:00-08:00'
-  end: '2026-12-18T17:30:00-08:00'
-  place: Sammamish Library, 825 228th Ave SE
-  same_as: https://kcls.bibliocommons.com/events/6a5e91441bbbb30f3e80a7db
-  card: dnd-club-sammamish-dec-18
-  heading_id: dnd-club-sammamish-dec-18
-  when: Fri Dec 18 · 4:00–5:30 p.m.
-  blurbs:
-  - A drop-in Dungeons & Dragons table for ages 11 to 17, with librarians helping form parties by age and skill. The library brings the dice and books. Free, no registration, space limited.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6a5e91441bbbb30f3e80a7db
-    label: Dungeons & Dragons Club
-  description: A drop-in Dungeons & Dragons table for ages 11 to 17, with librarians helping form parties by age and skill. The library brings the dice and books. Free, no registration, space limited.
-  hub_blurb: Drop-in D&D for ages 11 to 17 at the library.
 - name: 'Sammamish Teen Talks: India on the Runway'
   cost: Free
   setting: Indoor
@@ -81,3 +60,25 @@
     label: "STEM Saturday: Codebreakers"
   description: "Kids 8 to 12 play secret agent, cracking coded messages with puzzles and writing their own to stump friends. Teen presenters kick off the library's spring STEM Saturday series. Free."
   hub_blurb: "Free secret-code workshop for kids 8 to 12."
+- name: "STEM Saturday Circuit Creators at Sammamish Library"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "free"
+  - "stem"
+  start: "2027-01-30T14:00:00-08:00"
+  end: "2027-01-30T15:30:00-08:00"
+  place: "Sammamish Library, 825 228th Ave SE, Sammamish"
+  same_as: "https://kcls.bibliocommons.com/events/6b172c9612cb5700450ce7b6"
+  card: "stem-saturday-circuits-sammamish-jan-30"
+  heading_id: "stem-saturday-circuits-sammamish-jan-30"
+  when: "Sat Jan 30 · 2:00 p.m."
+  blurbs:
+  - "Teen presenters help kids 8 to 12 wire simple circuits that light LEDs and spin a fan. Free tickets are handed out at the info desk 10 to 15 minutes before it starts."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b172c9612cb5700450ce7b6"
+    label: "STEM Saturday: Circuit Creators"
+  description: "Teen presenters help kids 8 to 12 wire simple circuits that light LEDs and spin a fan. Free tickets are handed out at the info desk 10 to 15 minutes before it starts."
+  hub_blurb: "Kids 8 to 12 build circuits with teen presenters at the Sammamish Library."
