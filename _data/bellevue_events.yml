@@ -398,28 +398,6 @@
     label: Register
   description: Crossroads Community Center's free Community Night shows Frozen, with warm drinks, snacks, and winter crafts like painted wooden snowflakes and snow globe sun catchers. All ages (program 15544).
   hub_blurb: A free Frozen movie night with winter crafts and snacks.
-- name: Drop-in Play at Kelsey Creek Farm
-  cost: Free
-  ages: Toddlers
-  setting: "Outdoor"
-  tags:
-  - free
-  start: '2026-12-14T10:00:00-08:00'
-  end: '2026-12-14T11:30:00-08:00'
-  place: Kelsey Creek Farm, 410 130th Pl SE
-  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
-  card: kelsey-creek-drop-in-play-dec-14
-  heading_id: kelsey-creek-drop-in-play-dec-14
-  when: Mon Dec 14 · 10:00–11:30 a.m.
-  blurbs:
-  - A relaxed morning of toys, games, and hands-on play at the farm for ages 2 to 5 with a caregiver. Free; come and go at your own pace (program 16102).
-  links:
-  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
-    label: Activity guide
-  - href: https://register.bellevuewa.gov
-    label: Register
-  description: A relaxed morning of toys, games, and hands-on play at the farm for ages 2 to 5 with a caregiver. Free; come and go at your own pace (program 16102).
-  hub_blurb: Free self-guided play at the farm for ages 2 to 5.
 - name: Tractor Tales at Kelsey Creek Farm
   cost: $25 to $30
   ages: Kids
