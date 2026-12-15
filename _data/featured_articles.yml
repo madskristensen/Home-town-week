@@ -146,6 +146,10 @@ guides:
       ranges:
         - start: "01-05"
           end: "02-19"
+    - article: spring-break
+      ranges:
+        - start: "02-20"
+          end: "04-16"
     - article: no-school-day-ideas
       ranges:
         - start: "12-15"

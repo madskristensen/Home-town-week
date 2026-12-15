@@ -79,5 +79,8 @@ layout: default
   {%- if holiday_md >= "11-01" or holiday_md <= "02-19" -%}
   <p class="suggest-event">School is out for <a href="{{ '/articles/midwinter-break/' | relative_url }}">midwinter break</a> the week of February 15, 2027, with camps and indoor ideas.</p>
   {%- endif -%}
+  {%- if holiday_md >= "02-20" and holiday_md <= "04-16" -%}
+  <p class="suggest-event">School is out for <a href="{{ '/articles/spring-break/' | relative_url }}">spring break</a> in April 2027, with camps and plans for the week.</p>
+  {%- endif -%}
   {%- include nearby-cities.html -%}
 </article>

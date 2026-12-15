@@ -232,6 +232,13 @@
   alt: A white and blue soccer ball on green grass.
   credit: "Photo: Wutthichai Charoenburi, CC BY 2.0"
   license: CC BY 2.0
+- id: spring-break
+  path: /articles/spring-break/
+  title: Spring break 2027
+  image: /assets/images/hubs/spring-break/cherry-branch.webp
+  alt: A cherry tree branch covered in white blossoms.
+  credit: "Photo: Fjmustak, CC BY-SA 4.0"
+  license: CC BY-SA 4.0
 - id: new-years-eve
   path: /articles/new-years-eve/
   title: New Year's Eve with kids

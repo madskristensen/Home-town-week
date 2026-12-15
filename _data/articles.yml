@@ -115,6 +115,17 @@
   alt: A white and blue soccer ball on green grass.
   credit: "Photo: Wutthichai Charoenburi, CC BY 2.0"
   image_source: https://commons.wikimedia.org/wiki/File:Soccer_Ball_(33246801238).jpg
+- name: Spring break 2027 with kids on the Eastside
+  blurb: April 2027 break dates for Eastside school districts, plus camps with posted dates.
+  href: /articles/spring-break/
+  season:
+    start: "04-05"
+    end: "04-16"
+    lead: "02-22"
+  image: /assets/images/hubs/spring-break/cherry-branch.webp
+  alt: A cherry tree branch covered in white blossoms.
+  credit: "Photo: Fjmustak, CC BY-SA 4.0"
+  image_source: https://commons.wikimedia.org/wiki/File:Cherry_Branch_with_Blossoms.jpg
 - name: Ice and roller skating with kids on the Eastside
   blurb: The Bellevue holiday rink, Sno-King's year-round ice, and the Issaquah roller rink, with toddler tips and lessons.
   href: /articles/ice-roller-skating/

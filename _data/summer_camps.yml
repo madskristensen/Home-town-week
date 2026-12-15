@@ -28,7 +28,7 @@
   hint: "In 2026, Bellevue residents registered March 30 at noon and everyone else April 6 at noon."
   source: "https://bellevuewa.gov/city-government/departments/parks/activity-guide"
   source_label: "City guide"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 1
   on_signup_list: true
@@ -58,7 +58,7 @@
   hint: "In 2026, Kirkland residents registered March 17 and everyone else March 19. Aquatics opened for residents on March 18."
   source: "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Recreation-Programs-Services/Recreation-Activity-Guide"
   source_label: "City guide"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 2
   on_signup_list: true
@@ -88,7 +88,7 @@
   hint: "The city gives people who live or work in Redmond an earlier registration day. The 2026 weeks ran June 22 through August 28. The 2027 day is not posted."
   source: "https://www.redmond.gov/1156/Summer-Camps"
   source_label: "City page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 3
   on_signup_list: true
@@ -120,7 +120,7 @@
   hint: "In 2026, Issaquah residents registered March 21 at 9 a.m. and everyone else March 28 at 9 a.m."
   source: "https://www.issaquahwa.gov/753/Day-Camps"
   source_label: "City page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 4
   on_signup_list: true
@@ -147,16 +147,16 @@
   location: "Bellevue, Sammamish, Newcastle, and Preston"
   weeks: "Late June through late August in 2026"
   in_directory: false
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. Members saved about $50 a week."
+  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. Members saved about $50 a week. The Y says 2027 registration opens in early February."
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/region/east"
   source_label: "YMCA page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 5
   on_signup_list: true
   ref_sort: "2026-02-04"
   card_place: "Bellevue Family YMCA"
-  blurb: "Day camps at the Bellevue Family Y, the Sammamish Community Y, and Coal Creek Family Y in Newcastle, plus outdoor days at Camp Terry in Preston. 2027 registration is not posted yet."
+  blurb: "Day camps at the Bellevue Family Y, the Sammamish Community Y, and Coal Creek Family Y in Newcastle, plus outdoor days at Camp Terry in Preston. The Y says 2027 registration opens in early February, with exact dates to come."
   photo:
     image: /assets/images/bellevue/bellevue-family-ymca.webp
     alt: "The entrance of Bellevue Family YMCA, with the YMCA sign over the doors."
@@ -202,7 +202,7 @@
   signup: "Open now. 2027 themes and prices are posted, and enrollment is open. The weeks are still TBD. A five-day half day is $350. A five-day full day is $525."
   source: "https://www.kidsquestmuseum.org/programs/summer-camp/"
   source_label: "Museum page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 7
   card_place: "1116 108th Ave NE"
@@ -222,21 +222,23 @@
   location: "Bellevue, Bothell, and Kenmore"
   weeks: "June 22 through August 21 in 2026"
   in_directory: false
-  hint: "In 2026, members registered February 2 at 10 a.m. and everyone else February 9 at 10 a.m."
+  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m."
   source: "https://pacificsciencecenter.org/education/camps/"
   source_label: "Camp guide"
-  last_verified: "2026-10-03"
+  confirmed_2027: true
+  last_verified: "2026-12-15"
   featured: true
   feature_rank: 8
   on_signup_list: true
-  ref_sort: "2026-02-02"
   card_place: "Mercer Slough Environmental Education Center"
-  blurb: "Camps for grades PreK to 8. On the Eastside they use Mercer Slough in Bellevue, a Bothell campus, and an all-outdoors week in Kenmore. 2027 is not posted yet."
+  blurb: "Camps for grades PreK to 8. On the Eastside they use Mercer Slough in Bellevue, a Bothell campus, and an all-outdoors week in Kenmore. 2027 registration dates are posted. Weeks are not dated yet."
   audiences:
     - who: Members
-      hint: "In 2026, member registration opened February 2 at 10 a.m."
+      reg_on: "2027-02-01"
+      hint: "Member registration opens Monday, February 1, 2027 at 10 a.m."
     - who: Everyone else
-      hint: "In 2026, general registration opened February 9 at 10 a.m."
+      reg_on: "2027-02-08"
+      hint: "General registration opens Monday, February 8, 2027 at 10 a.m."
   photo:
     image: /assets/images/bellevue/mercer-slough.webp
     alt: "Mercer Slough Nature Park, with the downtown Bellevue skyline beyond the wetland trees."
@@ -258,7 +260,7 @@
   hint: "In 2026, Issaquah residents registered March 21 and everyone else March 28."
   source: "https://www.issaquahwa.gov/753/Day-Camps"
   source_label: "City page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: camp-quah
   name: "Camp 'Quah"
   town: issaquah
@@ -275,7 +277,7 @@
   hint: "In 2026, Issaquah residents registered March 21 and everyone else March 28."
   source: "https://www.issaquahwa.gov/753/Day-Camps"
   source_label: "City page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: adventure-camp
   name: Adventure Camp
   town: issaquah
@@ -292,7 +294,7 @@
   hint: "In 2026, Issaquah residents registered March 21 and everyone else March 28."
   source: "https://www.issaquahwa.gov/753/Day-Camps"
   source_label: "City page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: arena-issaquah
   name: Arena Sports Issaquah summer camp
   town: issaquah
@@ -311,7 +313,7 @@
   signup: "Not posted yet. 2027 weeks are not dated yet. The Issaquah page lists summer 2027 ages and hours: half days at 9 a.m. to noon, and a full day from 9 a.m. to 4 p.m. for ages 6 to 12."
   source: "https://www.arenasports.net/locations/issaquah/camps/"
   source_label: "Camp page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: camp-invention-redmond
   name: Camp Invention Redmond
   town: redmond
@@ -328,7 +330,7 @@
   signup: "Open now. 2027 preregistration is open. The Redmond site and the week are still TBD. About $340 for kids entering grades K to 6."
   source: "https://www.invent.org/program-search/camp-invention/wa18/10311"
   source_label: "Camp page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: camp-invention-maple-valley
   name: Camp Invention Maple Valley
   town: maple-valley
@@ -345,7 +347,7 @@
   signup: "Open now. 2027 preregistration is open. The Maple Valley site and the week are still TBD. About $310 for kids entering grades K to 6."
   source: "https://www.invent.org/program-search/camp-invention/wa18/17943"
   source_label: "Camp page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: real-madrid-bellevue
   name: Real Madrid Foundation soccer camp
   town: bellevue
@@ -362,7 +364,7 @@
   signup: "Open now. A 2027 waiting list is open for ages 5 to 17. 2027 dates not posted yet. In 2026 the camp ran 9 a.m. to 3 p.m. at Ivanhoe Sports Fields."
   source: "https://rmfclinicsusa.com/waiting-list-486-soccer-summer-camp-bellevue-2027"
   source_label: "Camp page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: sambica-day
   name: SAMBICA day camp
   town: bellevue
@@ -381,7 +383,7 @@
   signup: "2027 day camp weeks run June 21 through August 27. About $997 a week. Registration opens January 19, 2027. {{status}}."
   source: "https://www.sambica.com/dates-and-availabilities"
   source_label: "Camp dates"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: ymca-bellevue-sports
   name: Bellevue Family Y sport and swim camp
   town: bellevue
@@ -392,10 +394,10 @@
   lat: 47.626083
   lng: -122.149858
   weeks: "Selected weeks from June 22 to August 21 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18."
+  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
   source_label: "YMCA page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: ymca-coal-creek
   name: Coal Creek Family Y sport and swim camp
   town: newcastle
@@ -406,10 +408,10 @@
   lat: 47.540969
   lng: -122.155923
   weeks: "Selected weeks from June 22 to August 21 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18."
+  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
   source_label: "YMCA page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: ymca-sammamish-sports
   name: Sammamish Community Y sport and swim camp
   town: sammamish
@@ -420,10 +422,10 @@
   lat: 47.600661
   lng: -122.038773
   weeks: "Selected weeks from June 22 to August 21 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18."
+  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
   source_label: "YMCA page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: code-ninjas-sammamish
   name: Code Ninjas Sammamish
   town: sammamish
@@ -450,10 +452,10 @@
   full_day: true
   location: "Camp Terry, Preston. Drop-off also at Coal Creek Y in Newcastle."
   weeks: "June 22 through August 26 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18."
+  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/outdoor-day"
   source_label: "YMCA page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: ymca-discovery-redmond
   name: YMCA Discovery Camp in Redmond
   town: redmond
@@ -462,10 +464,10 @@
   day_label: "Day camp"
   location: "Ben Rush Elementary and Horace Mann Elementary"
   weeks: "East region day camps in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18."
+  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
   source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/region/east"
   source_label: "YMCA page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: pacsci-bellevue
   name: Pacific Science Center at Mercer Slough
   town: bellevue
@@ -477,10 +479,12 @@
   lat: 47.595898
   lng: -122.183215
   weeks: "June 22 through August 21 in 2026"
-  hint: "In 2026, members registered February 2 and everyone else February 9."
+  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m."
   source: "https://pacificsciencecenter.org/education/camps/"
   source_label: "Camp guide"
-  last_verified: "2026-10-03"
+  confirmed_2027: true
+  reg_on: "2027-02-08"
+  last_verified: "2026-12-15"
 - id: pacsci-bothell
   name: Pacific Science Center in Bothell
   town: bothell
@@ -492,10 +496,12 @@
   lat: 47.766897
   lng: -122.183279
   weeks: "June 22 through August 21 in 2026"
-  hint: "In 2026, members registered February 2 and everyone else February 9."
+  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m."
   source: "https://pacificsciencecenter.org/education/camps/"
   source_label: "Camp guide"
-  last_verified: "2026-10-03"
+  confirmed_2027: true
+  reg_on: "2027-02-08"
+  last_verified: "2026-12-15"
 - id: pacsci-kenmore
   name: Pacific Science Center in Kenmore
   town: kenmore
@@ -507,10 +513,12 @@
   lat: 47.733531
   lng: -122.256648
   weeks: "June 22 through August 21 in 2026"
-  hint: "In 2026, members registered February 2 and everyone else February 9. This site is all outdoors."
+  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m. This site is all outdoors."
   source: "https://pacificsciencecenter.org/education/camps/"
   source_label: "Camp guide"
-  last_verified: "2026-10-03"
+  confirmed_2027: true
+  reg_on: "2027-02-08"
+  last_verified: "2026-12-15"
 - id: skyhawks-kirkland
   name: Skyhawks sports camps in Kirkland
   town: kirkland
@@ -522,7 +530,7 @@
   hint: "Skyhawks lists summer sports camps for Kirkland. The 2027 weeks are not on the page yet."
   source: "https://skyhawks.com/sports-academy-in-kirkland-wa-98034/"
   source_label: "Skyhawks page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: skyhawks-issaquah
   name: Skyhawks sports camps in Issaquah
   town: issaquah
@@ -534,7 +542,7 @@
   hint: "Skyhawks lists summer sports camps for Issaquah. The 2027 weeks are not on the page yet."
   source: "https://skyhawks.com/youth-sports-near-me-in-issaquah-wa-98027/"
   source_label: "Skyhawks page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: outdoors-for-all
   name: Outdoors for All at Lake Sammamish
   town: issaquah
@@ -550,7 +558,7 @@
   hint: "In 2026, one posted week was June 22 to 26, 9 a.m. to 3 p.m., with cycling, swimming, hiking, and climbing."
   source: "https://outdoorsforall.org/events/youth-summer-camp-at-lake-sammamish/"
   source_label: "Camp page"
-  last_verified: "2026-10-03"
+  last_verified: "2026-12-15"
 - id: mercer-island-partners
   name: Mercer Island partner summer camps
   town: mercer-island
