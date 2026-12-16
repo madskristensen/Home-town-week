@@ -69,3 +69,21 @@
     label: "Family Play Day"
   description: "A relaxed morning of free play with toys, blocks, and stuffies for kids 3 to 6 and their grown-ups, and a nice way to meet other local families. Free, no registration, space is limited."
   hub_blurb: "Free play with toys and blocks for kids 3 to 6 and their grown-ups."
+- name: "Pride and Prejudice by Inglemoor Theatre Company"
+  setting: "Indoor"
+  tags:
+  - "theater"
+  start: "2027-01-22"
+  end: "2027-01-30"
+  place: "Inglemoor High School Little Theatre, 15500 Simonds Rd NE, Kenmore"
+  same_as: "https://www.inglemoortheatreboosters.com/services-1"
+  card: "inglemoor-pride-and-prejudice"
+  heading_id: "inglemoor-pride-and-prejudice"
+  when: "Jan 22, 23, 29 and 30 · 7:00 p.m., plus Sat Jan 30 · 2:00 p.m."
+  blurbs:
+  - "Inglemoor High School's student theater company stages Pride and Prejudice for its winter show, a good first classic for older kids and teens. Evening shows over two weekends, plus a Saturday matinee."
+  links:
+  - href: "https://www.inglemoortheatreboosters.com/services-1"
+    label: "Inglemoor Theatre winter show"
+  description: "Inglemoor High School's student theater company stages Pride and Prejudice for its winter show, a good first classic for older kids and teens. Evening shows over two weekends, plus a Saturday matinee."
+  hub_blurb: "Inglemoor High students stage Pride and Prejudice over two January weekends."

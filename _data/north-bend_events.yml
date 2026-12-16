@@ -90,3 +90,25 @@
     label: "Early Release Friday: Teen Hangout"
   description: "A drop-in hangout for teens after early release, with bracelet making, art, board games, Nintendo Switch and free snacks from the Friends of the library. Free."
   hub_blurb: "Early release drop-in hangout for teens at the library."
+- name: "Bingo and Game Night at Si View"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  signup: true
+  tags:
+  - "free"
+  - "games"
+  start: "2027-01-22T18:30:00-08:00"
+  end: "2027-01-22T20:30:00-08:00"
+  place: "Si View Community Center, 400 SE Orchard Dr, North Bend"
+  same_as: "https://www.siviewpark.org/family-fun.phtml"
+  card: "si-view-bingo-game-night-jan-22"
+  heading_id: "si-view-bingo-game-night-jan-22"
+  when: "Fri Jan 22 · 6:30–8:30 p.m."
+  blurbs:
+  - "A family night of bingo with prizes plus board games like Catan and Scrabble at the Si View Community Center. Recommended for ages 5 and up. Free, but everyone needs to pre-register. Snacks for sale."
+  links:
+  - href: "https://www.siviewpark.org/family-fun.phtml"
+    label: "Bingo and Game Night"
+  description: "A family night of bingo with prizes plus board games like Catan and Scrabble at the Si View Community Center. Recommended for ages 5 and up. Free, but everyone needs to pre-register. Snacks for sale."
+  hub_blurb: "Free family bingo and board games, ages 5 and up, pre-register."
