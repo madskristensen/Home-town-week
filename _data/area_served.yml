@@ -1,0 +1,65 @@
+# areaServed for the JSON-LD graph (_plugins/structured_data.rb).
+# Each id matches a city in _data/cities.yml. A city with no row here is left out of areaServed.
+# Every Wikidata id and Wikipedia link was checked live on Dec 16, 2026: the entity label matches
+# the city name, the entity is a city in King County (Bothell also Snohomish County), Washington,
+# and the enwiki sitelink is the Wikipedia page below, which points back to the same Wikidata id.
+- id: bellevue
+  name: Bellevue
+  wikidata: Q214164
+  wikipedia: "https://en.wikipedia.org/wiki/Bellevue,_Washington"
+- id: bothell
+  name: Bothell
+  wikidata: Q303046
+  wikipedia: "https://en.wikipedia.org/wiki/Bothell,_Washington"
+- id: carnation
+  name: Carnation
+  wikidata: Q1191413
+  wikipedia: "https://en.wikipedia.org/wiki/Carnation,_Washington"
+- id: duvall
+  name: Duvall
+  wikidata: Q1362720
+  wikipedia: "https://en.wikipedia.org/wiki/Duvall,_Washington"
+- id: issaquah
+  name: Issaquah
+  wikidata: Q40251
+  wikipedia: "https://en.wikipedia.org/wiki/Issaquah,_Washington"
+- id: kenmore
+  name: Kenmore
+  wikidata: Q588640
+  wikipedia: "https://en.wikipedia.org/wiki/Kenmore,_Washington"
+- id: kirkland
+  name: Kirkland
+  wikidata: Q936768
+  wikipedia: "https://en.wikipedia.org/wiki/Kirkland,_Washington"
+- id: maple-valley
+  name: Maple Valley
+  wikidata: Q988204
+  wikipedia: "https://en.wikipedia.org/wiki/Maple_Valley,_Washington"
+- id: mercer-island
+  name: Mercer Island
+  wikidata: Q954095
+  wikipedia: "https://en.wikipedia.org/wiki/Mercer_Island,_Washington"
+- id: north-bend
+  name: North Bend
+  wikidata: Q301889
+  wikipedia: "https://en.wikipedia.org/wiki/North_Bend,_Washington"
+- id: redmond
+  name: Redmond
+  wikidata: Q223718
+  wikipedia: "https://en.wikipedia.org/wiki/Redmond,_Washington"
+- id: renton
+  name: Renton
+  wikidata: Q679952
+  wikipedia: "https://en.wikipedia.org/wiki/Renton,_Washington"
+- id: sammamish
+  name: Sammamish
+  wikidata: Q988209
+  wikipedia: "https://en.wikipedia.org/wiki/Sammamish,_Washington"
+- id: snoqualmie
+  name: Snoqualmie
+  wikidata: Q1000951
+  wikipedia: "https://en.wikipedia.org/wiki/Snoqualmie,_Washington"
+- id: woodinville
+  name: Woodinville
+  wikidata: Q986378
+  wikipedia: "https://en.wikipedia.org/wiki/Woodinville,_Washington"

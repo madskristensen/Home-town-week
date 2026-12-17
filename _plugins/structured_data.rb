@@ -172,7 +172,42 @@ module EastsideCalendar
       }
       links = Array(site.config.dig("social", "links")).map(&:to_s).reject(&:empty?)
       node["sameAs"] = links unless links.empty?
+      served = area_served(site)
+      node["areaServed"] = served unless served.empty?
       node
+    end
+
+    # The cities the site covers, in _data/cities.yml order. Each city
+    # needs a verified row in _data/area_served.yml (Wikidata and
+    # Wikipedia links). A city with no verified row is left out.
+    def area_served(site, only_id = nil)
+      verified = {}
+      Array(site.data["area_served"]).each do |row|
+        verified[row["id"].to_s] = row if row.is_a?(Hash)
+      end
+      Array(site.data["cities"]).filter_map do |city|
+        next unless city.is_a?(Hash)
+
+        id = city["id"].to_s
+        next if only_id && id != only_id
+
+        row = verified[id]
+        next unless row
+
+        name = city["name"].to_s.strip
+        qid = row["wikidata"].to_s.strip
+        wiki = row["wikipedia"].to_s.strip
+        next if name.empty? || qid.empty? || wiki.empty?
+
+        state = city["state_name"].to_s.strip
+        state = "Washington" if state.empty?
+        {
+          "@type" => "City",
+          "name" => name,
+          "containedInPlace" => { "@type" => "State", "name" => state },
+          "sameAs" => ["https://www.wikidata.org/wiki/#{qid}", wiki]
+        }
+      end
     end
 
     def person_node(site, root, person_id)
@@ -305,6 +340,10 @@ module EastsideCalendar
       }
       node["image"] = image unless image.empty?
       node["mainEntity"] = { "@id" => list["@id"] } if list
+      if type == "CollectionPage" && page.data["layout"].to_s == "city"
+        served = area_served(site, page.data["city"].to_s)
+        node["areaServed"] = served unless served.empty?
+      end
       node
     end
 
