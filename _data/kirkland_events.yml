@@ -246,27 +246,6 @@
     label: "Sewing Reusable Handwarmers"
   description: "Tweens and teens drop in to sew reusable handwarmers to keep or give as a gift. Free at the Kirkland Library, with snacks from the Friends of the Library."
   hub_blurb: "Tweens and teens sew handwarmers to keep or give."
-- name: "Teen Book Talk at Kirkland Library"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "books"
-  start: "2026-12-16T14:30:00-08:00"
-  end: "2026-12-16T15:30:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave"
-  same_as: "https://kcls.bibliocommons.com/events/6a960cce69166f088b96560f"
-  card: "kirkland-teen-book-talk-dec-16"
-  heading_id: "kirkland-teen-book-talk-dec-16"
-  when: "Wed Dec 16 · 2:30–3:30 p.m."
-  blurbs:
-  - "Tweens and teens bring whatever they are reading to the Kirkland Library to swap opinions and recommendations. No assigned book, with snacks from the Friends of the Library. Free."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6a960cce69166f088b96560f"
-    label: "Teen Book Talk"
-  description: "Tweens and teens bring whatever they are reading to the Kirkland Library to swap opinions and recommendations. No assigned book, with snacks from the Friends of the Library. Free."
-  hub_blurb: "Tweens and teens swap book picks, no assigned reading."
 - name: "Holiday Sing-Along at Kirkland Library"
   cost: "Free"
   ages: "All ages"
@@ -412,7 +391,6 @@
     label: "Open Gym"
   description: "A Friday night open gym for kindergarten and up, with gymnastics free time, games, crafts, and a glow-in-the-dark dance party. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
   hub_blurb: "A neon glow open gym night with pizza for kindergarten and up in Kirkland."
-
 - name: "Friday Night Open Gym: Valentine's Day"
   cost: "$45"
   ages: "Kids"
@@ -432,7 +410,6 @@
     label: "Open Gym"
   description: "A Valentine's Day Friday night open gym for kindergarten and up, with gymnastics free time, games, and crafts. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. No class enrollment needed."
   hub_blurb: "A Valentine's Day open gym night with pizza for kindergarten and up in Kirkland."
-
 - name: "Friday Night Open Gym: Easter Egg Hunt"
   cost: "$50"
   ages: "Kids"
@@ -452,7 +429,6 @@
     label: "Open Gym"
   description: "An Easter egg hunt Friday night open gym for kindergarten and up, with gymnastics free time and games. Pizza dinner is included. $50 to pre-register early, or $60 from Wednesday. A signed waiver is required."
   hub_blurb: "An Easter egg hunt open gym night with pizza for kindergarten and up in Kirkland."
-
 - name: "Little Easter Open Gym (ages 3 to 3rd grade)"
   cost: "$40"
   ages: "Kids"

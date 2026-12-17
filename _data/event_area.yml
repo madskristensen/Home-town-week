@@ -66,7 +66,7 @@ worth_the_drive:
     - name: "Pacific Bonsai Museum"
       url: "https://pacificbonsaimuseum.org/events/"
       type: museum
-      notes: "Free bonsai museum in Federal Way (2515 S 336th St). Family pick each December is Winter Bonsai Solstice, a free lit evening with cocoa (Dec 12, 2026, 4-7 p.m.). Skip adult workshops and classes."
+      notes: "Free bonsai museum in Federal Way (2515 S 336th St). Family pick each December is Winter Bonsai Solstice, a free lit evening with cocoa (Dec 12, 2026, 4-7 p.m.). Skip adult workshops and classes. Dec 2026: the site sits behind a SiteGround bot check, so plain curl from the box gets a 202 captcha or 502, but the events page itself is live (read it with WebFetch). Next family pick is BonsaiFEST, May 8-9, 2027."
     - name: "Downtown Seattle Association events"
       url: "https://downtownseattle.org/events/"
       type: downtown
