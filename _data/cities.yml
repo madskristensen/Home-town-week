@@ -222,6 +222,10 @@
       type: community
       format: html
       notes: "Public Hanukkah menorah lighting at 510 Bellevue Way NE (the former Bellevue Arts Museum), free, Dec 6, 2026. Check each fall for the date. Skip adult classes and services."
+    - name: "EarthCorps"
+      url: "https://www.earthcorps.org/volunteer/"
+      type: nature
+      notes: "Family-friendly park restoration and tree-planting volunteer events in Bellevue and across the Eastside (including MLK Day of Service at Wilburton Hill Park). Youth under 14 need an adult; ages 14 to 17 need a waiver."
     - name: "AllEvents Bellevue"
       url: "https://allevents.in/bellevue"
       type: allevents

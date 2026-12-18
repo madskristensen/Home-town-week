@@ -689,3 +689,27 @@
     label: "Cultural Conversations: Let's Play"
   description: "An all-ages evening where kids, parents, and grandparents compare childhood games and play together. Light refreshments. Free, and an RSVP is suggested."
   hub_blurb: "An all-ages play night that brings generations together."
+- name: "Martin Luther King Jr. Day at Wilburton Hill Park"
+  cost: "Free"
+  setting: "Outdoor"
+  signup: true
+  start: "2027-01-18T09:00:00-08:00"
+  end: "2027-01-18T12:00:00-08:00"
+  place: "Wilburton Hill Park, 12400 Main St, Bellevue"
+  organizer: "EarthCorps"
+  organizer_url: "https://www.earthcorps.org/"
+  same_as: "https://www.earthcorps.org/volunteer/event/a0EUh000007l87lMAA/"
+  card: "mlk-day-wilburton-hill-park-2027"
+  heading_id: "mlk-day-wilburton-hill-park-2027"
+  when: "Mon Jan 18 · 9:00 a.m.–noon"
+  tags:
+  - "free"
+  - "nature"
+  - "mlk-day"
+  blurbs:
+  - "Plant native trees and clear weeds with EarthCorps and Bellevue Parks for MLK Day of Service. Free; registration required. Gloves, tools, and snacks provided. Youth under 14 need an adult; ages 14 to 17 need a waiver."
+  description: "Plant native trees and clear weeds with EarthCorps and Bellevue Parks for MLK Day of Service. Free; registration required. Gloves, tools, and snacks provided. Youth under 14 need an adult; ages 14 to 17 need a waiver."
+  hub_blurb: "Free MLK Day family park restoration and tree planting at Wilburton Hill Park."
+  links:
+  - href: "https://www.earthcorps.org/volunteer/event/a0EUh000007l87lMAA/"
+    label: "EarthCorps volunteer sign-up"

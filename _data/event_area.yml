@@ -72,6 +72,14 @@ worth_the_drive:
       type: downtown
       feed_url: "https://downtownseattle.org/wp-json/tribe/events/v1/events?per_page=50"
       notes: "Public downtown events, including the Westlake carousel, tree lighting, and other free family days. Tribe JSON. Keep Public, family events; skip DSA Member-Only mixers such as Sip & Connect. An iCal export also works at https://downtownseattle.org/events/?ical=1. The site-wide /feed/ is a blog feed, not the calendar."
+    - name: "Seattle Children's Museum"
+      url: "https://seattlechildrensmuseum.org/"
+      type: museum
+      notes: "Family museum at Seattle Center Armory (305 Harrison St, Seattle). Check for special family events such as Noon Year's Eve Ball Bash and seasonal celebrations."
+    - name: "Burke Museum"
+      url: "https://www.burkemuseum.org/calendar"
+      type: museum
+      notes: "Natural history museum at UW (4303 Memorial Way NE, Seattle). Check for Fossil Finders family days, Noon Year's Eve party, and other all-ages museum events."
 
 # Eastside ZIPs, including Fall City 98024, Kenmore 98028, and the enclaves.
 eastside_zips:

@@ -109,3 +109,33 @@
   same_as: "https://downtownseattle.org/event/holiday-ice-skating-rink-in-occidental-square/"
   tags: [christmas, free, holiday-outing]
   blurb: "A free pop-up rink in Occidental Square, noon to 6 p.m. daily Dec 12 through 20. Skates are free to borrow for all ages, and a holiday bazaar with local makers runs beside the rink on opening day, Dec 12, from noon to 5 p.m."
+- name: "Noon Year's Eve: Ball Bash"
+  cost: "$22"
+  setting: "Indoor"
+  ages: "Toddlers"
+  signup: true
+  start: "2026-12-31"
+  end: "2026-12-31"
+  place: "Seattle Children's Museum, 305 Harrison Street"
+  town: Seattle
+  drive: "about 20 min from Bellevue"
+  same_as: "https://seattlechildrensmuseum.org/noon-years-eve/"
+  tags: [new-years]
+  blurb: "Ring in 2027 early at Seattle Children's Museum, 10 a.m.–3 p.m. on Dec 31, with three 10,000-ball drops at 11 a.m., noon, and 1 p.m., a DJ dance party, wishing bracelets, and a ball pit for ages 0 to 3. General admission is $22 for ages 1 and up ($12 member kids, free for member adults and infants under 1)."
+- name: "Fossil Finders: Noon Year's Eve Party"
+  setting: "Indoor"
+  cost: "Free"
+  start: "2026-12-31"
+  end: "2026-12-31"
+  place: "Burke Museum, 4303 Memorial Way NE"
+  town: Seattle
+  drive: "about 20 min from Bellevue"
+  same_as: "https://www.burkemuseum.org/calendar/fossil-finders-its-about-time-noon-years-eve-party"
+  tags: [new-years]
+  photo:
+    src: "/assets/images/worth-the-drive/burke-noon-years-eve.jpg"
+    alt: "Overhead view of families gathered beneath the Burke Museum mammoth skeleton during the Noon Year's Eve balloon drop."
+    credit: "Photo: Chris Snyder/Burke Museum"
+    source: "https://www.burkemuseum.org/calendar/fossil-finders-its-about-time-noon-years-eve-party"
+    license: "organizer"
+  blurb: "Drop-in fossil touch tables, dig pits, volcano hats, and a Noon Year's Eve countdown with a balloon drop and dance party starting at 11:50 a.m. Runs 10 a.m.–1 p.m. on Dec 31 (museum closes at 2 p.m.). Included with museum admission; free for Burke members."

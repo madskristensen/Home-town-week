@@ -287,3 +287,26 @@
     label: "Tuesday Crafternoon"
   description: "Kids 5 and up drop in to the children's section for a seasonal craft or art project, with all supplies provided. Free, no registration."
   hub_blurb: "A drop-in seasonal craft hour for kids 5 and up."
+- name: "Side-by-Side with Lindbergh High School"
+  cost: "Free"
+  setting: "Indoor"
+  signup: true
+  start: "2027-01-27T19:30:00-08:00"
+  end: "2027-01-27T21:00:00-08:00"
+  place: "Lindbergh High School Auditorium, 16426 128th Ave SE, Renton"
+  organizer: "Seattle Symphony"
+  organizer_url: "https://www.seattlesymphony.org/"
+  same_as: "https://seattlesymphony.org/pdps/concertstickets/calendar/2026-2027/27-side-by-side/"
+  card: "seattle-symphony-side-by-side-lindbergh-2027"
+  heading_id: "seattle-symphony-side-by-side-lindbergh-2027"
+  when: "Wed Jan 27 · 7:30 p.m."
+  tags:
+  - "free"
+  - "music"
+  blurbs:
+  - "The Seattle Symphony teams up with the Lindbergh High School Orchestra for a free public concert celebrating Latinx music and culture. Doors open at 6:30 p.m. Free tickets are available through Seattle Symphony."
+  description: "The Seattle Symphony teams up with the Lindbergh High School Orchestra for a free public concert celebrating Latinx music and culture. Doors open at 6:30 p.m. Free tickets are available through Seattle Symphony."
+  hub_blurb: "Free Seattle Symphony and Lindbergh High School Orchestra community concert."
+  links:
+  - href: "https://seattlesymphony.org/pdps/concertstickets/calendar/2026-2027/27-side-by-side/"
+    label: "Seattle Symphony"
