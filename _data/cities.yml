@@ -452,7 +452,7 @@
       url: "https://www.chabadissaquah.com/templates/section_cdo/aid/7562943/jewish/Chanukah-5787.htm"
       type: community
       format: html
-      notes: "Issaquah Chabad. Each Hanukkah it runs free public menorah lightings around the Issaquah, Sammamish, Snoqualmie, and North Bend area (2026: Railroad Park in Snoqualmie on Dec 7). Plain curl gets a Cloudflare challenge, so read the page with a web fetch. Check each fall for the new Chanukah page. Skip classes, services, and Hebrew school."
+      notes: "Issaquah Chabad. Each Hanukkah it runs free public menorah lightings around the Issaquah, Sammamish, Snoqualmie, and North Bend area (2026: Railroad Park in Snoqualmie on Dec 7). Plain curl gets a Cloudflare challenge, so read the page with a web fetch. Check each fall for the new Chanukah page. Skip classes, services, and Hebrew school. Dec 18, 2026: the Chanukah-5787 page returns 404 to a web fetch (the site gives curl a 403 challenge). The homepage https://www.chabadissaquah.com/ is still live, so keep this source and read the homepage, which lists upcoming events. The next public family event would be a Chanukah page in fall 2027."
     - name: "City of Issaquah calendar"
       url: "https://www.issaquahwa.gov/m/calendar"
       type: city_hall
@@ -1333,7 +1333,7 @@
     - name: "Celebrate Woodinville"
       url: "https://www.celebratewoodinville.com/winterfest/"
       type: downtown
-      notes: "Chamber-run festival site: Winterfest Holiday Fair and Tree Lighting at DeYoung Park and the lighted car parade. The /events/ list is empty; read the festival pages."
+      notes: "Chamber-run festival site: Winterfest Holiday Fair and Tree Lighting at DeYoung Park and the lighted car parade. The /events/ list is empty; read the festival pages. Dec 18, 2026: plain curl gets a 502 or a 202 SiteGround captcha, but the Winterfest page is live (read it with WebFetch), so keep the URL."
     - name: "21 Acres"
       url: "https://21acres.org/events/"
       type: venue

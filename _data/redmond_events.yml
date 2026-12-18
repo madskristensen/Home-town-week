@@ -132,6 +132,29 @@
     label: Sunday Crafternoon
   description: An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful Actions. Free, no registration.
   hub_blurb: An all-ages seasonal craft at the Redmond Library.
+- name: "Painting with Prerna at Redmond Library"
+  cost: "Free"
+  ages: "Teens"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "art"
+  - "winter-break"
+  - "teens"
+  start: "2026-12-27T13:30:00-08:00"
+  end: "2026-12-27T16:00:00-08:00"
+  place: "Redmond Library, 15990 NE 85th St"
+  same_as: "https://kcls.bibliocommons.com/events/6b2199c46c2ff6003a154371"
+  card: "painting-with-prerna-redmond-dec-27"
+  heading_id: "painting-with-prerna-redmond-dec-27"
+  when: "Sun Dec 27 · 1:30–4:00 p.m."
+  blurbs:
+  - "Local high school artist Prerna walks middle and high schoolers through painting their own picture, Bob Ross style, with hot cider and cocoa. All materials supplied. Free, space is limited."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b2199c46c2ff6003a154371"
+    label: "Painting with Prerna"
+  description: "Local high school artist Prerna walks middle and high schoolers through painting their own picture, Bob Ross style, with hot cider and cocoa. All materials supplied. Free, space is limited."
+  hub_blurb: "Teens paint their own picture with a local teen artist."
 - name: "Noon Year's Eve Balloon Drop at My Gym"
   cost: "$35"
   ages: "Kids"

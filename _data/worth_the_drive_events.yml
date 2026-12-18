@@ -77,17 +77,6 @@
   same_as: "https://downtownseattle.org/event/holiday-train-window-display/"
   tags: [christmas, free, holiday-outing]
   blurb: "A free model train window display at Pacific Place, at Sixth and Pine, viewable 24 hours a day from Nov 27 through Jan 3. It sits a block from the Westlake light rail station, across from Nordstrom."
-- name: "The Dickens Carolers at Pioneer Park"
-  cost: "Free"
-  setting: "Outdoor"
-  start: "2026-12-03"
-  end: "2026-12-17"
-  place: "Pioneer Park, 100 Yesler Way"
-  town: Seattle
-  drive: "about 20 min from Bellevue"
-  same_as: "https://downtownseattle.org/event/the-dickens-carolers-at-pioneer-park/"
-  tags: [christmas, free, holiday-outing]
-  blurb: "The Dickens Carolers roam Pioneer Square on Thursdays, Dec 3, 10, and 17, from 3–5 p.m. The pop-up performances are free."
 - name: "Holiday Magic"
   setting: "Indoor"
   start: "2026-12-04"
