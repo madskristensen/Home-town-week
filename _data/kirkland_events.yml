@@ -1,591 +1,694 @@
-- name: "A Christmas Story"
-  setting: "Indoor"
+- name: A Christmas Story
+  setting: Indoor
   tags:
-  - "holiday-show"
-  start: "2026-12-11"
-  end: "2026-12-20"
-  place: "Studio East, 10718 NE 68th St"
-  same_as: "https://studio-east.org/auditions/"
-  card: "a-christmas-story"
-  order: "40"
-  heading_id: "a-christmas-story"
-  when: "Fri Dec 11 through Sun Dec 20"
+  - holiday-show
+  start: '2026-12-11'
+  end: '2026-12-20'
+  place: Studio East, 10718 NE 68th St
+  same_as: https://studio-east.org/auditions/
+  card: a-christmas-story
+  order: '40'
+  heading_id: a-christmas-story
+  when: Fri Dec 11 through Sun Dec 20
   blurbs:
-  - "Studio East’s musical for a cast in grades 3 through 12. Ralphie wants a Red Ryder BB gun, and the\
-    \ holiday obstacles include bunny pajamas, a department-store Santa, and a frozen flagpole. The run\
-    \ may be extended."
+  - Studio East’s musical for a cast in grades 3 through 12. Ralphie wants a Red Ryder BB gun, and the
+    holiday obstacles include bunny pajamas, a department-store Santa, and a frozen flagpole. The run
+    may be extended.
   links:
-  - href: "https://studio-east.org/auditions/"
-    label: "Studio East"
+  - href: https://studio-east.org/auditions/
+    label: Studio East
   photo:
-    src: "/assets/images/kirkland/christmas-story.webp"
-    alt: "Poster for A Christmas Story, with an illustrated boy in a winter hat and scarf."
-    credit: "Image: Studio East"
-    source: "https://studio-east.org/season"
-    license: "organizer"
-  description: "Studio East's musical for a cast in grades 3 through 12. Ralphie wants a Red Ryder BB\
-    \ gun, and the holiday obstacles include bunny pajamas, a department-store Santa, and a frozen flagpole.\
-    \ The run may be extended."
-  hub_blurb: "Studio East's musical for a cast in grades 3 through 12."
-- name: "The Nutcracker: Symphony of Lights"
-  setting: "Indoor"
+    src: /assets/images/kirkland/christmas-story.webp
+    alt: Poster for A Christmas Story, with an illustrated boy in a winter hat and scarf.
+    credit: 'Image: Studio East'
+    source: https://studio-east.org/season
+    license: organizer
+  description: Studio East's musical for a cast in grades 3 through 12. Ralphie wants a Red Ryder BB gun,
+    and the holiday obstacles include bunny pajamas, a department-store Santa, and a frozen flagpole.
+    The run may be extended.
+  hub_blurb: Studio East's musical for a cast in grades 3 through 12.
+- name: 'The Nutcracker: Symphony of Lights'
+  setting: Indoor
   tags:
-  - "holiday-show"
-  start: "2026-12-17"
-  end: "2026-12-19"
-  place: "Kirkland Performance Center, 350 Kirkland Ave"
-  same_as: "https://www.kpcenter.org/event/the-nutcracker-symphony-of-lights/"
-  card: "the-nutcracker-symphony-of-lights"
-  order: "42"
-  heading_id: "the-nutcracker-symphony-of-lights"
-  when: "Thu Dec 17 through Sat Dec 19 · 7:00 p.m."
+  - holiday-show
+  start: '2026-12-17'
+  end: '2026-12-19'
+  place: Kirkland Performance Center, 350 Kirkland Ave
+  same_as: https://www.kpcenter.org/event/the-nutcracker-symphony-of-lights/
+  card: the-nutcracker-symphony-of-lights
+  order: '42'
+  heading_id: the-nutcracker-symphony-of-lights
+  when: Thu Dec 17 through Sat Dec 19 · 7:00 p.m.
   blurbs:
-  - "Grand Kyiv Ballet’s Nutcracker for families at Kirkland Performance Center, $74 for adults and $64\
-    \ for youth. All three nights start at 7:00 p.m."
+  - Grand Kyiv Ballet’s Nutcracker for families at Kirkland Performance Center, $74 for adults and $64
+    for youth. All three nights start at 7:00 p.m.
   links:
-  - href: "https://www.kpcenter.org/event/the-nutcracker-symphony-of-lights/"
-    label: "The Nutcracker: Symphony of Lights"
-  description: "Grand Kyiv Ballet's Nutcracker for families at Kirkland Performance Center, $74 for adults\
-    \ and $64 for youth. All three nights start at 7:00 p.m."
-  hub_blurb: "Grand Kyiv Ballet's Nutcracker for families at Kirkland Performance Center, $74 for adults\
-    \ and $64 for youth."
-- name: "The Amazing Bubble Man"
-  cost: "$24 to $34"
-  ages: "All ages"
-  setting: "Indoor"
+  - href: https://www.kpcenter.org/event/the-nutcracker-symphony-of-lights/
+    label: 'The Nutcracker: Symphony of Lights'
+  description: Grand Kyiv Ballet's Nutcracker for families at Kirkland Performance Center, $74 for adults
+    and $64 for youth. All three nights start at 7:00 p.m.
+  hub_blurb: Grand Kyiv Ballet's Nutcracker for families at Kirkland Performance Center, $74 for adults
+    and $64 for youth.
+- name: The Amazing Bubble Man
+  cost: $24 to $34
+  ages: All ages
+  setting: Indoor
   signup: true
   tags:
-  - "family-show"
-  start: "2026-12-27T11:30:00-08:00"
-  end: "2026-12-27T15:00:00-08:00"
-  place: "Kirkland Performance Center, 350 Kirkland Ave"
-  same_as: "https://www.kpcenter.org/event/amazing-bubble-man-2026-2/"
-  card: "amazing-bubble-man-dec-27"
-  heading_id: "amazing-bubble-man-dec-27"
-  when: "Sun Dec 27 · 11:30 a.m. and 2:00 p.m."
+  - family-show
+  start: '2026-12-27T11:30:00-08:00'
+  end: '2026-12-27T15:00:00-08:00'
+  place: Kirkland Performance Center, 350 Kirkland Ave
+  same_as: https://www.kpcenter.org/event/amazing-bubble-man-2026-2/
+  card: amazing-bubble-man-dec-27
+  heading_id: amazing-bubble-man-dec-27
+  when: Sun Dec 27 · 11:30 a.m. and 2:00 p.m.
   blurbs:
-  - "Bubble artist Louis Pearl brings square bubbles, bubbles inside bubbles, fog-filled bubbles, and a giant bubble big enough for a person to Kirkland Performance Center, with comedy and lots of audience help. Shows at 11:30 a.m. and 2:00 p.m. Youth tickets $24, adults $34."
+  - Bubble artist Louis Pearl brings square bubbles, bubbles inside bubbles, fog-filled bubbles, and a
+    giant bubble big enough for a person to Kirkland Performance Center, with comedy and lots of audience
+    help. Shows at 11:30 a.m. and 2:00 p.m. Youth tickets $24, adults $34.
   links:
-  - href: "https://www.kpcenter.org/event/amazing-bubble-man-2026-2/"
-    label: "Kirkland Performance Center"
-  description: "Bubble artist Louis Pearl brings square bubbles, bubbles inside bubbles, fog-filled bubbles, and a giant bubble big enough for a person to Kirkland Performance Center, with comedy and lots of audience help. Shows at 11:30 a.m. and 2:00 p.m. Youth tickets $24, adults $34."
-  hub_blurb: "A family bubble show with Louis Pearl at Kirkland Performance Center."
-- name: "Almost, Maine"
-  setting: "Indoor"
-  start: "2027-01-08"
-  end: "2027-01-16"
-  place: "Lake Washington High School Performing Arts Center, 12033 NE 80th St"
-  same_as: "https://www.lwhstheatre.com/"
-  card: "almost-maine"
-  order: "43"
-  heading_id: "almost-maine"
-  when: "Fri Jan 8 through Sat Jan 16, 2027"
+  - href: https://www.kpcenter.org/event/amazing-bubble-man-2026-2/
+    label: Kirkland Performance Center
+  description: Bubble artist Louis Pearl brings square bubbles, bubbles inside bubbles, fog-filled bubbles,
+    and a giant bubble big enough for a person to Kirkland Performance Center, with comedy and lots of
+    audience help. Shows at 11:30 a.m. and 2:00 p.m. Youth tickets $24, adults $34.
+  hub_blurb: A family bubble show with Louis Pearl at Kirkland Performance Center.
+- name: Almost, Maine
+  setting: Indoor
+  start: '2027-01-08'
+  end: '2027-01-16'
+  place: Lake Washington High School Performing Arts Center, 12033 NE 80th St
+  same_as: https://www.lwhstheatre.com/
+  card: almost-maine
+  order: '43'
+  heading_id: almost-maine
+  when: Fri Jan 8 through Sat Jan 16, 2027
   blurbs:
-  - "Student-directed stories from Lake Washington High School, set during one winter night under the\
-    \ northern lights. Love, loss, and a bit of magic."
+  - Student-directed stories from Lake Washington High School, set during one winter night under the northern
+    lights. Love, loss, and a bit of magic.
   links:
-  - href: "https://www.lwhstheatre.com/"
-    label: "LWHS Theatre"
-  description: "Student-directed stories from Lake Washington High School, set during one winter night\
-    \ under the northern lights. Love, loss, and a bit of magic."
-  hub_blurb: "Student-directed stories from Lake Washington High School, set during one winter night under\
-    \ the northern lights."
-- name: "Beats Beyond Boundaries at Kirkland Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://www.lwhstheatre.com/
+    label: LWHS Theatre
+  description: Student-directed stories from Lake Washington High School, set during one winter night
+    under the northern lights. Love, loss, and a bit of magic.
+  hub_blurb: Student-directed stories from Lake Washington High School, set during one winter night under
+    the northern lights.
+- name: Beats Beyond Boundaries at Kirkland Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "music"
-  start: "2027-01-11T17:00:00-08:00"
-  end: "2027-01-11T17:45:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b23778aa2cc91003a570a2b"
-  card: "beats-beyond-boundaries-kirkland-jan-11"
-  heading_id: "beats-beyond-boundaries-kirkland-jan-11"
-  when: "Mon Jan 11 · 5:00–5:45 p.m."
+  - free
+  - music
+  start: '2027-01-11T17:00:00-08:00'
+  end: '2027-01-11T17:45:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b23778aa2cc91003a570a2b
+  card: beats-beyond-boundaries-kirkland-jan-11
+  heading_id: beats-beyond-boundaries-kirkland-jan-11
+  when: Mon Jan 11 · 5:00–5:45 p.m.
   blurbs:
-  - "Music therapist Claire leads a supportive music-making session for neurodivergent kids ages 6 to 10 and their families, with low-pressure activities they can share. Free, no registration."
+  - Music therapist Claire leads a supportive music-making session for neurodivergent kids ages 6 to 10
+    and their families, with low-pressure activities they can share. Free, no registration.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b23778aa2cc91003a570a2b"
-    label: "Beats Beyond Boundaries"
-  description: "Music therapist Claire leads a supportive music-making session for neurodivergent kids ages 6 to 10 and their families, with low-pressure activities they can share. Free, no registration."
-  hub_blurb: "Inclusive music making for neurodivergent kids 6 to 10."
-- name: "Youth Manga Club at Kirkland Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b23778aa2cc91003a570a2b
+    label: Beats Beyond Boundaries
+  description: Music therapist Claire leads a supportive music-making session for neurodivergent kids
+    ages 6 to 10 and their families, with low-pressure activities they can share. Free, no registration.
+  hub_blurb: Inclusive music making for neurodivergent kids 6 to 10.
+- name: Youth Manga Club at Kirkland Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "art"
-  - "books"
-  start: "2027-01-15T16:00:00-08:00"
-  end: "2027-01-15T17:00:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b248493b35a4e5c984a1564"
-  card: "youth-manga-club-kirkland-jan-15"
-  heading_id: "youth-manga-club-kirkland-jan-15"
-  when: "Fri Jan 15 · 4:00–5:00 p.m."
+  - free
+  - art
+  - books
+  start: '2027-01-15T16:00:00-08:00'
+  end: '2027-01-15T17:00:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b248493b35a4e5c984a1564
+  card: youth-manga-club-kirkland-jan-15
+  heading_id: youth-manga-club-kirkland-jan-15
+  when: Fri Jan 15 · 4:00–5:00 p.m.
   blurbs:
-  - "Manga fans ages 8 and up draw, read manga, and try a featured craft, with Pokemon as this month's spotlight series. Free, no registration, but space and supplies are limited."
+  - Manga fans ages 8 and up draw, read manga, and try a featured craft, with Pokemon as this month's
+    spotlight series. Free, no registration, but space and supplies are limited.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b248493b35a4e5c984a1564"
-    label: "Youth Manga Club"
-  description: "Manga fans ages 8 and up draw, read manga, and try a featured craft, with Pokemon as this month's spotlight series. Free, no registration, but space and supplies are limited."
-  hub_blurb: "Draw, read, and craft with manga fans ages 8 and up."
-- name: "Stitching Together at Kirkland Library"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b248493b35a4e5c984a1564
+    label: Youth Manga Club
+  description: Manga fans ages 8 and up draw, read manga, and try a featured craft, with Pokemon as this
+    month's spotlight series. Free, no registration, but space and supplies are limited.
+  hub_blurb: Draw, read, and craft with manga fans ages 8 and up.
+- name: Stitching Together at Kirkland Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
   tags:
-  - "free"
-  - "crafts"
-  start: "2027-01-16T13:00:00-08:00"
-  end: "2027-01-16T15:00:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b18847145a1e71d79593f7e"
-  card: "stitching-together-kirkland-jan-16"
-  heading_id: "stitching-together-kirkland-jan-16"
-  when: "Sat Jan 16 · 1:00–3:00 p.m."
+  - free
+  - crafts
+  start: '2027-01-16T13:00:00-08:00'
+  end: '2027-01-16T15:00:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b18847145a1e71d79593f7e
+  card: stitching-together-kirkland-jan-16
+  heading_id: stitching-together-kirkland-jan-16
+  when: Sat Jan 16 · 1:00–3:00 p.m.
   blurbs:
-  - "An intergenerational stitching afternoon where all ages can learn to stitch or build their skills, with crafts and supplies for every level plus snacks from the Friends of the Library. Free."
+  - An intergenerational stitching afternoon where all ages can learn to stitch or build their skills,
+    with crafts and supplies for every level plus snacks from the Friends of the Library. Free.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b18847145a1e71d79593f7e"
-    label: "Stitching Together"
-  description: "An intergenerational stitching afternoon where all ages can learn to stitch or build their skills, with crafts and supplies for every level plus snacks from the Friends of the Library. Free."
-  hub_blurb: "All ages learn or practice stitching together at Kirkland Library."
-- name: "Journaling for Teens at Kirkland Library"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b18847145a1e71d79593f7e
+    label: Stitching Together
+  description: An intergenerational stitching afternoon where all ages can learn to stitch or build their
+    skills, with crafts and supplies for every level plus snacks from the Friends of the Library. Free.
+  hub_blurb: All ages learn or practice stitching together at Kirkland Library.
+- name: Journaling for Teens at Kirkland Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
   tags:
-  - "free"
-  - "crafts"
-  start: "2027-01-21T15:30:00-08:00"
-  end: "2027-01-21T17:00:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave"
-  same_as: "https://kcls.bibliocommons.com/events/6b18846946eae020a0a2fb76"
-  card: "journaling-for-teens-kirkland-jan-21"
-  heading_id: "journaling-for-teens-kirkland-jan-21"
-  when: "Thu Jan 21 · 3:30–5:00 p.m."
+  - free
+  - crafts
+  start: '2027-01-21T15:30:00-08:00'
+  end: '2027-01-21T17:00:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave
+  same_as: https://kcls.bibliocommons.com/events/6b18846946eae020a0a2fb76
+  card: journaling-for-teens-kirkland-jan-21
+  heading_id: journaling-for-teens-kirkland-jan-21
+  when: Thu Jan 21 · 3:30–5:00 p.m.
   blurbs:
-  - "Tweens and teens set up a bullet journal or a junk journal with supplies from the library, or bring their own. Snacks and drinks from the Friends of the Library. Free."
+  - Tweens and teens set up a bullet journal or a junk journal with supplies from the library, or bring
+    their own. Snacks and drinks from the Friends of the Library. Free.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b18846946eae020a0a2fb76"
-    label: "Journaling for Teens"
-  description: "Tweens and teens set up a bullet journal or a junk journal with supplies from the library, or bring their own. Snacks and drinks from the Friends of the Library. Free."
-  hub_blurb: "Tweens and teens start a bullet or junk journal at the library."
-- name: "Romeo and Juliet"
-  setting: "Indoor"
-  start: "2027-01-22"
-  end: "2027-01-31"
-  place: "Studio East, 10718 NE 68th St"
-  same_as: "https://studio-east.org/auditions/"
-  card: "romeo-and-juliet"
-  order: "44"
-  heading_id: "romeo-and-juliet"
-  when: "Fri Jan 22 through Sun Jan 31, 2027"
+  - href: https://kcls.bibliocommons.com/events/6b18846946eae020a0a2fb76
+    label: Journaling for Teens
+  description: Tweens and teens set up a bullet journal or a junk journal with supplies from the library,
+    or bring their own. Snacks and drinks from the Friends of the Library. Free.
+  hub_blurb: Tweens and teens start a bullet or junk journal at the library.
+- name: Romeo and Juliet
+  setting: Indoor
+  start: '2027-01-22'
+  end: '2027-01-31'
+  place: Studio East, 10718 NE 68th St
+  same_as: https://studio-east.org/auditions/
+  card: romeo-and-juliet
+  order: '44'
+  heading_id: romeo-and-juliet
+  when: Fri Jan 22 through Sun Jan 31, 2027
   blurbs:
-  - "Studio East’s production of Shakespeare’s tragedy. Two young people from feuding families fall in\
-    \ love, with wit, sword fights, and a hard ending."
+  - Studio East’s production of Shakespeare’s tragedy. Two young people from feuding families fall in
+    love, with wit, sword fights, and a hard ending.
   links:
-  - href: "https://studio-east.org/auditions/"
-    label: "Studio East"
-  description: "Studio East's production of Shakespeare's tragedy. Two young people from feuding families\
-    \ fall in love, with wit, sword fights, and a hard ending."
-  hub_blurb: "Studio East's production of Shakespeare's tragedy."
-- name: "Miscast Cabaret"
-  setting: "Indoor"
-  start: "2027-02-19"
-  place: "Lake Washington High School Performing Arts Center, 12033 NE 80th St"
-  same_as: "https://www.lwhstheatre.com/"
-  card: "miscast-cabaret"
-  order: "45"
-  heading_id: "miscast-cabaret"
-  when: "Fri Feb 19, 2027"
+  - href: https://studio-east.org/auditions/
+    label: Studio East
+  description: Studio East's production of Shakespeare's tragedy. Two young people from feuding families
+    fall in love, with wit, sword fights, and a hard ending.
+  hub_blurb: Studio East's production of Shakespeare's tragedy.
+- name: Miscast Cabaret
+  setting: Indoor
+  start: '2027-02-19'
+  place: Lake Washington High School Performing Arts Center, 12033 NE 80th St
+  same_as: https://www.lwhstheatre.com/
+  card: miscast-cabaret
+  order: '45'
+  heading_id: miscast-cabaret
+  when: Fri Feb 19, 2027
   blurbs:
-  - "Lake Washington High School students sing roles they would not usually be cast in, including gender-bending\
-    \ and mismatched parts, as a musical-theatre showcase."
+  - Lake Washington High School students sing roles they would not usually be cast in, including gender-bending
+    and mismatched parts, as a musical-theatre showcase.
   links:
-  - href: "https://www.lwhstheatre.com/"
-    label: "LWHS Theatre"
-  description: "Lake Washington High School students sing roles they would not usually be cast in, including\
-    \ gender-bending and mismatched parts, as a musical-theatre showcase."
-  hub_blurb: "Lake Washington High School students sing roles they would not usually be cast in, including\
-    \ gender-bending and mismatched parts, as a…"
-- name: "James and the Giant Peach"
-  setting: "Indoor"
-  start: "2027-03-19"
-  end: "2027-03-28"
-  place: "Studio East, 10718 NE 68th St"
-  same_as: "https://studio-east.org/auditions/"
-  card: "james-and-the-giant-peach"
-  order: "46"
-  heading_id: "james-and-the-giant-peach"
-  when: "Fri Mar 19 through Sun Mar 28, 2027"
+  - href: https://www.lwhstheatre.com/
+    label: LWHS Theatre
+  description: Lake Washington High School students sing roles they would not usually be cast in, including
+    gender-bending and mismatched parts, as a musical-theatre showcase.
+  hub_blurb: Lake Washington High School students sing roles they would not usually be cast in, including
+    gender-bending and mismatched parts, as a…
+- name: James and the Giant Peach
+  setting: Indoor
+  start: '2027-03-19'
+  end: '2027-03-28'
+  place: Studio East, 10718 NE 68th St
+  same_as: https://studio-east.org/auditions/
+  card: james-and-the-giant-peach
+  order: '46'
+  heading_id: james-and-the-giant-peach
+  when: Fri Mar 19 through Sun Mar 28, 2027
   blurbs:
-  - "Studio East’s family musical for a cast in grades 1 through 8. James and a crew of oversized insects\
-    \ ride a magic peach across the ocean."
+  - Studio East’s family musical for a cast in grades 1 through 8. James and a crew of oversized insects
+    ride a magic peach across the ocean.
   links:
-  - href: "https://studio-east.org/auditions/"
-    label: "Studio East"
+  - href: https://studio-east.org/auditions/
+    label: Studio East
   photo:
-    src: "/assets/images/kirkland/james-peach.webp"
-    alt: "Poster for James and the Giant Peach, with an illustrated boy, a giant peach, and insects."
-    credit: "Image: Studio East"
-    source: "https://studio-east.org/season"
-    license: "organizer"
-  description: "Studio East's family musical for a cast in grades 1 through 8. James and a crew of oversized\
-    \ insects ride a magic peach across the ocean."
-  hub_blurb: "Studio East's family musical for a cast in grades 1 through 8."
-- name: "Christmas Ship at Kirkland Marina Park"
-  cost: "Free"
-  setting: "Outdoor"
+    src: /assets/images/kirkland/james-peach.webp
+    alt: Poster for James and the Giant Peach, with an illustrated boy, a giant peach, and insects.
+    credit: 'Image: Studio East'
+    source: https://studio-east.org/season
+    license: organizer
+  description: Studio East's family musical for a cast in grades 1 through 8. James and a crew of oversized
+    insects ride a magic peach across the ocean.
+  hub_blurb: Studio East's family musical for a cast in grades 1 through 8.
+- name: Photos with Santa at The Village at Totem Lake
+  setting: Indoor
   tags:
-  - "christmas"
-  - "parade"
-  organizer: "Argosy Cruises"
-  organizer_url: "https://www.argosycruises.com/"
-  start: "2026-12-18T17:10:00-08:00"
-  end: "2026-12-18T17:30:00-08:00"
-  place: "Marina Park, 25 Lakeshore Plaza"
-  same_as: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
-  card: "christmas-ship-kirkland-marina-park"
-  heading_id: "christmas-ship-kirkland-marina-park"
-  when: "Fri Dec 18 · 5:10–5:30 p.m."
+  - santa
+  organizer: Souvenir Photograph
+  organizer_url: https://www.spphotostation.com/
+  start: '2026-11-21'
+  end: '2026-12-24'
+  place: The Village at Totem Lake, 12675 120th Ave NE, Suite 199
+  same_as: https://www.spphotostation.com/book/village-at-totem-lake
+  card: photos-with-santa-village-totem-lake
+  heading_id: photos-with-santa-village-totem-lake
+  when: Sat Nov 21 through Thu Dec 24
   blurbs:
-  - "The lighted Argosy Christmas Ship stops off Kirkland Marina Park and its choir sings carols you can hear from the beach. Kirkland Parks lights a free community bonfire on the shore, weather and burn bans allowing."
+  - A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online to skip
+    the line or just walk up. Print and digital packages are paid.
   links:
-  - href: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
-    label: "Christmas Ship schedule"
-  - href: "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Recreation-Programs-Services/Community-Building-Events"
-    label: "Community bonfire details"
-  photo:
-    src: "/assets/images/themes/argosy-christmas-ship.webp"
-    alt: "The Argosy Christmas Ship lit up with strings of lights on the water at night."
-    credit: "Photo: Argosy Cruises"
-    source: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
-    license: "organizer"
-  description: "The lighted Argosy Christmas Ship stops off Kirkland Marina Park and its choir sings carols you can hear from the beach. Kirkland Parks lights a free community bonfire on the shore, weather and burn bans allowing."
-  hub_blurb: "The lighted Christmas Ship and its choir, free to watch from Kirkland Marina Park."
-- name: "Photos with Santa at The Village at Totem Lake"
-  setting: "Indoor"
+  - href: https://www.spphotostation.com/book/village-at-totem-lake
+    label: Book Santa photos
+  description: A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online
+    to skip the line or just walk up. Print and digital packages are paid.
+  hub_blurb: Santa photos at The Village, booked ahead or walk-up.
+- name: LEGO Brick Party at Kingsgate Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "santa"
-  organizer: "Souvenir Photograph"
-  organizer_url: "https://www.spphotostation.com/"
-  start: "2026-11-21"
-  end: "2026-12-24"
-  place: "The Village at Totem Lake, 12675 120th Ave NE, Suite 199"
-  same_as: "https://www.spphotostation.com/book/village-at-totem-lake"
-  card: "photos-with-santa-village-totem-lake"
-  heading_id: "photos-with-santa-village-totem-lake"
-  when: "Sat Nov 21 through Thu Dec 24"
+  - free
+  - lego
+  - winter-break
+  start: '2026-12-29T13:00:00-08:00'
+  end: '2026-12-29T14:30:00-08:00'
+  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6af245c59dbc2b002c948506
+  card: lego-brick-party-kingsgate-dec-29
+  heading_id: lego-brick-party-kingsgate-dec-29
+  when: Tue Dec 29 · 1:00–2:30 p.m.
   blurbs:
-  - "A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online to skip the line or just walk up. Print and digital packages are paid."
+  - A winter break open build at Kingsgate Library. The library brings the bricks, kids bring the ideas,
+    and you can stay the whole time or pop in. Ages 3 and up. Free, no registration.
   links:
-  - href: "https://www.spphotostation.com/book/village-at-totem-lake"
-    label: "Book Santa photos"
-  description: "A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online to skip the line or just walk up. Print and digital packages are paid."
-  hub_blurb: "Santa photos at The Village, booked ahead or walk-up."
-- name: "LEGO Brick Party at Kingsgate Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6af245c59dbc2b002c948506
+    label: LEGO Brick Party
+  description: A winter break open build at Kingsgate Library. The library brings the bricks, kids bring
+    the ideas, and you can stay the whole time or pop in. Ages 3 and up. Free, no registration.
+  hub_blurb: A free winter break LEGO open build at Kingsgate Library in Kirkland.
+- name: Sewing Reusable Handwarmers
+  cost: Free
+  ages: Teens
+  setting: Indoor
   tags:
-  - "free"
-  - "lego"
-  - "winter-break"
-  start: "2026-12-29T13:00:00-08:00"
-  end: "2026-12-29T14:30:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6af245c59dbc2b002c948506"
-  card: "lego-brick-party-kingsgate-dec-29"
-  heading_id: "lego-brick-party-kingsgate-dec-29"
-  when: "Tue Dec 29 · 1:00–2:30 p.m."
+  - free
+  - crafts
+  start: '2026-12-19T11:30:00-08:00'
+  end: '2026-12-19T13:00:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave
+  same_as: https://kcls.bibliocommons.com/events/6acd22ffde300e004519f494
+  card: sewing-handwarmers-kirkland-dec-19
+  heading_id: sewing-handwarmers-kirkland-dec-19
+  when: Sat Dec 19 · 11:30 a.m.–1:00 p.m.
   blurbs:
-  - "A winter break open build at Kingsgate Library. The library brings the bricks, kids bring the ideas, and you can stay the whole time or pop in. Ages 3 and up. Free, no registration."
+  - Tweens and teens drop in to sew reusable handwarmers to keep or give as a gift. Free at the Kirkland
+    Library, with snacks from the Friends of the Library.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6af245c59dbc2b002c948506"
-    label: "LEGO Brick Party"
-  description: "A winter break open build at Kingsgate Library. The library brings the bricks, kids bring the ideas, and you can stay the whole time or pop in. Ages 3 and up. Free, no registration."
-  hub_blurb: "A free winter break LEGO open build at Kingsgate Library in Kirkland."
-- name: "Sewing Reusable Handwarmers"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6acd22ffde300e004519f494
+    label: Sewing Reusable Handwarmers
+  description: Tweens and teens drop in to sew reusable handwarmers to keep or give as a gift. Free at
+    the Kirkland Library, with snacks from the Friends of the Library.
+  hub_blurb: Tweens and teens sew handwarmers to keep or give.
+- name: Create with Cubelets at Kingsgate Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "crafts"
-  start: "2026-12-19T11:30:00-08:00"
-  end: "2026-12-19T13:00:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave"
-  same_as: "https://kcls.bibliocommons.com/events/6acd22ffde300e004519f494"
-  card: "sewing-handwarmers-kirkland-dec-19"
-  heading_id: "sewing-handwarmers-kirkland-dec-19"
-  when: "Sat Dec 19 · 11:30 a.m.–1:00 p.m."
+  - free
+  - stem
+  start: '2027-01-16T11:30:00-08:00'
+  end: '2027-01-16T12:30:00-08:00'
+  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b1c806b7e8dd0230b8f0f86
+  card: kingsgate-cubelets-jan-16
+  heading_id: kingsgate-cubelets-jan-16
+  when: Sat Jan 16 · 11:30 a.m.–12:30 p.m.
   blurbs:
-  - "Tweens and teens drop in to sew reusable handwarmers to keep or give as a gift. Free at the Kirkland Library, with snacks from the Friends of the Library."
+  - Kids 6 and up snap together Cubelets, little magnetic robot blocks that sense, light up, and roll,
+    and see what their creation can do. Free drop-in at the library while supplies last.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6acd22ffde300e004519f494"
-    label: "Sewing Reusable Handwarmers"
-  description: "Tweens and teens drop in to sew reusable handwarmers to keep or give as a gift. Free at the Kirkland Library, with snacks from the Friends of the Library."
-  hub_blurb: "Tweens and teens sew handwarmers to keep or give."
-- name: "Create with Cubelets at Kingsgate Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b1c806b7e8dd0230b8f0f86
+    label: Create with Cubelets
+  description: Kids 6 and up snap together Cubelets, little magnetic robot blocks that sense, light up,
+    and roll, and see what their creation can do. Free drop-in at the library while supplies last.
+  hub_blurb: Build moving, sensing robots from snap-together blocks.
+- name: 'After School Art: Marble Art Painting at Kingsgate Library'
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "stem"
-  start: "2027-01-16T11:30:00-08:00"
-  end: "2027-01-16T12:30:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b1c806b7e8dd0230b8f0f86"
-  card: "kingsgate-cubelets-jan-16"
-  heading_id: "kingsgate-cubelets-jan-16"
-  when: "Sat Jan 16 · 11:30 a.m.–12:30 p.m."
+  - free
+  - crafts
+  start: '2027-01-13T15:00:00-08:00'
+  end: '2027-01-13T16:00:00-08:00'
+  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b1c8062c3c08a00336b6680
+  card: kingsgate-marble-art-jan-13
+  heading_id: kingsgate-marble-art-jan-13
+  when: Wed Jan 13 · 3:00–4:00 p.m.
   blurbs:
-  - "Kids 6 and up snap together Cubelets, little magnetic robot blocks that sense, light up, and roll, and see what their creation can do. Free drop-in at the library while supplies last."
+  - Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and up, all supplies
+    provided, and it may get messy. Free drop-in while supplies last.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b1c806b7e8dd0230b8f0f86"
-    label: "Create with Cubelets"
-  description: "Kids 6 and up snap together Cubelets, little magnetic robot blocks that sense, light up, and roll, and see what their creation can do. Free drop-in at the library while supplies last."
-  hub_blurb: "Build moving, sensing robots from snap-together blocks."
-- name: "After School Art: Marble Art Painting at Kingsgate Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b1c8062c3c08a00336b6680
+    label: 'After School Art: Marble Art Painting'
+  description: Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and
+    up, all supplies provided, and it may get messy. Free drop-in while supplies last.
+  hub_blurb: Roll paint-dipped marbles to make your own art.
+- name: Vision Boarding at Kirkland Library
+  cost: Free
+  setting: Indoor
   tags:
-  - "free"
-  - "crafts"
-  start: "2027-01-13T15:00:00-08:00"
-  end: "2027-01-13T16:00:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b1c8062c3c08a00336b6680"
-  card: "kingsgate-marble-art-jan-13"
-  heading_id: "kingsgate-marble-art-jan-13"
-  when: "Wed Jan 13 · 3:00–4:00 p.m."
+  - free
+  - crafts
+  - new-year
+  start: '2027-01-09T13:00:00-08:00'
+  end: '2027-01-09T15:00:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b1746c9c3c08a00336a624d
+  card: kirkland-vision-boarding-jan-9
+  heading_id: kirkland-vision-boarding-jan-9
+  when: Sat Jan 9 · 1:00–3:00 p.m.
   blurbs:
-  - "Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and up, all supplies provided, and it may get messy. Free drop-in while supplies last."
+  - Kids, tweens, and teens make a collage board of their goals and dreams for 2027. The library brings
+    the craft supplies and the Friends of the Library bring snacks. Free drop-in.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b1c8062c3c08a00336b6680"
-    label: "After School Art: Marble Art Painting"
-  description: "Roll paint-dipped marbles across paper to make a one-of-a-kind picture. For ages 6 and up, all supplies provided, and it may get messy. Free drop-in while supplies last."
-  hub_blurb: "Roll paint-dipped marbles to make your own art."
-- name: "Vision Boarding at Kirkland Library"
-  cost: "Free"
-  setting: "Indoor"
-  tags:
-  - "free"
-  - "crafts"
-  - "new-year"
-  start: "2027-01-09T13:00:00-08:00"
-  end: "2027-01-09T15:00:00-08:00"
-  place: "Kirkland Library, 308 Kirkland Ave, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b1746c9c3c08a00336a624d"
-  card: "kirkland-vision-boarding-jan-9"
-  heading_id: "kirkland-vision-boarding-jan-9"
-  when: "Sat Jan 9 · 1:00–3:00 p.m."
-  blurbs:
-  - "Kids, tweens, and teens make a collage board of their goals and dreams for 2027. The library brings the craft supplies and the Friends of the Library bring snacks. Free drop-in."
-  links:
-  - href: "https://kcls.bibliocommons.com/events/6b1746c9c3c08a00336a624d"
-    label: "Vision Boarding"
-  description: "Kids, tweens, and teens make a collage board of their goals and dreams for 2027. The library brings the craft supplies and the Friends of the Library bring snacks. Free drop-in."
-  hub_blurb: "Make a 2027 goals and dreams board, snacks included."
-- name: "Reading with Rover at Kingsgate Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b1746c9c3c08a00336a624d
+    label: Vision Boarding
+  description: Kids, tweens, and teens make a collage board of their goals and dreams for 2027. The library
+    brings the craft supplies and the Friends of the Library bring snacks. Free drop-in.
+  hub_blurb: Make a 2027 goals and dreams board, snacks included.
+- name: Reading with Rover at Kingsgate Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   signup: true
   tags:
-  - "free"
-  - "books"
-  start: "2027-01-02T13:00:00-08:00"
-  end: "2027-01-02T14:00:00-08:00"
-  place: "Kingsgate Library, 12315 NE 143rd St, Kirkland"
-  same_as: "https://kcls.bibliocommons.com/events/6b1735096c2ff6003a1369fc"
-  card: "kingsgate-reading-with-rover-jan-2"
-  heading_id: "kingsgate-reading-with-rover-jan-2"
-  when: "Sat Jan 2 · 1:00–2:00 p.m."
+  - free
+  - books
+  start: '2027-01-02T13:00:00-08:00'
+  end: '2027-01-02T14:00:00-08:00'
+  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b1735096c2ff6003a1369fc
+  card: kingsgate-reading-with-rover-jan-2
+  heading_id: kingsgate-reading-with-rover-jan-2
+  when: Sat Jan 2 · 1:00–2:00 p.m.
   blurbs:
-  - "Kids practice reading aloud to a certified therapy dog in a 15-minute one-on-one slot. Free, but spots are few, so register for one of the four times."
+  - Kids practice reading aloud to a certified therapy dog in a 15-minute one-on-one slot. Free, but spots
+    are few, so register for one of the four times.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b1735096c2ff6003a1369fc"
-    label: "Reading with Rover"
-  description: "Kids practice reading aloud to a certified therapy dog in a 15-minute one-on-one slot. Free, but spots are few, so register for one of the four times."
-  hub_blurb: "Kids read aloud to a therapy dog at Kingsgate Library."
-- name: "Preschool Playtime at The Gymnastics Connection"
-  cost: "$5 to $15"
-  ages: "Toddlers"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b1735096c2ff6003a1369fc
+    label: Reading with Rover
+  description: Kids practice reading aloud to a certified therapy dog in a 15-minute one-on-one slot.
+    Free, but spots are few, so register for one of the four times.
+  hub_blurb: Kids read aloud to a therapy dog at Kingsgate Library.
+- name: Preschool Playtime at The Gymnastics Connection
+  cost: $5 to $15
+  ages: Toddlers
+  setting: Indoor
   signup: false
-  start: "2026-12-17T12:00:00-08:00"
-  end: "2027-06-10T13:00:00-07:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/preschool-playtime"
-  card: "gymnastics-connection-preschool-playtime"
-  heading_id: "gymnastics-connection-preschool-playtime"
-  when: "Thursdays through Jun 10, 2027 · 12:00–1:00 p.m."
+  start: '2026-12-17T12:00:00-08:00'
+  end: '2027-06-10T13:00:00-07:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/preschool-playtime
+  card: gymnastics-connection-preschool-playtime
+  heading_id: gymnastics-connection-preschool-playtime
+  when: Thursdays through Jun 10, 2027 · 12:00–1:00 p.m.
   blurbs:
-  - "A drop-in open gym for kids 18 months through Pre-K, with time on the trampoline, floor, bars, and beam. It meets every Thursday the gym is in session. $5 if the child takes a class there, $15 otherwise. Kids under 3 come with an adult."
+  - A drop-in open gym for kids 18 months through Pre-K, with time on the trampoline, floor, bars, and
+    beam. It meets every Thursday the gym is in session. $5 if the child takes a class there, $15 otherwise.
+    Kids under 3 come with an adult.
   links:
-  - href: "https://gymnasticsconnection.com/preschool-playtime"
-    label: "Preschool Playtime"
-  description: "A drop-in open gym for kids 18 months through Pre-K, with time on the trampoline, floor, bars, and beam. It meets every Thursday the gym is in session. $5 if the child takes a class there, $15 otherwise. Kids under 3 come with an adult."
-  hub_blurb: "A Thursday midday open gym for kids 18 months through Pre-K in Kirkland."
-- name: "Friday Night Open Gym: Neon Glow Party"
-  cost: "$45"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/preschool-playtime
+    label: Preschool Playtime
+  description: A drop-in open gym for kids 18 months through Pre-K, with time on the trampoline, floor,
+    bars, and beam. It meets every Thursday the gym is in session. $5 if the child takes a class there,
+    $15 otherwise. Kids under 3 come with an adult.
+  hub_blurb: A Thursday midday open gym for kids 18 months through Pre-K in Kirkland.
+- name: 'Friday Night Open Gym: Neon Glow Party'
+  cost: $45
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-01-08T18:30:00-08:00"
-  end: "2027-01-08T21:30:00-08:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-neon-glow-jan-8"
-  heading_id: "gymnastics-connection-neon-glow-jan-8"
-  when: "Fri Jan 8, 2027 · 6:30–9:30 p.m."
+  start: '2027-01-08T18:30:00-08:00'
+  end: '2027-01-08T21:30:00-08:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-neon-glow-jan-8
+  heading_id: gymnastics-connection-neon-glow-jan-8
+  when: Fri Jan 8, 2027 · 6:30–9:30 p.m.
   blurbs:
-  - "A Friday night open gym for kindergarten and up, with gymnastics free time, games, crafts, and a glow-in-the-dark dance party. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
+  - A Friday night open gym for kindergarten and up, with gymnastics free time, games, crafts, and a glow-in-the-dark
+    dance party. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "A Friday night open gym for kindergarten and up, with gymnastics free time, games, crafts, and a glow-in-the-dark dance party. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
-  hub_blurb: "A neon glow open gym night with pizza for kindergarten and up in Kirkland."
-- name: "Friday Night Open Gym: Valentine's Day"
-  cost: "$45"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: A Friday night open gym for kindergarten and up, with gymnastics free time, games, crafts,
+    and a glow-in-the-dark dance party. Pizza dinner is included. $45 to pre-register, or $55 from 6:30
+    p.m. Wednesday.
+  hub_blurb: A neon glow open gym night with pizza for kindergarten and up in Kirkland.
+- name: 'Friday Night Open Gym: Valentine''s Day'
+  cost: $45
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-02-12T18:30:00-08:00"
-  end: "2027-02-12T21:30:00-08:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-valentines-feb-12"
-  heading_id: "gymnastics-connection-valentines-feb-12"
-  when: "Fri Feb 12, 2027 · 6:30–9:30 p.m."
+  start: '2027-02-12T18:30:00-08:00'
+  end: '2027-02-12T21:30:00-08:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-valentines-feb-12
+  heading_id: gymnastics-connection-valentines-feb-12
+  when: Fri Feb 12, 2027 · 6:30–9:30 p.m.
   blurbs:
-  - "A Valentine's Day Friday night open gym for kindergarten and up, with gymnastics free time, games, and crafts. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. No class enrollment needed."
+  - A Valentine's Day Friday night open gym for kindergarten and up, with gymnastics free time, games,
+    and crafts. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. No class
+    enrollment needed.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "A Valentine's Day Friday night open gym for kindergarten and up, with gymnastics free time, games, and crafts. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. No class enrollment needed."
-  hub_blurb: "A Valentine's Day open gym night with pizza for kindergarten and up in Kirkland."
-- name: "Friday Night Open Gym: Easter Egg Hunt"
-  cost: "$50"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: A Valentine's Day Friday night open gym for kindergarten and up, with gymnastics free time,
+    games, and crafts. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday.
+    No class enrollment needed.
+  hub_blurb: A Valentine's Day open gym night with pizza for kindergarten and up in Kirkland.
+- name: 'Friday Night Open Gym: Easter Egg Hunt'
+  cost: $50
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-03-26T18:30:00-07:00"
-  end: "2027-03-26T21:30:00-07:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-easter-mar-26"
-  heading_id: "gymnastics-connection-easter-mar-26"
-  when: "Fri Mar 26, 2027 · 6:30–9:30 p.m."
+  start: '2027-03-26T18:30:00-07:00'
+  end: '2027-03-26T21:30:00-07:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-easter-mar-26
+  heading_id: gymnastics-connection-easter-mar-26
+  when: Fri Mar 26, 2027 · 6:30–9:30 p.m.
   blurbs:
-  - "An Easter egg hunt Friday night open gym for kindergarten and up, with gymnastics free time and games. Pizza dinner is included. $50 to pre-register early, or $60 from Wednesday. A signed waiver is required."
+  - An Easter egg hunt Friday night open gym for kindergarten and up, with gymnastics free time and games.
+    Pizza dinner is included. $50 to pre-register early, or $60 from Wednesday. A signed waiver is required.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "An Easter egg hunt Friday night open gym for kindergarten and up, with gymnastics free time and games. Pizza dinner is included. $50 to pre-register early, or $60 from Wednesday. A signed waiver is required."
-  hub_blurb: "An Easter egg hunt open gym night with pizza for kindergarten and up in Kirkland."
-- name: "Little Easter Open Gym (ages 3 to 3rd grade)"
-  cost: "$40"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: An Easter egg hunt Friday night open gym for kindergarten and up, with gymnastics free
+    time and games. Pizza dinner is included. $50 to pre-register early, or $60 from Wednesday. A signed
+    waiver is required.
+  hub_blurb: An Easter egg hunt open gym night with pizza for kindergarten and up in Kirkland.
+- name: Little Easter Open Gym (ages 3 to 3rd grade)
+  cost: $40
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-03-27T13:30:00-07:00"
-  end: "2027-03-27T15:30:00-07:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-little-easter-mar-27"
-  heading_id: "gymnastics-connection-little-easter-mar-27"
-  when: "Sat Mar 27, 2027 · 1:30–3:30 p.m."
+  start: '2027-03-27T13:30:00-07:00'
+  end: '2027-03-27T15:30:00-07:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-little-easter-mar-27
+  heading_id: gymnastics-connection-little-easter-mar-27
+  when: Sat Mar 27, 2027 · 1:30–3:30 p.m.
   blurbs:
-  - "A Saturday afternoon egg hunt and open gym for ages 3 through 3rd grade, with free time and games made for the little ones. $40 to pre-register early, or $50 from 6:30 p.m. Wednesday. A signed waiver is required."
+  - A Saturday afternoon egg hunt and open gym for ages 3 through 3rd grade, with free time and games
+    made for the little ones. $40 to pre-register early, or $50 from 6:30 p.m. Wednesday. A signed waiver
+    is required.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "A Saturday afternoon egg hunt and open gym for ages 3 through 3rd grade, with free time and games made for the little ones. $40 to pre-register early, or $50 from 6:30 p.m. Wednesday. A signed waiver is required."
-  hub_blurb: "A Saturday egg hunt and open gym for ages 3 through 3rd grade in Kirkland."
-- name: "Friday Night Open Gym: Twin Night"
-  cost: "$45"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: A Saturday afternoon egg hunt and open gym for ages 3 through 3rd grade, with free time
+    and games made for the little ones. $40 to pre-register early, or $50 from 6:30 p.m. Wednesday. A
+    signed waiver is required.
+  hub_blurb: A Saturday egg hunt and open gym for ages 3 through 3rd grade in Kirkland.
+- name: 'Friday Night Open Gym: Twin Night'
+  cost: $45
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-04-23T18:30:00-07:00"
-  end: "2027-04-23T21:30:00-07:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-twin-night-apr-23"
-  heading_id: "gymnastics-connection-twin-night-apr-23"
-  when: "Fri Apr 23, 2027 · 6:30–9:30 p.m."
+  start: '2027-04-23T18:30:00-07:00'
+  end: '2027-04-23T21:30:00-07:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-twin-night-apr-23
+  heading_id: gymnastics-connection-twin-night-apr-23
+  when: Fri Apr 23, 2027 · 6:30–9:30 p.m.
   blurbs:
-  - "A Twin Night Friday open gym for kindergarten and up, with gymnastics free time, games, and crafts, and a prize for matching with a friend. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
+  - A Twin Night Friday open gym for kindergarten and up, with gymnastics free time, games, and crafts,
+    and a prize for matching with a friend. Pizza dinner is included. $45 to pre-register, or $55 from
+    6:30 p.m. Wednesday.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "A Twin Night Friday open gym for kindergarten and up, with gymnastics free time, games, and crafts, and a prize for matching with a friend. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
-  hub_blurb: "A Twin Night open gym evening with pizza for kindergarten and up in Kirkland."
-- name: "Friday Night Open Gym: Boys Party"
-  cost: "$45"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: A Twin Night Friday open gym for kindergarten and up, with gymnastics free time, games,
+    and crafts, and a prize for matching with a friend. Pizza dinner is included. $45 to pre-register,
+    or $55 from 6:30 p.m. Wednesday.
+  hub_blurb: A Twin Night open gym evening with pizza for kindergarten and up in Kirkland.
+- name: 'Friday Night Open Gym: Boys Party'
+  cost: $45
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-05-14T18:30:00-07:00"
-  end: "2027-05-14T21:30:00-07:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-boys-party-may-14"
-  heading_id: "gymnastics-connection-boys-party-may-14"
-  when: "Fri May 14, 2027 · 6:30–9:30 p.m."
+  start: '2027-05-14T18:30:00-07:00'
+  end: '2027-05-14T21:30:00-07:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-boys-party-may-14
+  heading_id: gymnastics-connection-boys-party-may-14
+  when: Fri May 14, 2027 · 6:30–9:30 p.m.
   blurbs:
-  - "A Boys Party Friday night open gym for kindergarten and up, with a nerf war, games, and gymnastics free time. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. A signed waiver is required."
+  - A Boys Party Friday night open gym for kindergarten and up, with a nerf war, games, and gymnastics
+    free time. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. A signed
+    waiver is required.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "A Boys Party Friday night open gym for kindergarten and up, with a nerf war, games, and gymnastics free time. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday. A signed waiver is required."
-  hub_blurb: "A boys' open gym night with a nerf war and pizza for kindergarten and up in Kirkland."
-- name: "Friday Night Open Gym: Girls Party"
-  cost: "$45"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: A Boys Party Friday night open gym for kindergarten and up, with a nerf war, games, and
+    gymnastics free time. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday.
+    A signed waiver is required.
+  hub_blurb: A boys' open gym night with a nerf war and pizza for kindergarten and up in Kirkland.
+- name: 'Friday Night Open Gym: Girls Party'
+  cost: $45
+  ages: Kids
+  setting: Indoor
   signup: true
-  start: "2027-05-21T18:30:00-07:00"
-  end: "2027-05-21T21:30:00-07:00"
-  place: "The Gymnastics Connection, 11611 NE 116th St, Kirkland"
-  same_as: "https://gymnasticsconnection.com/open-gym"
-  card: "gymnastics-connection-girls-party-may-21"
-  heading_id: "gymnastics-connection-girls-party-may-21"
-  when: "Fri May 21, 2027 · 6:30–9:30 p.m."
+  start: '2027-05-21T18:30:00-07:00'
+  end: '2027-05-21T21:30:00-07:00'
+  place: The Gymnastics Connection, 11611 NE 116th St, Kirkland
+  same_as: https://gymnasticsconnection.com/open-gym
+  card: gymnastics-connection-girls-party-may-21
+  heading_id: gymnastics-connection-girls-party-may-21
+  when: Fri May 21, 2027 · 6:30–9:30 p.m.
   blurbs:
-  - "A Girls Party Friday night open gym for kindergarten and up, a pajama night of gymnastics free time, games, and crafts, with coaches doing hair and nails. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
+  - A Girls Party Friday night open gym for kindergarten and up, a pajama night of gymnastics free time,
+    games, and crafts, with coaches doing hair and nails. Pizza dinner is included. $45 to pre-register,
+    or $55 from 6:30 p.m. Wednesday.
   links:
-  - href: "https://gymnasticsconnection.com/open-gym"
-    label: "Open Gym"
-  description: "A Girls Party Friday night open gym for kindergarten and up, a pajama night of gymnastics free time, games, and crafts, with coaches doing hair and nails. Pizza dinner is included. $45 to pre-register, or $55 from 6:30 p.m. Wednesday."
-  hub_blurb: "A girls' pajama open gym night with pizza for kindergarten and up in Kirkland."
-- name: "Kirkland Lunar New Year Celebration"
-  ages: "All ages"
-  cost: "Free"
-  setting: "Indoor"
-  start: "2027-01-30T13:30:00-08:00"
-  end: "2027-01-30T16:30:00-08:00"
-  place: "Peter Kirk Community Center, 352 Kirkland Ave, Kirkland"
-  same_as: "https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Lunar-New-Year"
-  card: "kirkland-lunar-new-year-2027"
-  heading_id: "kirkland-lunar-new-year-2027"
-  when: "Sat Jan 30 · 1:30–4:30 p.m."
+  - href: https://gymnasticsconnection.com/open-gym
+    label: Open Gym
+  description: A Girls Party Friday night open gym for kindergarten and up, a pajama night of gymnastics
+    free time, games, and crafts, with coaches doing hair and nails. Pizza dinner is included. $45 to
+    pre-register, or $55 from 6:30 p.m. Wednesday.
+  hub_blurb: A girls' pajama open gym night with pizza for kindergarten and up in Kirkland.
+- name: Kirkland Lunar New Year Celebration
+  ages: All ages
+  cost: Free
+  setting: Indoor
+  start: '2027-01-30T13:30:00-08:00'
+  end: '2027-01-30T16:30:00-08:00'
+  place: Peter Kirk Community Center, 352 Kirkland Ave, Kirkland
+  same_as: https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Lunar-New-Year
+  card: kirkland-lunar-new-year-2027
+  heading_id: kirkland-lunar-new-year-2027
+  when: Sat Jan 30 · 1:30–4:30 p.m.
   tags:
-  - "free"
-  - "lunar-new-year"
+  - free
+  - lunar-new-year
   blurbs:
-  - "Celebrate Lunar New Year with crafts, food, dancing, and cultural demonstrations at Peter Kirk Community Center, with performances next door at KTUB. Free for all ages. Park at the Peter Kirk Municipal Parking Garage."
-  description: "Celebrate Lunar New Year with crafts, food, dancing, and cultural demonstrations at Peter Kirk Community Center, with performances next door at KTUB. Free for all ages. Park at the Peter Kirk Municipal Parking Garage."
-  hub_blurb: "Free Lunar New Year crafts, food, dancing, and performances in downtown Kirkland."
+  - Celebrate Lunar New Year with crafts, food, dancing, and cultural demonstrations at Peter Kirk Community
+    Center, with performances next door at KTUB. Free for all ages. Park at the Peter Kirk Municipal Parking
+    Garage.
+  description: Celebrate Lunar New Year with crafts, food, dancing, and cultural demonstrations at Peter
+    Kirk Community Center, with performances next door at KTUB. Free for all ages. Park at the Peter Kirk
+    Municipal Parking Garage.
+  hub_blurb: Free Lunar New Year crafts, food, dancing, and performances in downtown Kirkland.
   links:
-  - href: "https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Lunar-New-Year"
-    label: "Kirkland Lunar New Year"
+  - href: https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Lunar-New-Year
+    label: Kirkland Lunar New Year
+- name: Japanese Story Time at Kingsgate Library
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - story-time
+  - bilingual
+  start: '2027-01-08T10:30:00-08:00'
+  end: '2027-01-08T11:00:00-08:00'
+  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b1c80577e8dd0230b8f0f84
+  card: kirkland-japanese-story-time-jan-8
+  heading_id: kirkland-japanese-story-time-jan-8
+  when: Fri Jan 8 · 10:30–11:00 a.m.
+  blurbs:
+  - Toddlers and preschoolers can enjoy stories, songs, movement, and rhymes in Japanese at the Kingsgate
+    Library. Free, all ages welcome with an adult.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b1c80577e8dd0230b8f0f84
+    label: Japanese Story Time
+  description: Toddlers and preschoolers can enjoy stories, songs, movement, and rhymes in Japanese at
+    the Kingsgate Library. Free, all ages welcome with an adult.
+  hub_blurb: Free Japanese stories, songs, and rhymes at Kingsgate Library.
+- name: Chess Club at Kirkland Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - chess
+  - games
+  start: '2027-01-08T16:00:00-08:00'
+  end: '2027-01-08T17:30:00-08:00'
+  place: Kirkland Library, 308 Kirkland Ave, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b247ee6b7e81c5cc8ab3e9d
+  card: kirkland-chess-club-jan-8
+  heading_id: kirkland-chess-club-jan-8
+  when: Fri Jan 8 · 4:00–5:30 p.m.
+  blurbs:
+  - Drop in to play casual chess at the Kirkland Library with boards and pieces provided. Open to kids,
+    teens, and adults, free with no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b247ee6b7e81c5cc8ab3e9d
+    label: Chess Club
+  description: Drop in to play casual chess at the Kirkland Library with boards and pieces provided. Open
+    to kids, teens, and adults, free with no registration required.
+  hub_blurb: Free drop-in chess for kids, teens, and adults at Kirkland Library.
+- name: After School Hangout at Kingsgate Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - teens
+  - games
+  - crafts
+  start: '2027-01-11T15:30:00-08:00'
+  end: '2027-01-11T17:00:00-08:00'
+  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6afe4ec232ce6d08d54be556
+  card: kirkland-after-school-hangout-jan-11
+  heading_id: kirkland-after-school-hangout-jan-11
+  when: Mon Jan 11 · 3:30–5:00 p.m.
+  blurbs:
+  - Middle and high school students can drop in to play games, make crafts, or hang out at the Kingsgate
+    Library. Free snacks provided, no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6afe4ec232ce6d08d54be556
+    label: After School Hangout
+  description: Middle and high school students can drop in to play games, make crafts, or hang out at
+    the Kingsgate Library. Free snacks provided, no registration required.
+  hub_blurb: Free games, crafts, and snacks for middle and high schoolers at Kingsgate Library.

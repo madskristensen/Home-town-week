@@ -1,4 +1,4 @@
-# Home-page picks for Friday Dec 18 through Sunday Dec 20, 2026 (checked Fri Dec 18).
+# Home-page picks for Saturday Dec 19 through Sunday Dec 20, 2026 (checked Sat Dec 19).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
@@ -6,35 +6,41 @@
 - city: bellevue
   name: Santa Saturdays in Old Bellevue
 - city: bellevue
-  name: Winter Movie and Snacks at Crossroads
+  name: Tractor Tales at Kelsey Creek Farm
+- city: bellevue
+  name: Storytime at the Garden for K-2
 - city: kirkland
-  name: Christmas Ship at Kirkland Marina Park
+  name: A Christmas Story
+- city: kirkland
+  name: "The Nutcracker: Symphony of Lights"
 - city: kenmore
-  name: Christmas Ship at Log Boom Park
-- city: redmond
-  name: "Holiday Movies in the Court: Elf"
+  name: Builders Club at Kenmore Library
 - city: redmond
   name: A Mariachi Holiday at Redmond Library
+- city: redmond
+  name: Sugar Cookies with Santa at The Red Barn Farm
+- city: redmond
+  name: "STEMsters: Hands-On STEM at Redmond Library"
 - city: renton
   name: Santa House
 - city: renton
   name: Holiday Market and Free Santa Photos at Water's Table
-- city: kirkland
-  name: A Christmas Story
-- city: woodinville
-  name: Christmas at the DeYoung House
 - city: renton
   name: Clam Lights
+- city: woodinville
+  name: Christmas at the DeYoung House
+- city: woodinville
+  name: Winter Solstice Crafts and Cocoa
 - city: issaquah
   name: Issaquah Reindeer Festival
 - city: north-bend
   name: North Pole Limited Santa Train
 - city: snoqualmie
   name: A Holiday Celebration with the Dickens Carolers and Fall City Strums
-- city: duvall
-  name: The Nutcracker by Duvall Performing Arts
 - city: snoqualmie
   name: Snoqualmie Winter Lights
+- city: duvall
+  name: The Nutcracker by Duvall Performing Arts
 - city: bothell
   name: Santa Comes to Town at Anderson School
 - city: bothell

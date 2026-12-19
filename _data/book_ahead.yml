@@ -39,22 +39,6 @@
     alt: Village Theatre in Issaquah, a brick building with a tower and a marquee over the entrance.
     credit: "Photo: Joe Mabel, CC BY-SA 3.0"
     credit_url: https://commons.wikimedia.org/wiki/File:Issaquah_-_Village_Theatre_04.jpg
-- id: yuletide-express
-  name: Yuletide Express Santa Train
-  city: snoqualmie
-  address: "Snoqualmie Depot, 38625 SE King St"
-  start: "2026-12-04"
-  end: "2026-12-18"
-  when: "Fri Dec 4, Fri Dec 11, and Fri Dec 18"
-  description: "A shorter Santa train from the Snoqualmie Depot, about 40 minutes, running past Snoqualmie Falls. Santa visits each family, with a gift and a peppermint. Tickets are $30 for ages 2 and up. Children under 2 ride free. These usually sell out soon after they go on sale."
-  source: https://shop.trainmuseum.org/Events.aspx
-  source_label: Tickets
-  last_verified: "2026-10-01"
-  photo:
-    image: /assets/images/snoqualmie/depot.webp
-    alt: The historic Snoqualmie Depot, home of the Northwest Railway Museum.
-    credit: "Photo: Joe Mabel, CC BY-SA 3.0"
-    credit_url: https://commons.wikimedia.org/wiki/File:Snoqualmie_Depot_01.jpg
 - id: ibt-nutcracker
   name: International Ballet Theatre The Nutcracker
   city: bellevue

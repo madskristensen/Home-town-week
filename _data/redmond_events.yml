@@ -1,117 +1,104 @@
-- name: "Solstice at the Farm"
-  cost: "$15 to $18"
-  ages: "All ages"
-  setting: "Outdoor"
+- name: Solstice at the Farm
+  cost: $15 to $18
+  ages: All ages
+  setting: Outdoor
   signup: true
   tags:
-  - "holiday-lights"
-  start: "2026-12-21T17:00:00-08:00"
-  end: "2026-12-21T20:00:00-08:00"
-  place: "Farrel-McWhirter Park, 19545 Redmond Road"
-  same_as: "https://www.redmond.gov/calendar.aspx?EID=3565"
-  card: "solstice-at-the-farm"
-  order: "30"
-  heading_id: "solstice-at-the-farm"
-  when: "Mon Dec 21 · 5:00–8:00 p.m."
+  - holiday-lights
+  start: '2026-12-21T17:00:00-08:00'
+  end: '2026-12-21T20:00:00-08:00'
+  place: Farrel-McWhirter Park, 19545 Redmond Road
+  same_as: https://www.redmond.gov/calendar.aspx?EID=3565
+  card: solstice-at-the-farm
+  order: '30'
+  heading_id: solstice-at-the-farm
+  when: Mon Dec 21 · 5:00–8:00 p.m.
   blurbs:
-  - "An all-ages evening at the farm on the longest night of the year. The visit includes a luminary trail,\
-    \ live music in the barn, crafts, a hot drink, and dessert. Children under 8 are free. Registration\
-    \ is $15 for Redmond residents and $18 for everyone else. Dress for the weather. Most of it is outdoors."
+  - An all-ages evening at the farm on the longest night of the year. The visit includes a luminary trail,
+    live music in the barn, crafts, a hot drink, and dessert. Children under 8 are free. Registration
+    is $15 for Redmond residents and $18 for everyone else. Dress for the weather. Most of it is outdoors.
   links:
-  - href: "https://www.redmond.gov/calendar.aspx?EID=3565"
-    label: "Register"
-  description: "An all-ages evening at the farm on the longest night of the year. The visit includes a\
-    \ luminary trail, live music in the barn, crafts, a hot drink, and dessert. Children under 8 are free.\
-    \ Registration is $15 for Redmond residents and $18 for everyone else. Dress for the weather. Most\
-    \ of it is outdoors."
-  hub_blurb: "An all-ages evening at the farm on the longest night of the year."
-- name: "Santa Photos at Redmond Town Center"
-  ages: "All ages"
-  setting: "Indoor"
+  - href: https://www.redmond.gov/calendar.aspx?EID=3565
+    label: Register
+  description: An all-ages evening at the farm on the longest night of the year. The visit includes a
+    luminary trail, live music in the barn, crafts, a hot drink, and dessert. Children under 8 are free.
+    Registration is $15 for Redmond residents and $18 for everyone else. Dress for the weather. Most of
+    it is outdoors.
+  hub_blurb: An all-ages evening at the farm on the longest night of the year.
+- name: Santa Photos at Redmond Town Center
+  ages: All ages
+  setting: Indoor
   tags:
-  - "christmas"
-  - "santa"
-  start: "2026-11-27T11:00:00-08:00"
-  end: "2026-12-24T16:00:00-08:00"
-  place: "Redmond Town Center, between Temaki and Fuego, 7525 166th Ave NE"
-  same_as: "https://redmondtowncenter.com/events/974-santa-photos"
-  card: "santa-photos-redmond-town-center-2026"
-  heading_id: "santa-photos-redmond-town-center-2026"
-  when: "Nov 27 to Dec 24 · daily hours vary"
+  - christmas
+  - santa
+  start: '2026-11-27T11:00:00-08:00'
+  end: '2026-12-24T16:00:00-08:00'
+  place: Redmond Town Center, between Temaki and Fuego, 7525 166th Ave NE
+  same_as: https://redmondtowncenter.com/events/974-santa-photos
+  card: santa-photos-redmond-town-center-2026
+  heading_id: santa-photos-redmond-town-center-2026
+  when: Nov 27 to Dec 24 · daily hours vary
   blurbs:
-  - "Santa settles in near center court at Redmond Town Center through Christmas Eve. Photos are for purchase, and booking a time is strongly recommended. Pet photo nights are Mondays Dec 14 and 21."
+  - Santa settles in near center court at Redmond Town Center through Christmas Eve. Photos are for purchase,
+    and booking a time is strongly recommended. Pet photo nights are Mondays Dec 14 and 21.
   links:
-  - href: "https://redmondtowncenter.com/events/974-santa-photos"
-    label: "Santa Photos at Redmond Town Center"
-  description: "Santa settles in near center court at Redmond Town Center through Christmas Eve. Photos are for purchase, and booking a time is strongly recommended. Pet photo nights are Mondays Dec 14 and 21."
-  hub_blurb: "Photos with Santa near center court through Christmas Eve."
-- name: "Holiday Movies in the Court: Elf"
-  ages: "All ages"
-  setting: "Outdoor"
-  cost: "Free"
-  tags:
-  - "christmas"
-  - "movie"
-  organizer: "Redmond Town Center"
-  start: "2026-12-18T17:00:00-08:00"
-  end: "2026-12-18T19:00:00-08:00"
-  place: "Redmond Town Center, 7345 164th Ave NE"
-  same_as: "https://redmondtowncenter.com/events/972-holiday-movies-in-the-court"
-  card: "rtc-holiday-movies-in-the-court"
-  heading_id: "rtc-holiday-movies-in-the-court"
-  when: "Fri Dec 18 · 5:00 p.m."
-  blurbs:
-  - "Redmond Town Center wraps its holiday movie nights with Elf on the big screen in the court. Free to watch. Bring a blanket or chairs, and leave outside food and drinks at home."
-  links:
-  - href: "https://redmondtowncenter.com/events/972-holiday-movies-in-the-court"
-    label: "Holiday Movies in the Court"
-  description: "Redmond Town Center wraps its holiday movie nights with Elf on the big screen in the court. Free to watch. Bring a blanket or chairs, and leave outside food and drinks at home."
-  hub_blurb: "Elf on the big screen in the court at Redmond Town Center."
-- name: "Sugar Cookies with Santa at The Red Barn Farm"
-  cost: "$25"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://redmondtowncenter.com/events/974-santa-photos
+    label: Santa Photos at Redmond Town Center
+  description: Santa settles in near center court at Redmond Town Center through Christmas Eve. Photos
+    are for purchase, and booking a time is strongly recommended. Pet photo nights are Mondays Dec 14
+    and 21.
+  hub_blurb: Photos with Santa near center court through Christmas Eve.
+- name: Sugar Cookies with Santa at The Red Barn Farm
+  cost: $25
+  ages: Kids
+  setting: Indoor
   signup: true
   tags:
-  - "christmas"
-  - "santa"
-  - "cookies"
-  start: "2026-12-19T10:00:00-08:00"
-  end: "2026-12-19T14:30:00-08:00"
-  place: "The Red Barn Farm, 5703 208th Ave NE, Redmond"
-  same_as: "https://redbarnfarm.com/14462-2-copy/"
-  card: "red-barn-farm-cookies-with-santa"
-  heading_id: "red-barn-farm-cookies-with-santa"
-  when: "Sat Dec 19 · 10:00 a.m.–noon or 12:30–2:30 p.m."
+  - christmas
+  - santa
+  - cookies
+  start: '2026-12-19T10:00:00-08:00'
+  end: '2026-12-19T14:30:00-08:00'
+  place: The Red Barn Farm, 5703 208th Ave NE, Redmond
+  same_as: https://redbarnfarm.com/14462-2-copy/
+  card: red-barn-farm-cookies-with-santa
+  heading_id: red-barn-farm-cookies-with-santa
+  when: Sat Dec 19 · 10:00 a.m.–noon or 12:30–2:30 p.m.
   blurbs:
-  - "Kids decorate six pre-baked sugar cookies with frosting and sprinkles in the farm's historic barn, then visit with Santa. Two sessions. Tickets $25 per person; this is a Santa event, with no animal feeding."
+  - Kids decorate six pre-baked sugar cookies with frosting and sprinkles in the farm's historic barn,
+    then visit with Santa. Two sessions. Tickets $25 per person; this is a Santa event, with no animal
+    feeding.
   links:
-  - href: "https://redbarnfarm.com/14462-2-copy/"
-    label: "Sugar Cookies with Santa"
-  description: "Kids decorate six pre-baked sugar cookies with frosting and sprinkles in the farm's historic barn, then visit with Santa. Two sessions. Tickets $25 per person; this is a Santa event, with no animal feeding."
-  hub_blurb: "Cookie decorating and a Santa visit in a historic Redmond barn."
-- name: "A Mariachi Holiday at Redmond Library"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Indoor"
+  - href: https://redbarnfarm.com/14462-2-copy/
+    label: Sugar Cookies with Santa
+  description: Kids decorate six pre-baked sugar cookies with frosting and sprinkles in the farm's historic
+    barn, then visit with Santa. Two sessions. Tickets $25 per person; this is a Santa event, with no
+    animal feeding.
+  hub_blurb: Cookie decorating and a Santa visit in a historic Redmond barn.
+- name: A Mariachi Holiday at Redmond Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
   tags:
-  - "free"
-  - "christmas"
-  - "music"
-  start: "2026-12-19T12:00:00-08:00"
-  end: "2026-12-19T13:00:00-08:00"
-  place: "Redmond Library, 15990 NE 85th St"
-  same_as: "https://kcls.bibliocommons.com/events/6adc4156901b02002cc4c907"
-  card: "redmond-mariachi-holiday-dec-19"
-  heading_id: "redmond-mariachi-holiday-dec-19"
-  when: "Sat Dec 19 · 12:00–1:00 p.m."
+  - free
+  - christmas
+  - music
+  start: '2026-12-19T12:00:00-08:00'
+  end: '2026-12-19T13:00:00-08:00'
+  place: Redmond Library, 15990 NE 85th St
+  same_as: https://kcls.bibliocommons.com/events/6adc4156901b02002cc4c907
+  card: redmond-mariachi-holiday-dec-19
+  heading_id: redmond-mariachi-holiday-dec-19
+  when: Sat Dec 19 · 12:00–1:00 p.m.
   blurbs:
-  - "Mariachi Monarcas play traditional Mexican music and holiday favorites in a free concert for all ages, hosted by the Friends of the Redmond Library."
+  - Mariachi Monarcas play traditional Mexican music and holiday favorites in a free concert for all ages,
+    hosted by the Friends of the Redmond Library.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6adc4156901b02002cc4c907"
-    label: "A Mariachi Holiday"
-  description: "Mariachi Monarcas play traditional Mexican music and holiday favorites in a free concert for all ages, hosted by the Friends of the Redmond Library."
-  hub_blurb: "Mariachi Monarcas play a free holiday concert for all ages."
+  - href: https://kcls.bibliocommons.com/events/6adc4156901b02002cc4c907
+    label: A Mariachi Holiday
+  description: Mariachi Monarcas play traditional Mexican music and holiday favorites in a free concert
+    for all ages, hosted by the Friends of the Redmond Library.
+  hub_blurb: Mariachi Monarcas play a free holiday concert for all ages.
 - name: Sunday Crafternoon at Redmond Library
   cost: Free
   setting: Indoor
@@ -126,119 +113,182 @@
   heading_id: sunday-crafternoon-redmond-dec-20
   when: Sun Dec 20 · 12:30–1:30 p.m.
   blurbs:
-  - An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful Actions. Free, no registration.
+  - An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful Actions.
+    Free, no registration.
   links:
   - href: https://kcls.bibliocommons.com/events/6a46e2cb86636e3d00524743
     label: Sunday Crafternoon
-  description: An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful Actions. Free, no registration.
+  description: An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful
+    Actions. Free, no registration.
   hub_blurb: An all-ages seasonal craft at the Redmond Library.
-- name: "Painting with Prerna at Redmond Library"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
+- name: Painting with Prerna at Redmond Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
   tags:
-  - "free"
-  - "art"
-  - "winter-break"
-  - "teens"
-  start: "2026-12-27T13:30:00-08:00"
-  end: "2026-12-27T16:00:00-08:00"
-  place: "Redmond Library, 15990 NE 85th St"
-  same_as: "https://kcls.bibliocommons.com/events/6b2199c46c2ff6003a154371"
-  card: "painting-with-prerna-redmond-dec-27"
-  heading_id: "painting-with-prerna-redmond-dec-27"
-  when: "Sun Dec 27 · 1:30–4:00 p.m."
+  - free
+  - art
+  - winter-break
+  - teens
+  start: '2026-12-27T13:30:00-08:00'
+  end: '2026-12-27T16:00:00-08:00'
+  place: Redmond Library, 15990 NE 85th St
+  same_as: https://kcls.bibliocommons.com/events/6b2199c46c2ff6003a154371
+  card: painting-with-prerna-redmond-dec-27
+  heading_id: painting-with-prerna-redmond-dec-27
+  when: Sun Dec 27 · 1:30–4:00 p.m.
   blurbs:
-  - "Local high school artist Prerna walks middle and high schoolers through painting their own picture, Bob Ross style, with hot cider and cocoa. All materials supplied. Free, space is limited."
+  - Local high school artist Prerna walks middle and high schoolers through painting their own picture,
+    Bob Ross style, with hot cider and cocoa. All materials supplied. Free, space is limited.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b2199c46c2ff6003a154371"
-    label: "Painting with Prerna"
-  description: "Local high school artist Prerna walks middle and high schoolers through painting their own picture, Bob Ross style, with hot cider and cocoa. All materials supplied. Free, space is limited."
-  hub_blurb: "Teens paint their own picture with a local teen artist."
-- name: "Noon Year's Eve Balloon Drop at My Gym"
-  cost: "$35"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b2199c46c2ff6003a154371
+    label: Painting with Prerna
+  description: Local high school artist Prerna walks middle and high schoolers through painting their
+    own picture, Bob Ross style, with hot cider and cocoa. All materials supplied. Free, space is limited.
+  hub_blurb: Teens paint their own picture with a local teen artist.
+- name: Noon Year's Eve Balloon Drop at My Gym
+  cost: $35
+  ages: Kids
+  setting: Indoor
   signup: true
   tags:
-  - "new-years"
-  organizer: "My Gym Bellevue-Redmond"
-  start: "2026-12-31T11:00:00-08:00"
-  end: "2026-12-31T12:15:00-08:00"
-  place: "My Gym Bellevue-Redmond, 4070 148th Ave NE"
-  same_as: "https://www.mygym.com/bellevue/articles/20946"
-  card: "my-gym-noon-years-eve-2026"
-  heading_id: "my-gym-noon-years-eve-2026"
-  when: "Thu Dec 31 · 11:00 a.m.–12:15 p.m."
+  - new-years
+  organizer: My Gym Bellevue-Redmond
+  start: '2026-12-31T11:00:00-08:00'
+  end: '2026-12-31T12:15:00-08:00'
+  place: My Gym Bellevue-Redmond, 4070 148th Ave NE
+  same_as: https://www.mygym.com/bellevue/articles/20946
+  card: my-gym-noon-years-eve-2026
+  heading_id: my-gym-noon-years-eve-2026
+  when: Thu Dec 31 · 11:00 a.m.–12:15 p.m.
   blurbs:
-  - "A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free play, then a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast."
+  - A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free play, then
+    a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast.
   links:
-  - href: "https://www.mygym.com/bellevue/articles/20946"
-    label: "Noon Year's Eve at My Gym"
-  description: "A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free play, then a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast."
-  hub_blurb: "A noon countdown and balloon drop for little kids."
-- name: "Redmond's Got Talent"
-  cost: "Free"
-  ages: "Teens"
-  setting: "Indoor"
+  - href: https://www.mygym.com/bellevue/articles/20946
+    label: Noon Year's Eve at My Gym
+  description: A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free
+    play, then a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast.
+  hub_blurb: A noon countdown and balloon drop for little kids.
+- name: Redmond's Got Talent
+  cost: Free
+  ages: Teens
+  setting: Indoor
   tags:
-  - "free"
-  - "teens"
-  - "music"
-  start: "2027-01-29T18:00:00-08:00"
-  end: "2027-01-29T20:00:00-08:00"
-  place: "Redmond Senior & Community Center, 8703 160th Ave NE"
-  same_as: "https://kcls.bibliocommons.com/events/6b1884ae6e1bc52210984db3"
-  card: "redmonds-got-talent-jan-29"
-  heading_id: "redmonds-got-talent-jan-29"
-  when: "Fri Jan 29 · 6:00–8:00 p.m."
+  - free
+  - teens
+  - music
+  start: '2027-01-29T18:00:00-08:00'
+  end: '2027-01-29T20:00:00-08:00'
+  place: Redmond Senior & Community Center, 8703 160th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6b1884ae6e1bc52210984db3
+  card: redmonds-got-talent-jan-29
+  heading_id: redmonds-got-talent-jan-29
+  when: Fri Jan 29 · 6:00–8:00 p.m.
   blurbs:
-  - "Local teens 13 to 18 take the stage in a talent show hosted by the Redmond Library teen board, with prizes and free snacks. Free to watch, doors at 5:30 p.m. Teens can apply to perform."
+  - Local teens 13 to 18 take the stage in a talent show hosted by the Redmond Library teen board, with
+    prizes and free snacks. Free to watch, doors at 5:30 p.m. Teens can apply to perform.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b1884ae6e1bc52210984db3"
-    label: "Redmond's Got Talent"
-  description: "Local teens 13 to 18 take the stage in a talent show hosted by the Redmond Library teen board, with prizes and free snacks. Free to watch, doors at 5:30 p.m. Teens can apply to perform."
-  hub_blurb: "A free teen talent show hosted by the Redmond Library teen board."
-- name: "Drop-In Indoor Play at Redmond Community Center at Marymoor Village"
-  ages: "Toddlers"
-  cost: "$5"
-  setting: "Indoor"
-  start: "2027-01-05T10:00:00-08:00"
-  end: "2027-04-29T12:00:00-08:00"
-  place: "Redmond Community Center at Marymoor Village, 6505 176th Ave NE, Redmond"
-  same_as: "https://app.amilia.com/store/en/city-of-redmond/shop/activities/7401528"
-  card: "redmond-drop-in-indoor-play-winter-2027"
-  heading_id: "redmond-drop-in-indoor-play-winter-2027"
-  when: "Tue & Thu, Jan 5 through Apr 29 · 10:00 a.m.–noon"
+  - href: https://kcls.bibliocommons.com/events/6b1884ae6e1bc52210984db3
+    label: Redmond's Got Talent
+  description: Local teens 13 to 18 take the stage in a talent show hosted by the Redmond Library teen
+    board, with prizes and free snacks. Free to watch, doors at 5:30 p.m. Teens can apply to perform.
+  hub_blurb: A free teen talent show hosted by the Redmond Library teen board.
+- name: Drop-In Indoor Play at Redmond Community Center at Marymoor Village
+  ages: Toddlers
+  cost: $5
+  setting: Indoor
+  start: '2027-01-05T10:00:00-08:00'
+  end: '2027-04-29T12:00:00-08:00'
+  place: Redmond Community Center at Marymoor Village, 6505 176th Ave NE, Redmond
+  same_as: https://app.amilia.com/store/en/city-of-redmond/shop/activities/7401528
+  card: redmond-drop-in-indoor-play-winter-2027
+  heading_id: redmond-drop-in-indoor-play-winter-2027
+  when: Tue & Thu, Jan 5 through Apr 29 · 10:00 a.m.–noon
   tags:
-  - "indoor-play"
+  - indoor-play
   blurbs:
-  - "Drop-in indoor play for ages 0 to 5 on Tuesdays and Thursdays at Redmond Community Center at Marymoor Village, with toys and space to move. $5 for residents, $6 for non-residents. An adult must stay with children."
-  description: "Drop-in indoor play for ages 0 to 5 on Tuesdays and Thursdays at Redmond Community Center at Marymoor Village, with toys and space to move. $5 for residents, $6 for non-residents. An adult must stay with children."
-  hub_blurb: "Twice-weekly drop-in indoor play for ages 0 to 5 at Marymoor Village."
+  - Drop-in indoor play for ages 0 to 5 on Tuesdays and Thursdays at Redmond Community Center at Marymoor
+    Village, with toys and space to move. $5 for residents, $6 for non-residents. An adult must stay with
+    children.
+  description: Drop-in indoor play for ages 0 to 5 on Tuesdays and Thursdays at Redmond Community Center
+    at Marymoor Village, with toys and space to move. $5 for residents, $6 for non-residents. An adult
+    must stay with children.
+  hub_blurb: Twice-weekly drop-in indoor play for ages 0 to 5 at Marymoor Village.
   links:
-  - href: "https://app.amilia.com/store/en/city-of-redmond/shop/activities/7401528"
-    label: "Redmond Parks registration"
-- name: "Straw Pit Drop-In Toddler Play"
-  ages: "Toddlers"
-  cost: "Free"
-  setting: "Indoor"
+  - href: https://app.amilia.com/store/en/city-of-redmond/shop/activities/7401528
+    label: Redmond Parks registration
+- name: Straw Pit Drop-In Toddler Play
+  ages: Toddlers
+  cost: Free
+  setting: Indoor
   signup: true
-  start: "2027-01-15T09:30:00-08:00"
-  end: "2027-02-26T11:00:00-08:00"
-  place: "Farrel-McWhirter Park, 19545 NE Redmond Rd, Redmond"
-  same_as: "https://app.amilia.com/store/en/city-of-redmond/shop/activities/7428035"
-  card: "straw-pit-drop-in-toddler-play-2027"
-  heading_id: "straw-pit-drop-in-toddler-play-2027"
-  when: "Fridays, Jan 15 through Feb 26 · 9:30–11:00 a.m. (plus Sat Jan 16 · 9:30–10:30 a.m.)"
+  start: '2027-01-15T09:30:00-08:00'
+  end: '2027-02-26T11:00:00-08:00'
+  place: Farrel-McWhirter Park, 19545 NE Redmond Rd, Redmond
+  same_as: https://app.amilia.com/store/en/city-of-redmond/shop/activities/7428035
+  card: straw-pit-drop-in-toddler-play-2027
+  heading_id: straw-pit-drop-in-toddler-play-2027
+  when: Fridays, Jan 15 through Feb 26 · 9:30–11:00 a.m. (plus Sat Jan 16 · 9:30–10:30 a.m.)
   tags:
-  - "free"
-  - "farm"
-  - "indoor-play"
+  - free
+  - farm
+  - indoor-play
   blurbs:
-  - "Kids ages 0 to 5 climb and play in a giant straw pit inside the Big Red Barn at Farrel-McWhirter Park. Free; advance signup is encouraged for the waiver and weather alerts. Long sleeves, pants, and closed-toe shoes recommended."
-  description: "Kids ages 0 to 5 climb and play in a giant straw pit inside the Big Red Barn at Farrel-McWhirter Park. Free; advance signup is encouraged for the waiver and weather alerts. Long sleeves, pants, and closed-toe shoes recommended."
-  hub_blurb: "Free toddler drop-in play in the Big Red Barn straw pit at Farrel-McWhirter Park."
+  - Kids ages 0 to 5 climb and play in a giant straw pit inside the Big Red Barn at Farrel-McWhirter Park.
+    Free; advance signup is encouraged for the waiver and weather alerts. Long sleeves, pants, and closed-toe
+    shoes recommended.
+  description: Kids ages 0 to 5 climb and play in a giant straw pit inside the Big Red Barn at Farrel-McWhirter
+    Park. Free; advance signup is encouraged for the waiver and weather alerts. Long sleeves, pants, and
+    closed-toe shoes recommended.
+  hub_blurb: Free toddler drop-in play in the Big Red Barn straw pit at Farrel-McWhirter Park.
   links:
-  - href: "https://app.amilia.com/store/en/city-of-redmond/shop/activities/7428035"
-    label: "Redmond Parks registration"
+  - href: https://app.amilia.com/store/en/city-of-redmond/shop/activities/7428035
+    label: Redmond Parks registration
+- name: 'STEMsters: Hands-On STEM at Redmond Library'
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - stem
+  start: '2026-12-20T16:30:00-08:00'
+  end: '2026-12-20T17:30:00-08:00'
+  place: Redmond Library, 15990 NE 85th St
+  same_as: https://kcls.bibliocommons.com/events/6ac5826ee06996003a81d0ce
+  card: redmond-stemsters-dec-20
+  heading_id: redmond-stemsters-dec-20
+  when: Sun Dec 20 · 4:30–5:30 p.m.
+  blurbs:
+  - Kids and tweens ages 6 to 11 explore science, engineering, and math through interactive experiments
+    led by teen volunteers at the Redmond Library. Free.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6ac5826ee06996003a81d0ce
+    label: 'STEMsters: Hands-On STEM'
+  description: Kids and tweens ages 6 to 11 explore science, engineering, and math through interactive
+    experiments led by teen volunteers at the Redmond Library. Free.
+  hub_blurb: Free hands-on STEM experiments for ages 6 to 11 at Redmond Library.
+- name: Study with Dogs at Redmond Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - animals
+  - teens
+  start: '2027-01-06T15:30:00-08:00'
+  end: '2027-01-06T16:30:00-08:00'
+  place: Redmond Library, 15990 NE 85th St
+  same_as: https://kcls.bibliocommons.com/events/6a95ffdd4cb69d003e24c6a7
+  card: redmond-study-with-dogs-jan-6
+  heading_id: redmond-study-with-dogs-jan-6
+  when: Wed Jan 6 · 3:30–4:30 p.m.
+  blurbs:
+  - Middle and high school students can work on homework or review for exams alongside certified therapy
+    dogs from Reading with Rover at the Redmond Library. Free, no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6a95ffdd4cb69d003e24c6a7
+    label: Study with Dogs
+  description: Middle and high school students can work on homework or review for exams alongside certified
+    therapy dogs from Reading with Rover at the Redmond Library. Free, no registration required.
+  hub_blurb: Free teen study session with Reading with Rover therapy dogs.
