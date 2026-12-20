@@ -124,30 +124,6 @@
     View Community Center. Recommended for ages 5 and up. Free, but everyone needs to pre-register. Snacks
     for sale.
   hub_blurb: Free family bingo and board games, ages 5 and up, pre-register.
-- name: Chess Club at North Bend Library
-  cost: Free
-  ages: All ages
-  setting: Indoor
-  tags:
-  - free
-  - chess
-  - games
-  start: '2026-12-26T13:00:00-08:00'
-  end: '2026-12-26T15:00:00-08:00'
-  place: North Bend Library, 115 E 4th St, North Bend
-  same_as: https://kcls.bibliocommons.com/events/6aa8f7ee7825b4006406e77f
-  card: north-bend-chess-club-dec-26
-  heading_id: north-bend-chess-club-dec-26
-  when: Sat Dec 26 · 1:00–3:00 p.m.
-  blurbs:
-  - Play casual chess and pick up strategy tips from coach Lance at the North Bend Library. All ages and
-    skill levels welcome, with boards and snacks provided. Free, no registration required.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6aa8f7ee7825b4006406e77f
-    label: Chess Club
-  description: Play casual chess and pick up strategy tips from coach Lance at the North Bend Library.
-    All ages and skill levels welcome, with boards and snacks provided. Free, no registration required.
-  hub_blurb: Free all-ages chess club with snacks at North Bend Library.
 - name: Play the Ancient Game of Go! at North Bend Library
   cost: Free
   ages: All ages

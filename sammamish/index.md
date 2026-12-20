@@ -5,5 +5,5 @@ city: sammamish
 state: wa
 hook_first: true
 description: Upcoming family events in Sammamish on the Eastside.
-hook: "Teen Talks heads to India on the Runway at the library Dec 19, and families can drop in for holiday crafts there Dec 23. A Lego Club for kids starts the new year Jan 3, and STEM Saturday cracks secret codes Jan 9 and builds circuits Jan 30."
+hook: "Families can drop in for holiday crafts at Sammamish Library Dec 23, and a Lego Club for kids starts the new year Jan 3. STEM Saturday cracks secret codes Jan 9, and a chess club meets at the library Jan 12."
 ---

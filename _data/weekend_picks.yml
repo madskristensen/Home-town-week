@@ -1,53 +1,47 @@
-# Home-page picks for Saturday Dec 19 through Sunday Dec 20, 2026 (checked Sat Dec 19).
+# Home-page picks for Friday Dec 18 through Sunday Dec 20, 2026 (refreshed Sun Dec 20).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Snowflake Lane
 - city: bellevue
-  name: Santa Saturdays in Old Bellevue
-- city: bellevue
-  name: Tractor Tales at Kelsey Creek Farm
+  name: Solstice Stroll
 - city: bellevue
   name: Storytime at the Garden for K-2
+- city: bellevue
+  name: Annie JR.
 - city: kirkland
   name: A Christmas Story
 - city: kirkland
-  name: "The Nutcracker: Symphony of Lights"
-- city: kenmore
-  name: Builders Club at Kenmore Library
+  name: Photos with Santa at The Village at Totem Lake
 - city: redmond
-  name: A Mariachi Holiday at Redmond Library
+  name: Sunday Crafternoon at Redmond Library
 - city: redmond
-  name: Sugar Cookies with Santa at The Red Barn Farm
-- city: redmond
-  name: "STEMsters: Hands-On STEM at Redmond Library"
-- city: renton
-  name: Santa House
+  name: Santa Photos at Redmond Town Center
 - city: renton
   name: Holiday Market and Free Santa Photos at Water's Table
+- city: renton
+  name: Celebrate the Season with Blue Moon Jazz at Fairwood Library
+- city: renton
+  name: Scrooge!
 - city: renton
   name: Clam Lights
 - city: woodinville
   name: Christmas at the DeYoung House
-- city: woodinville
-  name: Winter Solstice Crafts and Cocoa
 - city: issaquah
   name: Issaquah Reindeer Festival
+- city: issaquah
+  name: KIDSTAGE Footloose
+- city: issaquah
+  name: Spanish Story Time at Issaquah Library
 - city: north-bend
   name: North Pole Limited Santa Train
-- city: snoqualmie
-  name: A Holiday Celebration with the Dickens Carolers and Fall City Strums
+- city: north-bend
+  name: Curious Creators at North Bend Art and Industry
 - city: snoqualmie
   name: Snoqualmie Winter Lights
 - city: duvall
   name: The Nutcracker by Duvall Performing Arts
-- city: bothell
-  name: Santa Comes to Town at Anderson School
+- city: duvall
+  name: Tabletop Role-Playing Games Club at Duvall Library
 - city: bothell
   name: Evergreen Christmas Lights
-- city: sammamish
-  name: "Sammamish Teen Talks: India on the Runway"
-- city: mercer-island
-  name: MacBeth
-- city: maple-valley
-  name: Hollydaze Swim
