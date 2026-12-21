@@ -1,47 +1,27 @@
-# Home-page picks for Friday Dec 18 through Sunday Dec 20, 2026 (refreshed Sun Dec 20).
+# Home-page picks for Friday Dec 25 through Sunday Dec 27, 2026 (refreshed Mon Dec 21).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
-  name: Snowflake Lane
+  name: Garden d'Lights
 - city: bellevue
-  name: Solstice Stroll
+  name: Bellevue Downtown Ice Rink
 - city: bellevue
-  name: Storytime at the Garden for K-2
-- city: bellevue
-  name: Annie JR.
+  name: Lake Hills Greenbelt Ranger Walk
 - city: kirkland
-  name: A Christmas Story
-- city: kirkland
-  name: Photos with Santa at The Village at Totem Lake
-- city: redmond
-  name: Sunday Crafternoon at Redmond Library
-- city: redmond
-  name: Santa Photos at Redmond Town Center
-- city: renton
-  name: Holiday Market and Free Santa Photos at Water's Table
-- city: renton
-  name: Celebrate the Season with Blue Moon Jazz at Fairwood Library
-- city: renton
-  name: Scrooge!
+  name: The Amazing Bubble Man
 - city: renton
   name: Clam Lights
-- city: woodinville
-  name: Christmas at the DeYoung House
 - city: issaquah
   name: Issaquah Reindeer Festival
 - city: issaquah
-  name: KIDSTAGE Footloose
-- city: issaquah
-  name: Spanish Story Time at Issaquah Library
-- city: north-bend
-  name: North Pole Limited Santa Train
+  name: Come From Away
 - city: north-bend
   name: Curious Creators at North Bend Art and Industry
 - city: snoqualmie
   name: Snoqualmie Winter Lights
+- city: snoqualmie
+  name: Brilliant Blvd
 - city: duvall
-  name: The Nutcracker by Duvall Performing Arts
-- city: duvall
-  name: Tabletop Role-Playing Games Club at Duvall Library
-- city: bothell
-  name: Evergreen Christmas Lights
+  name: Game On! at Duvall Library
+- city: redmond
+  name: Painting with Prerna at Redmond Library

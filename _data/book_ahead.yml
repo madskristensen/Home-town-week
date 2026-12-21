@@ -22,23 +22,6 @@
     alt: Light sculptures along a path at Bellevue Botanical Garden.
     credit: "Photo: Steven Pavlov, CC BY 4.0"
     credit_url: "https://commons.wikimedia.org/wiki/File:Garden_d%E2%80%99Lights_2008_at_the_Bellevue_Botanical_Garden,_img011.jpg"
-- id: kidstage-footloose
-  name: Village Theatre KIDSTAGE Footloose
-  city: issaquah
-  address: "Hunt Family Theatre, 120 Front St N"
-  start: "2026-12-04"
-  end: "2026-12-20"
-  when: "Fri Dec 4 through Sun Dec 20"
-  ticket_line: "Tickets go on sale soon."
-  description: "Village Theatre KIDSTAGE presents Footloose at the Hunt Family Theatre in Issaquah. The theatre says tickets go on sale soon. A price and the showtimes are not posted yet."
-  source: https://villagetheatre.org/two-great-kidstage-shows-coming-december-2026/
-  source_label: Tickets
-  last_verified: "2026-10-01"
-  photo:
-    image: /assets/images/issaquah/village-theatre.webp
-    alt: Village Theatre in Issaquah, a brick building with a tower and a marquee over the entrance.
-    credit: "Photo: Joe Mabel, CC BY-SA 3.0"
-    credit_url: https://commons.wikimedia.org/wiki/File:Issaquah_-_Village_Theatre_04.jpg
 - id: ibt-nutcracker
   name: International Ballet Theatre The Nutcracker
   city: bellevue

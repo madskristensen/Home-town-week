@@ -48,28 +48,6 @@
     are for purchase, and booking a time is strongly recommended. Pet photo nights are Mondays Dec 14
     and 21.
   hub_blurb: Photos with Santa near center court through Christmas Eve.
-- name: Sunday Crafternoon at Redmond Library
-  cost: Free
-  setting: Indoor
-  tags:
-  - free
-  - crafts
-  start: '2026-12-20T12:30:00-08:00'
-  end: '2026-12-20T13:30:00-08:00'
-  place: Redmond Library, 15990 NE 85th St
-  same_as: https://kcls.bibliocommons.com/events/6a46e2cb86636e3d00524743
-  card: sunday-crafternoon-redmond-dec-20
-  heading_id: sunday-crafternoon-redmond-dec-20
-  when: Sun Dec 20 · 12:30–1:30 p.m.
-  blurbs:
-  - An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful Actions.
-    Free, no registration.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6a46e2cb86636e3d00524743
-    label: Sunday Crafternoon
-  description: An all-ages seasonal craft at the Redmond Library, with every supply set out by Meaningful
-    Actions. Free, no registration.
-  hub_blurb: An all-ages seasonal craft at the Redmond Library.
 - name: Painting with Prerna at Redmond Library
   cost: Free
   ages: Teens

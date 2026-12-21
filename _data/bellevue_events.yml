@@ -49,6 +49,7 @@
   hub_blurb: A free nightly parade on Bellevue Way for all ages, starting at 7:00 p.m.
 - name: Garden d'Lights
   setting: Outdoor
+  cost: "Free"
   signup: true
   tags:
   - holiday-lights
@@ -63,8 +64,8 @@
   when: Sat Nov 28 through Sun Jan 3
   blurbs:
   - Garden d’Lights is a ticketed after-dark walk through Bellevue Botanical Garden, with lights shaped
-    into plants, animals, and waterfalls. Tickets go on sale October 15. Nightly hours for 2026 are still
-    to come.
+    into plants, animals, and waterfalls. First entry is 4:30 p.m. and last entry is 9:00 p.m. nightly.
+    Kids 10 and under are free, and the event is closed on Christmas Day.
   links:
   - href: https://bellevuebotanical.org/garden-dlights/
     label: Garden d’Lights
@@ -74,8 +75,8 @@
     credit: 'Photo: Steven Pavlov, CC BY 4.0'
     source: https://commons.wikimedia.org/wiki/File:Garden_d%E2%80%99Lights_2008_at_the_Bellevue_Botanical_Garden,_img011.jpg
   description: Garden d'Lights is a ticketed after-dark walk through Bellevue Botanical Garden, with lights
-    shaped into plants, animals, and waterfalls. Tickets go on sale October 15. Nightly hours for 2026
-    are still to come.
+    shaped into plants, animals, and waterfalls. First entry is 4:30 p.m. and last entry is 9:00 p.m.
+    nightly. Kids 10 and under are free, and the event is closed on Christmas Day.
   hub_blurb: Garden d'Lights is a ticketed after-dark walk through Bellevue Botanical Garden, with lights
     shaped into plants, animals, and waterfalls.
 - name: The Nutcracker
@@ -112,54 +113,33 @@
     Dec 21, Tuesday Dec 22, and Wednesday Dec 23 are at 1:00 p.m.
   hub_blurb: International Ballet Theatre's Nutcracker at Meydenbauer Theatre costs $45 for youth through
     14 and $70 for ages 15 and up.
-- name: Annie JR.
-  cost: $15
-  signup: true
-  sensory: true
-  setting: Indoor
-  start: '2026-12-11T19:00:00-08:00'
-  end: '2026-12-20T14:00:00-08:00'
-  place: Bellevue Youth Theatre, 16051 NE 10th St
-  same_as: https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre/bellevue-youth-theatre-productions
-  card: annie-jr
-  order: '50'
-  heading_id: annie-jr
-  when: Fri Dec 11 through Sun Dec 20
-  blurbs:
-  - A junior version of Annie for families, from Bellevue Youth Theatre, with a sensory-friendly show
-    Sat Dec 12 at 5:00 p.m. Tickets were $15, and the theater now lists the whole run as sold out.
-  links:
-  - href: https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre/bellevue-youth-theatre-productions
-    label: Performances
-  description: A junior version of Annie for families, from Bellevue Youth Theatre, with a sensory-friendly
-    show Sat Dec 12 at 5:00 p.m. Tickets were $15, and the theater now lists the whole run as sold out.
-  hub_blurb: A junior version of Annie for families, from Bellevue Youth Theatre.
-- name: Storytime at the Garden for K-2
-  cost: Free
-  ages: Kids
-  setting: Outdoor
+- name: "Garden d'Lights Senior and Family Daytime Viewing"
+  cost: "Free"
+  ages: "All ages"
+  setting: "Outdoor"
   tags:
-  - free
-  - story-time
-  - nature
-  start: '2026-12-20T13:00:00-08:00'
-  end: '2026-12-20T13:30:00-08:00'
-  place: Bellevue Botanical Garden, 12001 Main St
-  same_as: https://bellevuebotanical.org/series/storytime-at-the-garden-for-k-2/
-  card: storytime-at-the-garden-k-2-dec-20
-  heading_id: storytime-at-the-garden-k-2-dec-20
-  when: Sun Dec 20 · 1:00–1:30 p.m.
+  - "free"
+  - "holiday-lights"
+  start: "2026-12-22T09:00:00-08:00"
+  end: "2026-12-22T12:00:00-08:00"
+  place: "Bellevue Botanical Garden, 12001 Main St"
+  same_as: "https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/"
+  card: "garden-dlights-daytime-viewing-dec-22"
+  heading_id: "garden-dlights-daytime-viewing-dec-22"
+  when: "Tue Dec 22 · 9:00 a.m.–noon"
   blurbs:
-  - Bellevue Botanical Garden reads a garden-themed book with kids in grades K to 2, followed by a short
-    activity and an optional garden guide tour. Aimed at K to 2, families welcome, grown-ups stay. Free,
-    no registration.
+  - "See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on violin activity from Music Matters Foundation. Planned for seniors and their families, and everyone is welcome. Free, drop in anytime."
   links:
-  - href: https://bellevuebotanical.org/series/storytime-at-the-garden-for-k-2/
-    label: Storytime at the Garden
-  description: Bellevue Botanical Garden reads a garden-themed book with kids in grades K to 2, followed
-    by a short activity and an optional garden guide tour. Aimed at K to 2, families welcome, grown-ups
-    stay. Free, no registration.
-  hub_blurb: A free garden storytime for K to 2 at Bellevue Botanical Garden.
+  - href: "https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/"
+    label: "Daytime Viewing"
+  photo:
+    src: "/assets/images/bellevue/garden-dlights-daytime-viewing.png"
+    alt: "The Garden d’Lights arch and lit flower sculptures in daylight at Bellevue Botanical Garden."
+    credit: "Photo: Bellevue Botanical Garden"
+    source: "https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/"
+    license: "organizer"
+  description: "See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on violin activity from Music Matters Foundation. Planned for seniors and their families, and everyone is welcome. Free, drop in anytime."
+  hub_blurb: "A free daytime look at the Garden d’Lights displays, with music and treats."
 - name: LEGO Brick Builders at Bellevue Library
   cost: Free
   ages: Kids
@@ -213,29 +193,6 @@
     photos, and leashed pets can join the picture. Reservations are encouraged, walk-ups welcome as space
     allows. Photo packages are paid.
   hub_blurb: Santa photos at Crossroads Bellevue, pets welcome, daily through Christmas Eve.
-- name: Solstice Stroll
-  cost: Free
-  setting: Outdoor
-  signup: true
-  start: '2026-12-20T10:30:00-08:00'
-  end: '2026-12-20T11:30:00-08:00'
-  place: Lewis Creek Park Visitor Center, 5808 Lakemont Blvd SE
-  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
-  card: solstice-stroll
-  order: '51'
-  heading_id: solstice-stroll
-  when: Sun Dec 20 · 10:30–11:30 a.m.
-  blurbs:
-  - A free ranger walk for all ages on the shortest day of the year, with a warm drink. Register each
-    child and adult.
-  links:
-  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
-    label: Activity guide
-  - href: https://register.bellevuewa.gov
-    label: Register
-  description: A free ranger walk for all ages on the shortest day of the year, with a warm drink. Register
-    each child and adult.
-  hub_blurb: A free ranger walk for all ages on the shortest day of the year, with a warm drink.
 - name: Bellevue Downtown Ice Rink
   cost: $12
   setting: Outdoor

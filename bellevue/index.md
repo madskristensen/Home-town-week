@@ -4,7 +4,7 @@ title: Bellevue
 city: bellevue
 state: wa
 description: Upcoming family events in Bellevue on the Eastside.
-hook: "Snowflake Lane's free nightly parade runs on Bellevue Way through Dec 24, and Garden d'Lights glows at the Botanical Garden. Annie JR. plays through Dec 20, The Nutcracker runs through Dec 23, and Santa poses for photos at Crossroads and Factoria through Christmas Eve."
+hook: "Garden d'Lights glows at the Botanical Garden through Jan 3, with a free daytime viewing for families Tue Dec 22, and Snowflake Lane parades nightly through Dec 24. The downtown ice rink stays open through Jan 18, and Old Bellevue hosts a New Year's Eve Night Market Dec 31."
 ---
 
 

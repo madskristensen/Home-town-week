@@ -59,32 +59,6 @@
     10:30 a.m.–3:30 p.m. without Santa. Members do not need to buy ahead for Dec 20–23 and Dec 26–30.
   hub_blurb: A reindeer festival for families at Cougar Mountain Zoo, with admission at the gate and Santa
     photos for an extra donation.
-- name: KIDSTAGE Footloose
-  setting: Indoor
-  ages: Teens
-  signup: true
-  start: '2026-12-04'
-  end: '2026-12-20'
-  place: Hunt Family Theatre, 120 Front St N
-  same_as: https://villagetheatre.org/two-great-kidstage-shows-coming-december-2026/
-  card: kidstage-footloose
-  order: '29'
-  heading_id: kidstage-footloose
-  when: Fri Dec 4 through Sun Dec 20
-  blurbs:
-  - Village Theatre KIDSTAGE’s public production of Footloose, performed by students in grade 9 through
-    age 20. Fridays and Saturdays are at 7:30 p.m. Sundays are at 2:00 p.m. The theatre stages it for
-    teen actors and audiences. Expect mild language, a scene of underage drinking, some sexual content,
-    and themes of grief and domestic violence. Tickets go on sale soon.
-  links:
-  - href: https://villagetheatre.org/two-great-kidstage-shows-coming-december-2026/
-    label: KIDSTAGE Footloose
-  description: Village Theatre KIDSTAGE's public production of Footloose, performed by students in grade
-    9 through age 20. Fridays and Saturdays are at 7:30 p.m. Sundays are at 2:00 p.m. The theatre stages
-    it for teen actors and audiences. Expect mild language, a scene of underage drinking, some sexual
-    content, and themes of grief and domestic violence. Tickets go on sale soon.
-  hub_blurb: Village Theatre KIDSTAGE's public production of Footloose, performed by students in grade
-    9 through age 20.
 - name: Come From Away
   cost: $33
   signup: true
@@ -269,6 +243,27 @@
   same_as: https://www.thesandgardenllc.com/programs
   card: sand-garden-music-class-jan-2027
   heading_id: sand-garden-music-class-jan-2027
+- name: "Reading with Rover at Issaquah Library"
+  cost: "Free"
+  ages: "Kids"
+  setting: "Indoor"
+  tags:
+  - "free"
+  - "books"
+  start: "2027-01-27T18:30:00-08:00"
+  end: "2027-01-27T19:30:00-08:00"
+  place: "Issaquah Library, 10 W Sunset Way"
+  same_as: "https://kcls.bibliocommons.com/events/6b24d748bc2a2300335810a6"
+  card: "issaquah-reading-with-rover-jan-27"
+  heading_id: "issaquah-reading-with-rover-jan-27"
+  when: "Wed Jan 27 · 6:30–7:30 p.m."
+  blurbs:
+  - "School-age kids build reading confidence by reading aloud to a certified therapy dog from Reading with Rover at the Issaquah Library. Free, no registration."
+  links:
+  - href: "https://kcls.bibliocommons.com/events/6b24d748bc2a2300335810a6"
+    label: "Reading with Rover"
+  description: "School-age kids build reading confidence by reading aloud to a certified therapy dog from Reading with Rover at the Issaquah Library. Free, no registration."
+  hub_blurb: "School-age kids read aloud to a therapy dog at Issaquah Library."
 - name: Music Class + Open Sand Play
   cost: $210
   ages: Toddlers
@@ -417,30 +412,6 @@
     safer products and mixing cleaners from household items. Everyone takes home a cleaning kit with a
     drain tool. Free, but RSVP is required because kits are limited. Kids come with an adult.
   hub_blurb: A hands-on class on mixing natural cleaners, with a free take-home kit, at Blakely Hall.
-- name: Spanish Story Time at Issaquah Library
-  cost: Free
-  ages: Toddlers
-  setting: Indoor
-  tags:
-  - free
-  - story-time
-  - bilingual
-  start: '2026-12-20T11:15:00-08:00'
-  end: '2026-12-20T11:45:00-08:00'
-  place: Issaquah Library, 10 W Sunset Way, Issaquah
-  same_as: https://kcls.bibliocommons.com/events/6ad2a12096ec3a003adb1c3f
-  card: issaquah-spanish-story-time-dec-20
-  heading_id: issaquah-spanish-story-time-dec-20
-  when: Sun Dec 20 · 11:15–11:45 a.m.
-  blurbs:
-  - Toddlers and preschoolers ages 2 to 5 enjoy stories, songs, movement, and rhymes in Spanish at the
-    Issaquah Library. Free drop-in program, no registration required.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6ad2a12096ec3a003adb1c3f
-    label: Spanish Story Time
-  description: Toddlers and preschoolers ages 2 to 5 enjoy stories, songs, movement, and rhymes in Spanish
-    at the Issaquah Library. Free drop-in program, no registration required.
-  hub_blurb: Free Spanish stories, songs, and rhymes for ages 2 to 5.
 - name: Chess Club at Issaquah Library
   cost: Free
   ages: All ages

@@ -98,17 +98,6 @@
   same_as: "https://downtownseattle.org/event/gnome-for-the-holidays/"
   tags: [christmas, free, holiday-outing]
   blurb: "Free 25-foot holiday gnomes stand in downtown parks and public spaces from Dec 4 through Jan 3, each with its own look, for a family photo walk."
-- name: "Holiday Ice Skating Rink in Occidental Square"
-  cost: "Free"
-  setting: "Outdoor"
-  start: "2026-12-12"
-  end: "2026-12-20"
-  place: "Occidental Square, 117 S Washington Street"
-  town: Seattle
-  drive: "about 20 min from Bellevue"
-  same_as: "https://downtownseattle.org/event/holiday-ice-skating-rink-in-occidental-square/"
-  tags: [christmas, free, holiday-outing]
-  blurb: "A free pop-up rink in Occidental Square, noon to 6 p.m. daily Dec 12 through 20. Skates are free to borrow for all ages, and a holiday bazaar with local makers runs beside the rink on opening day, Dec 12, from noon to 5 p.m."
 - name: "Noon Year's Eve: Ball Bash"
   cost: "$22"
   setting: "Indoor"
