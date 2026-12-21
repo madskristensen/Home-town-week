@@ -1838,6 +1838,9 @@ p.event-kicker {
 }
 
 a.event-kicker {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
   color: var(--forest);
   font-weight: 600;
   letter-spacing: 0.08em;

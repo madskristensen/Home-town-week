@@ -1,6 +1,7 @@
 ---
 layout: article
 title: Indoor pools and swim lessons for kids on the Eastside
+seo_title: "Indoor Pools for Kids: Bellevue, Redmond, Kirkland & Issaquah"
 description: Indoor pools for kids on the Eastside, with family swim times, warm water for toddlers, and when swim lesson sign-up opens in Bellevue, Redmond, Kirkland, Issaquah, Sammamish, Mercer Island, and North Bend.
 intro: Where to splash with little kids when it's wet out, which pools run warm, and when each one opens swim lesson sign-up.
 article_id: indoor-pools-swim-lessons
