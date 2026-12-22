@@ -49,7 +49,7 @@
   hub_blurb: A free nightly parade on Bellevue Way for all ages, starting at 7:00 p.m.
 - name: Garden d'Lights
   setting: Outdoor
-  cost: "Free"
+  cost: Free
   signup: true
   tags:
   - holiday-lights
@@ -113,33 +113,37 @@
     Dec 21, Tuesday Dec 22, and Wednesday Dec 23 are at 1:00 p.m.
   hub_blurb: International Ballet Theatre's Nutcracker at Meydenbauer Theatre costs $45 for youth through
     14 and $70 for ages 15 and up.
-- name: "Garden d'Lights Senior and Family Daytime Viewing"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Outdoor"
+- name: Garden d'Lights Senior and Family Daytime Viewing
+  cost: Free
+  ages: All ages
+  setting: Outdoor
   tags:
-  - "free"
-  - "holiday-lights"
-  start: "2026-12-22T09:00:00-08:00"
-  end: "2026-12-22T12:00:00-08:00"
-  place: "Bellevue Botanical Garden, 12001 Main St"
-  same_as: "https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/"
-  card: "garden-dlights-daytime-viewing-dec-22"
-  heading_id: "garden-dlights-daytime-viewing-dec-22"
-  when: "Tue Dec 22 · 9:00 a.m.–noon"
+  - free
+  - holiday-lights
+  start: '2026-12-22T09:00:00-08:00'
+  end: '2026-12-22T12:00:00-08:00'
+  place: Bellevue Botanical Garden, 12001 Main St
+  same_as: https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/
+  card: garden-dlights-daytime-viewing-dec-22
+  heading_id: garden-dlights-daytime-viewing-dec-22
+  when: Tue Dec 22 · 9:00 a.m.–noon
   blurbs:
-  - "See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on violin activity from Music Matters Foundation. Planned for seniors and their families, and everyone is welcome. Free, drop in anytime."
+  - See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on violin
+    activity from Music Matters Foundation. Planned for seniors and their families, and everyone is welcome.
+    Free, drop in anytime.
   links:
-  - href: "https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/"
-    label: "Daytime Viewing"
+  - href: https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/
+    label: Daytime Viewing
   photo:
-    src: "/assets/images/bellevue/garden-dlights-daytime-viewing.png"
-    alt: "The Garden d’Lights arch and lit flower sculptures in daylight at Bellevue Botanical Garden."
-    credit: "Photo: Bellevue Botanical Garden"
-    source: "https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/"
-    license: "organizer"
-  description: "See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on violin activity from Music Matters Foundation. Planned for seniors and their families, and everyone is welcome. Free, drop in anytime."
-  hub_blurb: "A free daytime look at the Garden d’Lights displays, with music and treats."
+    src: /assets/images/bellevue/garden-dlights-daytime-viewing.png
+    alt: The Garden d’Lights arch and lit flower sculptures in daylight at Bellevue Botanical Garden.
+    credit: 'Photo: Bellevue Botanical Garden'
+    source: https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/
+    license: organizer
+  description: See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on
+    violin activity from Music Matters Foundation. Planned for seniors and their families, and everyone
+    is welcome. Free, drop in anytime.
+  hub_blurb: A free daytime look at the Garden d’Lights displays, with music and treats.
 - name: LEGO Brick Builders at Bellevue Library
   cost: Free
   ages: Kids
@@ -448,27 +452,30 @@
     and try a homemade robotic hand. Take-home craft kits while they last. Free drop-in, a fun winter
     break hour.
   hub_blurb: Meet a high school team's robot and make a robot craft.
-- name: "All Ages Inclusive Board Game Afternoon at Newport Way Library"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Indoor"
+- name: All Ages Inclusive Board Game Afternoon at Newport Way Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
   tags:
-  - "free"
-  - "games"
-  start: "2027-01-13T15:30:00-08:00"
-  end: "2027-01-13T17:30:00-08:00"
-  place: "Newport Way Library, 14250 SE Newport Way, Bellevue"
-  same_as: "https://kcls.bibliocommons.com/events/6a7f806f3b6c71003e58e9a8"
-  card: "newport-way-board-game-afternoon-jan-13"
-  heading_id: "newport-way-board-game-afternoon-jan-13"
-  when: "Wed Jan 13 · 3:30–5:30 p.m."
+  - free
+  - games
+  start: '2027-01-13T15:30:00-08:00'
+  end: '2027-01-13T17:30:00-08:00'
+  place: Newport Way Library, 14250 SE Newport Way, Bellevue
+  same_as: https://kcls.bibliocommons.com/events/6a7f806f3b6c71003e58e9a8
+  card: newport-way-board-game-afternoon-jan-13
+  heading_id: newport-way-board-game-afternoon-jan-13
+  when: Wed Jan 13 · 3:30–5:30 p.m.
   blurbs:
-  - "Drop in for casual board games at the Newport Way Library, open to all abilities. Pick from the library games or bring a favorite, and teen volunteers are on hand to teach or play. Free, no registration."
+  - Drop in for casual board games at the Newport Way Library, open to all abilities. Pick from the library
+    games or bring a favorite, and teen volunteers are on hand to teach or play. Free, no registration.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6a7f806f3b6c71003e58e9a8"
-    label: "Board Game Afternoon"
-  description: "Drop in for casual board games at the Newport Way Library, open to all abilities. Pick from the library games or bring a favorite, and teen volunteers are on hand to teach or play. Free, no registration."
-  hub_blurb: "Casual board games for all ages and abilities at Newport Way Library."
+  - href: https://kcls.bibliocommons.com/events/6a7f806f3b6c71003e58e9a8
+    label: Board Game Afternoon
+  description: Drop in for casual board games at the Newport Way Library, open to all abilities. Pick
+    from the library games or bring a favorite, and teen volunteers are on hand to teach or play. Free,
+    no registration.
+  hub_blurb: Casual board games for all ages and abilities at Newport Way Library.
 - name: Storytime at the Garden for K-2
   cost: Free
   ages: Kids
@@ -495,27 +502,31 @@
     by a short activity and an optional garden guide tour. Aimed at K to 2, families welcome, grown-ups
     stay. Free, no registration.
   hub_blurb: A free garden storytime for K to 2 at Bellevue Botanical Garden.
-- name: "LEGO Block Party at Lake Hills Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+- name: LEGO Block Party at Lake Hills Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "lego"
-  start: "2027-01-23T14:00:00-08:00"
-  end: "2027-01-23T16:00:00-08:00"
-  place: "Lake Hills Library, 15590 Lake Hills Blvd, Bellevue"
-  same_as: "https://kcls.bibliocommons.com/events/6b1746da6c2ff6003a137215"
-  card: "lake-hills-lego-block-party-jan-23"
-  heading_id: "lake-hills-lego-block-party-jan-23"
-  when: "Sat Jan 23 · 2:00–4:00 p.m."
+  - free
+  - lego
+  start: '2027-01-23T14:00:00-08:00'
+  end: '2027-01-23T16:00:00-08:00'
+  place: Lake Hills Library, 15590 Lake Hills Blvd, Bellevue
+  same_as: https://kcls.bibliocommons.com/events/6b1746da6c2ff6003a137215
+  card: lake-hills-lego-block-party-jan-23
+  heading_id: lake-hills-lego-block-party-jan-23
+  when: Sat Jan 23 · 2:00–4:00 p.m.
   blurbs:
-  - "An open LEGO build at the Lake Hills Library, with bricks on the tables and kids bringing the ideas. Stay the whole time or pop in for a few minutes. Free, no registration, and little ones come with an adult."
+  - An open LEGO build at the Lake Hills Library, with bricks on the tables and kids bringing the ideas.
+    Stay the whole time or pop in for a few minutes. Free, no registration, and little ones come with
+    an adult.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b1746da6c2ff6003a137215"
-    label: "LEGO Block Party"
-  description: "An open LEGO build at the Lake Hills Library, with bricks on the tables and kids bringing the ideas. Stay the whole time or pop in for a few minutes. Free, no registration, and little ones come with an adult."
-  hub_blurb: "An open LEGO build for kids and families at Lake Hills Library."
+  - href: https://kcls.bibliocommons.com/events/6b1746da6c2ff6003a137215
+    label: LEGO Block Party
+  description: An open LEGO build at the Lake Hills Library, with bricks on the tables and kids bringing
+    the ideas. Stay the whole time or pop in for a few minutes. Free, no registration, and little ones
+    come with an adult.
+  hub_blurb: An open LEGO build for kids and families at Lake Hills Library.
 - name: Crossroads Lunar New Year Celebration
   cost: Free
   ages: All ages
@@ -712,3 +723,96 @@
   description: Teens ages 12 to 18 can learn the rules of Dungeons & Dragons with Derik Dunning of The
     Wandering Gamemaster. Characters, miniatures, and maps are provided for this free screen-free session.
   hub_blurb: Free beginner Dungeons & Dragons session for teens ages 12 to 18.
+- name: LEGO Brick Builders at Bellevue Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - stem
+  start: '2026-12-30T13:30:00-08:00'
+  end: '2026-12-30T14:30:00-08:00'
+  place: Bellevue Library, 1111 110th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6a921fad2dac6e0037228093
+  card: bellevue-lego-brick-builders-dec-30
+  heading_id: bellevue-lego-brick-builders-dec-30
+  when: Wed Dec 30 · 1:30–2:30 p.m.
+  blurbs:
+  - Drop in during winter break for an unstructured LEGO creative-play open house, with all bricks supplied
+    by the library. Free for all ages with an adult; no registration required, space is limited.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6a921fad2dac6e0037228093
+    label: LEGO Brick Builders
+  description: Drop in during winter break for an unstructured LEGO creative-play open house, with all
+    bricks supplied by the library. Free for all ages with an adult; no registration required, space is
+    limited.
+  hub_blurb: Free winter break LEGO building open house at Bellevue Library.
+- name: LEGO Block Party at Newport Way Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - stem
+  start: '2027-01-16T14:00:00-08:00'
+  end: '2027-01-16T16:00:00-08:00'
+  place: Newport Way Library, 14250 SE Newport Way
+  same_as: https://kcls.bibliocommons.com/events/6b24b9e2bc2a230033580de0
+  card: newport-way-lego-block-party-jan-16
+  heading_id: newport-way-lego-block-party-jan-16
+  when: Sat Jan 16 · 2:00–4:00 p.m.
+  blurbs:
+  - Stay for the whole afternoon or pop in for a few minutes of unstructured LEGO building, with bricks
+    supplied by the library. Free for ages 4 and older; no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b24b9e2bc2a230033580de0
+    label: LEGO Block Party
+  description: Stay for the whole afternoon or pop in for a few minutes of unstructured LEGO building,
+    with bricks supplied by the library. Free for ages 4 and older; no registration required.
+  hub_blurb: Free drop-in LEGO building open house at Newport Way Library for ages 4 and up.
+- name: 'Myths and Legends: Teen Creative Writing Club at Lake Hills Library'
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - books
+  start: '2027-02-05T16:00:00-08:00'
+  end: '2027-02-05T17:30:00-08:00'
+  place: Lake Hills Library, 15590 Lake Hills Blvd
+  same_as: https://kcls.bibliocommons.com/events/6b25d275dbb3f3683a0a6ce0
+  card: lake-hills-teen-creative-writing-feb-5
+  heading_id: lake-hills-teen-creative-writing-feb-5
+  when: Fri Feb 5 · 4:00–5:30 p.m.
+  blurbs:
+  - Teens join the Inkroot Project to explore what makes a great myth or legend and write their own in
+    this monthly creative writing club at Lake Hills Library. Free.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b25d275dbb3f3683a0a6ce0
+    label: 'Myths and Legends: Teen Creative Writing Club'
+  description: Teens join the Inkroot Project to explore what makes a great myth or legend and write their
+    own in this monthly creative writing club at Lake Hills Library. Free.
+  hub_blurb: Free monthly creative writing club for teens at Lake Hills Library.
+- name: Spring Into Art
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - crafts
+  start: '2027-03-26T17:30:00-07:00'
+  end: '2027-03-26T20:00:00-07:00'
+  place: Northwest Arts Center, 9825 NE 24th St
+  same_as: https://bellevuewa.gov/events/spring-art
+  card: bellevue-spring-into-art-mar-26
+  heading_id: bellevue-spring-into-art-mar-26
+  when: Fri Mar 26 · 5:30–8:00 p.m.
+  blurbs:
+  - Kids and adults join free mini-art sessions and make-and-take craft projects hosted by Bellevue Parks
+    at Northwest Arts Center. Free for all ages.
+  links:
+  - href: https://bellevuewa.gov/events/spring-art
+    label: City of Bellevue
+  description: Kids and adults join free mini-art sessions and make-and-take craft projects hosted by
+    Bellevue Parks at Northwest Arts Center. Free for all ages.
+  hub_blurb: Free mini-art sessions and make-and-take crafts at Northwest Arts Center in Bellevue.

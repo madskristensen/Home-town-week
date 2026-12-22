@@ -1,115 +1,150 @@
-- name: "Evergreen Christmas Lights"
-  setting: "Outdoor"
-  cost: "Free"
-  ages: "All ages"
+- name: Evergreen Christmas Lights
+  setting: Outdoor
+  cost: Free
+  ages: All ages
   tags:
-  - "holiday-lights"
-  start: "2026-12-01"
-  end: "2026-12-24"
-  place: "Evergreen Church, 3429 240th St SE"
-  same_as: "https://evergreenchristmaslights.com/"
-  card: "evergreen-christmas-lights"
-  order: "12"
-  heading_id: "evergreen-christmas-lights"
-  when: "Tue Dec 1 through Thu Dec 24 · 6:00–9:00 p.m."
+  - holiday-lights
+  start: '2026-12-01'
+  end: '2026-12-24'
+  place: Evergreen Church, 3429 240th St SE
+  same_as: https://evergreenchristmaslights.com/
+  card: evergreen-christmas-lights
+  order: '12'
+  heading_id: evergreen-christmas-lights
+  when: Tue Dec 1 through Thu Dec 24 · 6:00–9:00 p.m.
   blurbs:
-  - "A free walk at Evergreen Church, nightly from 6:00 to 9:00 p.m., with light tunnels, a show set to\
-    \ music, a train, and a snow play area. The church lists it from December 1 through December 24."
+  - A free walk at Evergreen Church, nightly from 6:00 to 9:00 p.m., with light tunnels, a show set to
+    music, a train, and a snow play area. The church lists it from December 1 through December 24.
   links:
-  - href: "https://evergreenchristmaslights.com/"
-    label: "Evergreen Christmas Lights"
+  - href: https://evergreenchristmaslights.com/
+    label: Evergreen Christmas Lights
   photo:
-    src: "/assets/images/themes/lights-path.webp"
-    alt: "A path lined with blue and white lights at night."
-    credit: "Photo: Yoonahkim, CC BY-SA 3.0"
-    source: "https://commons.wikimedia.org/wiki/File:Luminescent_lights.jpg"
-  description: "A free walk at Evergreen Church, nightly from 6:00 to 9:00 p.m., with light tunnels, a\
-    \ show set to music, a train, and a snow play area. The church lists it from December 1 through December\
-    \ 24."
-  hub_blurb: "A free walk at Evergreen Church, nightly from 6:00 to 9:00 p.m., with light tunnels, a show\
-    \ set to music, a train, and a snow play area."
-- name: "Seasonal Card Making at Bothell Library"
-  cost: "Free"
-  ages: "All ages"
-  setting: "Indoor"
+    src: /assets/images/themes/lights-path.webp
+    alt: A path lined with blue and white lights at night.
+    credit: 'Photo: Yoonahkim, CC BY-SA 3.0'
+    source: https://commons.wikimedia.org/wiki/File:Luminescent_lights.jpg
+  description: A free walk at Evergreen Church, nightly from 6:00 to 9:00 p.m., with light tunnels, a
+    show set to music, a train, and a snow play area. The church lists it from December 1 through December
+    24.
+  hub_blurb: A free walk at Evergreen Church, nightly from 6:00 to 9:00 p.m., with light tunnels, a show
+    set to music, a train, and a snow play area.
+- name: Seasonal Card Making at Bothell Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
   tags:
-  - "free"
-  - "crafts"
-  start: "2026-12-22T16:30:00-08:00"
-  end: "2026-12-22T17:30:00-08:00"
-  place: "Bothell Library, 18215 98th Ave NE"
-  same_as: "https://kcls.bibliocommons.com/events/6b235652c3c08a00336ca0ec"
-  card: "bothell-seasonal-card-making-dec-22"
-  heading_id: "bothell-seasonal-card-making-dec-22"
-  when: "Tue Dec 22 · 4:30–5:30 p.m."
+  - free
+  - crafts
+  start: '2026-12-22T16:30:00-08:00'
+  end: '2026-12-22T17:30:00-08:00'
+  place: Bothell Library, 18215 98th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6b235652c3c08a00336ca0ec
+  card: bothell-seasonal-card-making-dec-22
+  heading_id: bothell-seasonal-card-making-dec-22
+  when: Tue Dec 22 · 4:30–5:30 p.m.
   blurbs:
-  - "Kids, teens, and adults 6 and up make a winter-themed or just-for-fun greeting card, and can donate a handmade card to brighten an isolated neighbor's day. Free, drop in any time during the hour."
+  - Kids, teens, and adults 6 and up make a winter-themed or just-for-fun greeting card, and can donate
+    a handmade card to brighten an isolated neighbor's day. Free, drop in any time during the hour.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b235652c3c08a00336ca0ec"
-    label: "Seasonal Card Making"
-  description: "Kids, teens, and adults 6 and up make a winter-themed or just-for-fun greeting card, and can donate a handmade card to brighten an isolated neighbor's day. Free, drop in any time during the hour."
-  hub_blurb: "Make winter greeting cards at the Bothell Library, ages 6 and up."
-- name: "Little Builders at Bothell Library"
-  cost: "Free"
-  ages: "Toddlers"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6b235652c3c08a00336ca0ec
+    label: Seasonal Card Making
+  description: Kids, teens, and adults 6 and up make a winter-themed or just-for-fun greeting card, and
+    can donate a handmade card to brighten an isolated neighbor's day. Free, drop in any time during the
+    hour.
+  hub_blurb: Make winter greeting cards at the Bothell Library, ages 6 and up.
+- name: Little Builders at Bothell Library
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
   signup: true
   tags:
-  - "free"
-  - "stem"
-  start: "2026-12-29T10:15:00-08:00"
-  end: "2026-12-29T11:15:00-08:00"
-  place: "Bothell Library, 18215 98th Ave NE"
-  same_as: "https://kcls.bibliocommons.com/events/6ade7dd2de685359098b85b9"
-  card: "little-builders-bothell-dec-29"
-  heading_id: "little-builders-bothell-dec-29"
-  when: "Tue Dec 29 · 10:15–11:15 a.m."
+  - free
+  - stem
+  start: '2026-12-29T10:15:00-08:00'
+  end: '2026-12-29T11:15:00-08:00'
+  place: Bothell Library, 18215 98th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6ade7dd2de685359098b85b9
+  card: little-builders-bothell-dec-29
+  heading_id: little-builders-bothell-dec-29
+  when: Tue Dec 29 · 10:15–11:15 a.m.
   blurbs:
-  - "A story, then towers, toy cars, trains and building play for ages 2 to 5 with a grown-up. Free; register each child, walk-ins as space allows."
+  - A story, then towers, toy cars, trains and building play for ages 2 to 5 with a grown-up. Free; register
+    each child, walk-ins as space allows.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6ade7dd2de685359098b85b9"
-    label: "Little Builders"
-  description: "A story, then towers, toy cars, trains and building play for ages 2 to 5 with a grown-up. Free; register each child, walk-ins as space allows."
-  hub_blurb: "Story and building play for ages 2 to 5 at the library."
-- name: "Builders and Makers at Bothell Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6ade7dd2de685359098b85b9
+    label: Little Builders
+  description: A story, then towers, toy cars, trains and building play for ages 2 to 5 with a grown-up.
+    Free; register each child, walk-ins as space allows.
+  hub_blurb: Story and building play for ages 2 to 5 at the library.
+- name: Builders and Makers at Bothell Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "stem"
-  start: "2026-12-29T11:30:00-08:00"
-  end: "2026-12-29T13:30:00-08:00"
-  place: "Bothell Library, 18215 98th Ave NE"
-  same_as: "https://kcls.bibliocommons.com/events/6ade7df7de685359098b85ce"
-  card: "builders-makers-bothell-dec-29"
-  heading_id: "builders-makers-bothell-dec-29"
-  when: "Tue Dec 29 · 11:30 a.m.–1:30 p.m."
+  - free
+  - stem
+  start: '2026-12-29T11:30:00-08:00'
+  end: '2026-12-29T13:30:00-08:00'
+  place: Bothell Library, 18215 98th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6ade7df7de685359098b85ce
+  card: builders-makers-bothell-dec-29
+  heading_id: builders-makers-bothell-dec-29
+  when: Tue Dec 29 · 11:30 a.m.–1:30 p.m.
   blurbs:
-  - "Marble runs, coding robots, race tracks, gears and dominoes for kids 5 and up with an adult, during winter break. Free drop-in; arrive by 1 p.m."
+  - Marble runs, coding robots, race tracks, gears and dominoes for kids 5 and up with an adult, during
+    winter break. Free drop-in; arrive by 1 p.m.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6ade7df7de685359098b85ce"
-    label: "Builders & Makers"
-  description: "Marble runs, coding robots, race tracks, gears and dominoes for kids 5 and up with an adult, during winter break. Free drop-in; arrive by 1 p.m."
-  hub_blurb: "Drop-in STEM building for kids 5 and up at the library."
-- name: "Reading with Rover at Bothell Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+  - href: https://kcls.bibliocommons.com/events/6ade7df7de685359098b85ce
+    label: Builders & Makers
+  description: Marble runs, coding robots, race tracks, gears and dominoes for kids 5 and up with an adult,
+    during winter break. Free drop-in; arrive by 1 p.m.
+  hub_blurb: Drop-in STEM building for kids 5 and up at the library.
+- name: Reading with Rover at Bothell Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "books"
-  start: "2027-01-10T13:00:00-08:00"
-  end: "2027-01-10T14:00:00-08:00"
-  place: "Bothell Library, 18215 98th Ave NE"
-  same_as: "https://kcls.bibliocommons.com/events/6b03cbb70f200f185986d40b"
-  card: "bothell-reading-with-rover-jan-10"
-  heading_id: "bothell-reading-with-rover-jan-10"
-  when: "Sun Jan 10 · 1:00–2:00 p.m."
+  - free
+  - books
+  start: '2027-01-10T13:00:00-08:00'
+  end: '2027-01-10T14:00:00-08:00'
+  place: Bothell Library, 18215 98th Ave NE
+  same_as: https://kcls.bibliocommons.com/events/6b03cbb70f200f185986d40b
+  card: bothell-reading-with-rover-jan-10
+  heading_id: bothell-reading-with-rover-jan-10
+  when: Sun Jan 10 · 1:00–2:00 p.m.
   blurbs:
-  - "School-age kids build reading confidence by reading aloud to a certified therapy dog from Reading with Rover. Free, no registration, but space is limited."
+  - School-age kids build reading confidence by reading aloud to a certified therapy dog from Reading
+    with Rover. Free, no registration, but space is limited.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b03cbb70f200f185986d40b"
-    label: "Reading with Rover"
-  description: "School-age kids build reading confidence by reading aloud to a certified therapy dog from Reading with Rover. Free, no registration, but space is limited."
-  hub_blurb: "School-age kids read aloud to a therapy dog."
+  - href: https://kcls.bibliocommons.com/events/6b03cbb70f200f185986d40b
+    label: Reading with Rover
+  description: School-age kids build reading confidence by reading aloud to a certified therapy dog from
+    Reading with Rover. Free, no registration, but space is limited.
+  hub_blurb: School-age kids read aloud to a therapy dog.
+- name: MLK Day of Service at Wayne Open Space
+  cost: Free
+  ages: All ages
+  setting: Outdoor
+  signup: true
+  tags:
+  - free
+  - nature
+  start: '2027-01-18T13:00:00-08:00'
+  end: '2027-01-18T16:00:00-08:00'
+  place: Wayne Open Space, 16721 96th Ave NE
+  same_as: https://www.bothellwa.gov/calendar.aspx?EID=2826
+  card: bothell-mlk-day-of-service-jan-18
+  heading_id: bothell-mlk-day-of-service-jan-18
+  when: Mon Jan 18 · 1:00–4:00 p.m.
+  blurbs:
+  - Join the City of Bothell and Whale Scout for an outdoor MLK Day habitat restoration event at the former
+    Wayne Golf Course, with blackberry removal and tree planting. Free with supplies provided; advance
+    sign-up is recommended.
+  links:
+  - href: https://www.bothellwa.gov/calendar.aspx?EID=2826
+    label: City of Bothell
+  description: Join the City of Bothell and Whale Scout for an outdoor MLK Day habitat restoration event
+    at the former Wayne Golf Course, with blackberry removal and tree planting. Free with supplies provided;
+    advance sign-up is recommended.
+  hub_blurb: Outdoor MLK Day tree planting and habitat restoration at Wayne Open Space in Bothell.

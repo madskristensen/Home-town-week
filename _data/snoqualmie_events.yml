@@ -240,24 +240,49 @@
   description: Kids and teens ages 6 and older can try the weekly suggested art project or make their
     own creation with supplies from the Fall City Library art cart. Free drop-in.
   hub_blurb: Free after-school craft supplies and weekly art project for ages 6 and older.
-- name: "LEGO Block Party at Fall City Library"
-  cost: "Free"
-  ages: "Kids"
-  setting: "Indoor"
+- name: LEGO Block Party at Fall City Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
   tags:
-  - "free"
-  - "lego"
-  start: "2027-02-06T14:00:00-08:00"
-  end: "2027-02-06T16:00:00-08:00"
-  place: "Fall City Library, 33415 SE 42nd Pl, Fall City"
-  same_as: "https://kcls.bibliocommons.com/events/6b03c8630f200f185986d3b1"
-  card: "lego-block-party-fall-city-feb-6"
-  heading_id: "lego-block-party-fall-city-feb-6"
-  when: "Sat Feb 6 · 2:00–4:00 p.m."
+  - free
+  - lego
+  start: '2027-02-06T14:00:00-08:00'
+  end: '2027-02-06T16:00:00-08:00'
+  place: Fall City Library, 33415 SE 42nd Pl, Fall City
+  same_as: https://kcls.bibliocommons.com/events/6b03c8630f200f185986d3b1
+  card: lego-block-party-fall-city-feb-6
+  heading_id: lego-block-party-fall-city-feb-6
+  when: Sat Feb 6 · 2:00–4:00 p.m.
   blurbs:
-  - "The library supplies the bricks for an open building session. Stay the whole time or drop in for a few minutes. Ages 4 and up, free, no registration."
+  - The library supplies the bricks for an open building session. Stay the whole time or drop in for a
+    few minutes. Ages 4 and up, free, no registration.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6b03c8630f200f185986d3b1"
-    label: "LEGO Block Party"
-  description: "The library supplies the bricks for an open building session. Stay the whole time or drop in for a few minutes. Ages 4 and up, free, no registration."
-  hub_blurb: "Open LEGO building for ages 4 and up at Fall City Library."
+  - href: https://kcls.bibliocommons.com/events/6b03c8630f200f185986d3b1
+    label: LEGO Block Party
+  description: The library supplies the bricks for an open building session. Stay the whole time or drop
+    in for a few minutes. Ages 4 and up, free, no registration.
+  hub_blurb: Open LEGO building for ages 4 and up at Fall City Library.
+- name: Youth Writers Group at Snoqualmie Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - books
+  start: '2027-01-12T17:30:00-08:00'
+  end: '2027-01-12T19:00:00-08:00'
+  place: Snoqualmie Library, 7824 Center Blvd SE
+  same_as: https://kcls.bibliocommons.com/events/6aeac63eebad2200454a333f
+  card: snoqualmie-youth-writers-group-jan-12
+  heading_id: snoqualmie-youth-writers-group-jan-12
+  when: Tue Jan 12 · 5:30–7:00 p.m.
+  blurbs:
+  - Teen writers ages 12 and up share and practice writing with peers in partnership with North Bend Art
+    and Industry, with snacks provided. Free, meets the second Tuesday of each month.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6aeac63eebad2200454a333f
+    label: Youth Writers Group
+  description: Teen writers ages 12 and up share and practice writing with peers in partnership with North
+    Bend Art and Industry, with snacks provided. Free, meets the second Tuesday of each month.
+  hub_blurb: Free monthly creative writing group with snacks for ages 12 and up at Snoqualmie Library.

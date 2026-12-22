@@ -4,5 +4,5 @@ title: Duvall
 city: duvall
 state: wa
 description: Upcoming family events in Duvall on the Eastside.
-hook: "Kids can make a wonder jar at the Duvall Library Dec 21, and Game On! fills a winter break afternoon Dec 27. A graphic storytelling workshop follows Dec 29, and teens can try a writer's workshop Jan 7."
+hook: "Game On! fills a winter break afternoon at the Duvall Library Dec 27, and a graphic storytelling workshop with Chickaloonies follows Dec 29. Teens can join a writer's workshop Jan 7, and Drawing and Donuts returns Jan 12."
 ---
