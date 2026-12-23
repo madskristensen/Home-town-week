@@ -271,27 +271,29 @@
   description: Mak Fai lion dancers perform for Lunar New Year, explain the tradition, and meet the audience
     afterward. All ages. Free, no registration, but space is limited.
   hub_blurb: A free Lunar New Year lion dance at the Covington Library.
-- name: "Preschool Building Party"
-  cost: "Free"
-  ages: "Toddlers"
-  setting: "Indoor"
+- name: Preschool Building Party
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
   tags:
-  - "free"
-  - "stem"
-  start: "2027-01-25T10:30:00-08:00"
-  end: "2027-01-25T11:15:00-08:00"
-  place: "Maple Valley Library, 21844 SE 248th St, Maple Valley"
-  same_as: "https://kcls.bibliocommons.com/events/6adfe7fade300e00451d00fc"
-  card: "preschool-building-party-maple-valley-jan-25"
-  heading_id: "preschool-building-party-maple-valley-jan-25"
-  when: "Mon Jan 25 · 10:30–11:15 a.m."
+  - free
+  - stem
+  start: '2027-01-25T10:30:00-08:00'
+  end: '2027-01-25T11:15:00-08:00'
+  place: Maple Valley Library, 21844 SE 248th St, Maple Valley
+  same_as: https://kcls.bibliocommons.com/events/6adfe7fade300e00451d00fc
+  card: preschool-building-party-maple-valley-jan-25
+  heading_id: preschool-building-party-maple-valley-jan-25
+  when: Mon Jan 25 · 10:30–11:15 a.m.
   blurbs:
-  - "Preschoolers ages 3 to 5 experiment with toys that connect in different ways. Not for 2 and under because of small pieces. Free, no registration."
+  - Preschoolers ages 3 to 5 experiment with toys that connect in different ways. Not for 2 and under
+    because of small pieces. Free, no registration.
   links:
-  - href: "https://kcls.bibliocommons.com/events/6adfe7fade300e00451d00fc"
-    label: "Preschool Building Party"
-  description: "Preschoolers ages 3 to 5 experiment with toys that connect in different ways. Not for 2 and under because of small pieces. Free, no registration."
-  hub_blurb: "Building toys for ages 3 to 5."
+  - href: https://kcls.bibliocommons.com/events/6adfe7fade300e00451d00fc
+    label: Preschool Building Party
+  description: Preschoolers ages 3 to 5 experiment with toys that connect in different ways. Not for 2
+    and under because of small pieces. Free, no registration.
+  hub_blurb: Building toys for ages 3 to 5.
 - name: 'Maker Monday: Cloud Dough at Covington Library'
   cost: Free
   ages: Kids
@@ -364,3 +366,26 @@
   description: Kids ages 6 to 12 can drop in for a monthly hands-on craft or STEM project at the Maple
     Valley Library (ages 6 to 7 with an adult). Free, registration required.
   hub_blurb: Free monthly craft and STEM project for ages 6 to 12 at Maple Valley Library.
+- name: Reading with Rover at Covington Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - reading
+  start: '2027-01-26T18:30:00-08:00'
+  end: '2027-01-26T19:30:00-08:00'
+  place: Covington Library, 27100 164th Ave SE, Covington
+  same_as: https://kcls.bibliocommons.com/events/6a63df889e0a050e3e543015
+  card: covington-reading-with-rover-jan-26
+  heading_id: covington-reading-with-rover-jan-26
+  when: Tue Jan 26 · 6:30–7:30 p.m.
+  blurbs:
+  - Elementary school kids and older can practice reading aloud to a certified therapy dog at Covington
+    Library, with an adult. Free, no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6a63df889e0a050e3e543015
+    label: Reading with Rover
+  description: Elementary school kids and older can practice reading aloud to a certified therapy dog
+    at Covington Library, with an adult. Free, no registration required.
+  hub_blurb: Free evening drop-in to read aloud to a certified therapy dog at Covington Library.

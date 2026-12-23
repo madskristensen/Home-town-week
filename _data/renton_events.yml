@@ -49,30 +49,6 @@
   description: Count down to noon at the Renton Library with a craft or two and a farewell to 2026. Made
     for preschoolers and kids ages 3 to 8. Free.
   hub_blurb: A free countdown to noon with crafts for preschool and early elementary kids.
-- name: 'Trinket Trading Tuesday: Holiday Version at Fairwood Library'
-  cost: Free
-  setting: Indoor
-  tags:
-  - free
-  - christmas
-  start: '2026-12-22T14:00:00-08:00'
-  end: '2026-12-22T15:00:00-08:00'
-  place: Fairwood Library, 17009 140th Ave SE
-  same_as: https://kcls.bibliocommons.com/events/6a960ffc69166f088b965673
-  card: fairwood-trinket-trading-dec-22
-  heading_id: fairwood-trinket-trading-dec-22
-  when: Tue Dec 22 · 2:00–3:00 p.m.
-  blurbs:
-  - 'A winter break swap: bring one small trinket from home, no bigger than 3 inches, and trade it for
-    a new one. Stickers, keychains, figures, and mini plushies all work, and a holiday theme is optional.
-    Free drop-in.'
-  links:
-  - href: https://kcls.bibliocommons.com/events/6a960ffc69166f088b965673
-    label: Trinket Trading Tuesday
-  description: 'A winter break swap: bring one small trinket from home, no bigger than 3 inches, and trade
-    it for a new one. Stickers, keychains, figures, and mini plushies all work, and a holiday theme is
-    optional. Free drop-in.'
-  hub_blurb: Trade a small trinket from home for a new one.
 - name: Polar Bear Double Dip
   cost: Free
   setting: Outdoor
@@ -310,26 +286,27 @@
   description: Kids ages 6 and older and adults learn how to draw woven Celtic knots using a simple grid
     foundation at the Fairwood Library. Supplies provided. Free, registration requested.
   hub_blurb: Free guided Celtic knot drawing workshop for ages 6 and older.
-- name: UNO Championship for Beginners at Renton Highlands Library
+- name: Chess Club at Renton Highlands Library
   cost: Free
-  ages: All ages
+  ages: Kids
   setting: Indoor
   tags:
   - free
+  - chess
   - games
-  start: '2026-12-24T10:30:00-08:00'
-  end: '2026-12-24T12:00:00-08:00'
-  place: Renton Highlands Library, 2801 NE 10th St
-  same_as: https://kcls.bibliocommons.com/events/6b2198f97e8dd0230b8fe464
-  card: renton-highlands-uno-dec-24
-  heading_id: renton-highlands-uno-dec-24
-  when: Thu Dec 24 · 10:30 a.m.–noon
+  start: '2026-12-29T18:00:00-08:00'
+  end: '2026-12-29T19:30:00-08:00'
+  place: Renton Highlands Library, 2801 NE 10th St, Renton
+  same_as: https://kcls.bibliocommons.com/events/6a6ce9f1e9de6536001f967c
+  card: renton-highlands-chess-club-dec-29
+  heading_id: renton-highlands-chess-club-dec-29
+  when: Tue Dec 29 · 6:00–7:30 p.m.
   blurbs:
-  - Drop in on Christmas Eve morning for a hosted beginner UNO tabletop session where the game host sets
-    up and teaches how to play. Free, sponsored by Friends of the Renton Highlands Library.
+  - Kids and teens ages 6 and older of all skill levels can drop in to play chess and learn from high
+    school volunteer mentors at Renton Highlands Library. Free, no registration required.
   links:
-  - href: https://kcls.bibliocommons.com/events/6b2198f97e8dd0230b8fe464
-    label: UNO Championship for Beginners
-  description: Drop in on Christmas Eve morning for a hosted beginner UNO tabletop session where the game
-    host sets up and teaches how to play. Free, sponsored by Friends of the Renton Highlands Library.
-  hub_blurb: Free hosted beginner UNO game session at Renton Highlands Library on Christmas Eve morning.
+  - href: https://kcls.bibliocommons.com/events/6a6ce9f1e9de6536001f967c
+    label: Chess Club
+  description: Kids and teens ages 6 and older of all skill levels can drop in to play chess and learn
+    from high school volunteer mentors at Renton Highlands Library. Free, no registration required.
+  hub_blurb: Free drop-in chess with high school volunteer mentors for ages 6 and older.

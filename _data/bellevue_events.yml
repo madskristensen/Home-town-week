@@ -113,37 +113,6 @@
     Dec 21, Tuesday Dec 22, and Wednesday Dec 23 are at 1:00 p.m.
   hub_blurb: International Ballet Theatre's Nutcracker at Meydenbauer Theatre costs $45 for youth through
     14 and $70 for ages 15 and up.
-- name: Garden d'Lights Senior and Family Daytime Viewing
-  cost: Free
-  ages: All ages
-  setting: Outdoor
-  tags:
-  - free
-  - holiday-lights
-  start: '2026-12-22T09:00:00-08:00'
-  end: '2026-12-22T12:00:00-08:00'
-  place: Bellevue Botanical Garden, 12001 Main St
-  same_as: https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/
-  card: garden-dlights-daytime-viewing-dec-22
-  heading_id: garden-dlights-daytime-viewing-dec-22
-  when: Tue Dec 22 · 9:00 a.m.–noon
-  blurbs:
-  - See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on violin
-    activity from Music Matters Foundation. Planned for seniors and their families, and everyone is welcome.
-    Free, drop in anytime.
-  links:
-  - href: https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/
-    label: Daytime Viewing
-  photo:
-    src: /assets/images/bellevue/garden-dlights-daytime-viewing.png
-    alt: The Garden d’Lights arch and lit flower sculptures in daylight at Bellevue Botanical Garden.
-    credit: 'Photo: Bellevue Botanical Garden'
-    source: https://bellevuebotanical.org/event/garden-dlights-senior-family-daytime-viewing/
-    license: organizer
-  description: See the Garden d’Lights displays in daylight, with festive treats, live music, and a hands-on
-    violin activity from Music Matters Foundation. Planned for seniors and their families, and everyone
-    is welcome. Free, drop in anytime.
-  hub_blurb: A free daytime look at the Garden d’Lights displays, with music and treats.
 - name: LEGO Brick Builders at Bellevue Library
   cost: Free
   ages: Kids
@@ -300,31 +269,6 @@
   description: A daytime New Year's party for young kids, with activities every hour and countdowns at
     10 a.m., noon, 2 and 4 p.m. so nobody has to stay up. $18 per child and adult, $10 for member adults.
   hub_blurb: Daytime New Year's countdowns every two hours at KidsQuest.
-- name: Crafternoon and Supply Swap at Newport Way Library
-  cost: Free
-  ages: All ages
-  setting: Indoor
-  tags:
-  - free
-  - crafts
-  - winter-break
-  start: '2026-12-22T12:00:00-08:00'
-  end: '2026-12-22T19:00:00-08:00'
-  place: Newport Way Library, 14250 SE Newport Way, Bellevue
-  same_as: https://kcls.bibliocommons.com/events/6ae0ef7cde300e00451d283b
-  card: newport-way-crafternoon-swap-dec-22
-  heading_id: newport-way-crafternoon-swap-dec-22
-  when: Tue Dec 22 · 12:00–7:00 p.m.
-  blurbs:
-  - A winter break afternoon of drop-in art for all ages, a robot meet and greet with a local robotics
-    team at 2, and a craft supply swap. Bring a bag of spare supplies or just come take some. Free.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6ae0ef7cde300e00451d283b
-    label: Crafternoon & Supply Swap
-  description: A winter break afternoon of drop-in art for all ages, a robot meet and greet with a local
-    robotics team at 2, and a craft supply swap. Bring a bag of spare supplies or just come take some.
-    Free.
-  hub_blurb: Drop-in art, a robot meet and greet, and a craft supply swap.
 - name: Chocolate Dipping 101 for Teens at Newport Way Library
   cost: Free
   ages: Teens
@@ -426,32 +370,6 @@
     Stay the whole time or pop in for a few minutes. Free, no registration, and little ones come with
     an adult.'
   hub_blurb: Free open LEGO building at Lake Hills Library.
-- name: Robot Meet and Greet and Kids Robot Crafting at Newport Way Library
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - stem
-  - crafts
-  start: '2026-12-22T14:00:00-08:00'
-  end: '2026-12-22T15:00:00-08:00'
-  place: Newport Way Library, 14250 SE Newport Way, Bellevue
-  same_as: https://kcls.bibliocommons.com/events/6b1883d36e1bc52210984d4a
-  card: newport-way-robot-meet-dec-22
-  heading_id: newport-way-robot-meet-dec-22
-  when: Tue Dec 22 · 2:00–3:00 p.m.
-  blurbs:
-  - Meet a real robot and the Newport High robotics team that built it, then make a robot decoration and
-    try a homemade robotic hand. Take-home craft kits while they last. Free drop-in, a fun winter break
-    hour.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6b1883d36e1bc52210984d4a
-    label: Robot Meet & Greet and Kids Robot Crafting
-  description: Meet a real robot and the Newport High robotics team that built it, then make a robot decoration
-    and try a homemade robotic hand. Take-home craft kits while they last. Free drop-in, a fun winter
-    break hour.
-  hub_blurb: Meet a high school team's robot and make a robot craft.
 - name: All Ages Inclusive Board Game Afternoon at Newport Way Library
   cost: Free
   ages: All ages
@@ -552,31 +470,6 @@
     Vietnamese, Korean, and other cultural booths, hands-on crafts, and games for all ages. Free. Registering
     is encouraged but not required.
   hub_blurb: A free Year of the Goat celebration with performances and cultural booths.
-- name: Teen Zine Making Workshop at Bellevue Library
-  cost: Free
-  ages: Teens
-  setting: Indoor
-  tags:
-  - free
-  - crafts
-  - teens
-  - winter-break
-  start: '2026-12-22T14:00:00-08:00'
-  end: '2026-12-22T16:00:00-08:00'
-  place: Bellevue Library, 1111 110th Ave NE, Bellevue
-  same_as: https://kcls.bibliocommons.com/events/6acd2364fee2d21deb22c976
-  card: bellevue-teen-zine-workshop-dec-22
-  heading_id: bellevue-teen-zine-workshop-dec-22
-  when: Tue Dec 22 · 2:00–4:00 p.m.
-  blurbs:
-  - Teens browse a zine collection, then make, copy, and trade their own small self-published booklets
-    with crafter Emily Donnel. A free winter break afternoon at the Bellevue Library.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6acd2364fee2d21deb22c976
-    label: Zine Making Workshop
-  description: Teens browse a zine collection, then make, copy, and trade their own small self-published
-    booklets with crafter Emily Donnel. A free winter break afternoon at the Bellevue Library.
-  hub_blurb: Teens make and trade their own zines at the Bellevue Library.
 - name: Graphic Storytelling Workshop with Chickaloonies at Bellevue Library
   cost: Free
   ages: Kids
@@ -816,3 +709,52 @@
   description: Kids and adults join free mini-art sessions and make-and-take craft projects hosted by
     Bellevue Parks at Northwest Arts Center. Free for all ages.
   hub_blurb: Free mini-art sessions and make-and-take crafts at Northwest Arts Center in Bellevue.
+- name: Teen Crafternoon at Lake Hills Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - crafts
+  - teens
+  start: '2027-02-12T16:00:00-08:00'
+  end: '2027-02-12T17:30:00-08:00'
+  place: Lake Hills Library, 15590 Lake Hills Blvd, Bellevue
+  same_as: https://kcls.bibliocommons.com/events/6b2b1797c3c08a00336e1033
+  card: lake-hills-teen-crafternoon-feb-12
+  heading_id: lake-hills-teen-crafternoon-feb-12
+  when: Fri Feb 12 · 4:00–5:30 p.m.
+  blurbs:
+  - Teens ages 12 to 18 can drop in to try a monthly craft or bring their own project at Lake Hills Library.
+    Supplies and instructions are provided. Free, no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b2b1797c3c08a00336e1033
+    label: Teen Crafternoon
+  description: Teens ages 12 to 18 can drop in to try a monthly craft or bring their own project at Lake
+    Hills Library. Supplies and instructions are provided. Free, no registration required.
+  hub_blurb: Free drop-in arts and crafts afternoon for teens ages 12 to 18 at Lake Hills Library.
+- name: Teen Dungeons and Dragons Club at Lake Hills Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  signup: true
+  tags:
+  - free
+  - games
+  - teens
+  start: '2027-02-19T15:30:00-08:00'
+  end: '2027-02-19T17:30:00-08:00'
+  place: Lake Hills Library, 15590 Lake Hills Blvd, Bellevue
+  same_as: https://kcls.bibliocommons.com/events/6b25d276abea5c5cd450442d
+  card: lake-hills-teen-dnd-feb-19
+  heading_id: lake-hills-teen-dnd-feb-19
+  when: Fri Feb 19 · 3:30–5:30 p.m.
+  blurbs:
+  - Teens ages 12 to 18 can join a monthly Dungeons & Dragons adventure at Lake Hills Library, with premade
+    character sheets and supplies provided. Free, registration encouraged.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b25d276abea5c5cd450442d
+    label: Teen Dungeons and Dragons Club
+  description: Teens ages 12 to 18 can join a monthly Dungeons & Dragons adventure at Lake Hills Library,
+    with premade character sheets and supplies provided. Free, registration encouraged.
+  hub_blurb: Free monthly Dungeons & Dragons game afternoon for teens ages 12 to 18 at Lake Hills Library.

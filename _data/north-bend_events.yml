@@ -123,3 +123,98 @@
     jump into free play if you already know the rules. Open to tweens, teens, and adults. Free, no registration
     required.
   hub_blurb: Free Go lessons and open play with Seattle Go Center volunteers.
+- name: 'Accessibility Screening: Avengers: Doomsday'
+  cost: $8–$10
+  ages: Teens
+  setting: Indoor
+  signup: true
+  tags:
+  - movies
+  organizer: North Bend Theatre
+  organizer_url: https://tix.northbendtheatre.com/
+  start: '2026-12-27T15:00:00-08:00'
+  end: '2026-12-27T17:30:00-08:00'
+  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
+  same_as: https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm
+  card: nbt-avengers-doomsday-acc-dec-27
+  heading_id: nbt-avengers-doomsday-acc-dec-27
+  when: Sun Dec 27 · 3:00–5:30 p.m.
+  blurbs:
+  - 'An afternoon accessibility screening of Avengers: Doomsday (PG-13) at North Bend Theatre with open
+    captions on screen plus adjusted lighting and sound levels. Tickets are $8 for youth ages 3 to 11
+    and $10 general.'
+  links:
+  - href: https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm
+    label: North Bend Theatre tickets
+  photo:
+    src: /assets/images/north-bend/nbt-avengers-doomsday.jpg
+    alt: 'Promotional poster for Avengers: Doomsday at North Bend Theatre.'
+    credit: 'Image: North Bend Theatre'
+    source: https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm
+    license: organizer
+  description: 'An afternoon accessibility screening of Avengers: Doomsday (PG-13) at North Bend Theatre
+    with open captions on screen plus adjusted lighting and sound levels. Tickets are $8 for youth ages
+    3 to 11 and $10 general.'
+  hub_blurb: Open-captioned accessibility screening with adjusted lights and sound at North Bend Theatre.
+- name: 'Free Community Matinee: Rise of the Guardians'
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  signup: true
+  tags:
+  - free
+  - movies
+  organizer: Si View Metro Parks
+  organizer_url: https://www.siviewpark.org/
+  start: '2026-12-30T11:00:00-08:00'
+  end: '2026-12-30T12:45:00-08:00'
+  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
+  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-wednesday-dec-30th-11am
+  card: nbt-rise-of-the-guardians
+  heading_id: nbt-rise-of-the-guardians
+  when: Wed Dec 30, Thu Dec 31 & Fri Jan 1 · 11:00 a.m.
+  blurbs:
+  - Three free winter break morning screenings of Rise of the Guardians (PG) at North Bend Theatre, sponsored
+    by Si View Metro Parks. Reserve free tickets online in advance.
+  links:
+  - href: https://tix.northbendtheatre.com/event/rise-of-the-guardians-wednesday-dec-30th-11am
+    label: North Bend Theatre free tickets
+  photo:
+    src: /assets/images/north-bend/nbt-rise-of-the-guardians.jpg
+    alt: Promotional poster for Rise of the Guardians at North Bend Theatre.
+    credit: 'Image: North Bend Theatre'
+    source: https://tix.northbendtheatre.com/event/rise-of-the-guardians-wednesday-dec-30th-11am
+    license: organizer
+  description: Three free winter break morning screenings of Rise of the Guardians (PG) at North Bend
+    Theatre, sponsored by Si View Metro Parks. Reserve free tickets online in advance.
+  hub_blurb: Free Si View holiday matinees of Rise of the Guardians (PG) at North Bend Theatre.
+- name: 'Free Community Matinee: Rise of the Guardians'
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  signup: true
+  tags:
+  - free
+  - movies
+  organizer: Si View Metro Parks
+  organizer_url: https://www.siviewpark.org/
+  start: '2026-12-31T11:00:00-08:00'
+  end: '2026-12-31T12:45:00-08:00'
+  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
+  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-thursday-dec-31st-11am
+  card: nbt-rise-of-the-guardians
+- name: 'Free Community Matinee: Rise of the Guardians'
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  signup: true
+  tags:
+  - free
+  - movies
+  organizer: Si View Metro Parks
+  organizer_url: https://www.siviewpark.org/
+  start: '2027-01-01T11:00:00-08:00'
+  end: '2027-01-01T12:45:00-08:00'
+  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
+  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-friday-jan-1st-11am
+  card: nbt-rise-of-the-guardians
