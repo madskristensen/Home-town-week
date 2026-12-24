@@ -77,16 +77,6 @@
   same_as: "https://downtownseattle.org/event/holiday-train-window-display/"
   tags: [christmas, free, holiday-outing]
   blurb: "A free model train window display at Pacific Place, at Sixth and Pine, viewable 24 hours a day from Nov 27 through Jan 3. It sits a block from the Westlake light rail station, across from Nordstrom."
-- name: "Holiday Magic"
-  setting: "Indoor"
-  start: "2026-12-04"
-  end: "2026-12-23"
-  place: "Washington State Fair Event Center, 110 9th Avenue SW"
-  town: Puyallup
-  drive: "about 45 min from Bellevue"
-  same_as: "https://www.thefair.com/holiday-magic/"
-  tags: [holiday-lights]
-  blurb: "A walk-through holiday festival with millions of lights, rides included with admission, an ice rink, and free Santa photos. Open 4:30–9:30 p.m. on Dec 4, 5, 6, 11, 12, 13, and 18 through 23. Not open the other days in that stretch. Ages 2 and under are free. Parking is free."
 - name: "Gnome for the Holidays"
   cost: "Free"
   setting: "Outdoor"

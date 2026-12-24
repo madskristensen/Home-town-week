@@ -286,3 +286,24 @@
   description: Teen writers ages 12 and up share and practice writing with peers in partnership with North
     Bend Art and Industry, with snacks provided. Free, meets the second Tuesday of each month.
   hub_blurb: Free monthly creative writing group with snacks for ages 12 and up at Snoqualmie Library.
+- name: "Train Shed Story Time"
+  cost: "Free"
+  ages: "All ages"
+  setting: "Indoor"
+  tags:
+  - "story-time"
+  - "free"
+  start: "2027-01-20T11:00:00-08:00"
+  end: "2027-01-20T12:00:00-08:00"
+  place: "Train Shed Exhibit Hall, 9320 Stone Quarry Road, Snoqualmie"
+  same_as: "https://trainmuseum.org/upcoming-events/"
+  card: "train-shed-story-time-jan-20"
+  heading_id: "train-shed-story-time-jan-20"
+  when: "Wed Jan 20 · 11:00 a.m."
+  blurbs:
+  - "Families hear one to three stories among the historic rail cars, then do a hands-on activity and tour the Train Shed. Free, and no ticket is needed."
+  links:
+  - href: "https://trainmuseum.org/upcoming-events/"
+    label: "Train Shed Story Time"
+  description: "Families hear one to three stories among the historic rail cars, then do a hands-on activity and tour the Train Shed. Free, and no ticket is needed."
+  hub_blurb: "Free stories, a hands-on activity, and a Train Shed tour for families."
