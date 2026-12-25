@@ -389,3 +389,28 @@
   description: Elementary school kids and older can practice reading aloud to a certified therapy dog
     at Covington Library, with an adult. Free, no registration required.
   hub_blurb: Free evening drop-in to read aloud to a certified therapy dog at Covington Library.
+- name: Chapter 1 Book Club at Covington Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - reading
+  start: '2027-01-16T13:00:00-08:00'
+  end: '2027-01-16T14:00:00-08:00'
+  place: Covington Library, 27100 164th Ave SE, Covington
+  same_as: https://kcls.bibliocommons.com/events/6a76be4b74e3b8b75db87c3e
+  card: covington-chapter-1-book-club-jan-16
+  heading_id: covington-chapter-1-book-club-jan-16
+  when: Sat Jan 16 · 1:00–2:00 p.m.
+  blurbs:
+  - Tweens ages 9 to 11 listen to the first chapter of new books and do hands-on activities inspired
+    by the stories at Covington Library. Copies are available to borrow if they want to finish reading.
+    Free.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6a76be4b74e3b8b75db87c3e
+    label: Chapter 1 Book Club
+  description: Tweens ages 9 to 11 listen to the first chapter of new books and do hands-on activities
+    inspired by the stories at Covington Library. Copies are available to borrow if they want to finish
+    reading. Free.
+  hub_blurb: Free tween book club with first-chapter read-alouds and activities at Covington Library.

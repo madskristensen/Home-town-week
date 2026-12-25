@@ -310,3 +310,27 @@
   description: Kids and teens ages 6 and older of all skill levels can drop in to play chess and learn
     from high school volunteer mentors at Renton Highlands Library. Free, no registration required.
   hub_blurb: Free drop-in chess with high school volunteer mentors for ages 6 and older.
+- name: Foosball Night for Teens at Renton Highlands Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - games
+  - teens
+  start: '2026-12-30T18:30:00-08:00'
+  end: '2026-12-30T19:30:00-08:00'
+  place: Renton Highlands Library, 2801 NE 10th St, Renton
+  same_as: https://kcls.bibliocommons.com/events/6afe436669e1ca185848e7f2
+  card: renton-highlands-foosball-night-dec-30
+  heading_id: renton-highlands-foosball-night-dec-30
+  when: Wed Dec 30 · 6:30–7:30 p.m.
+  blurbs:
+  - Teens ages 12 and older can drop in for foosball and a relaxed hangout at Renton Highlands Library.
+    Free, no registration required.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6afe436669e1ca185848e7f2
+    label: Foosball Night
+  description: Teens ages 12 and older can drop in for foosball and a relaxed hangout at Renton Highlands
+    Library. Free, no registration required.
+  hub_blurb: Free drop-in foosball night for teens ages 12 and older at Renton Highlands Library.

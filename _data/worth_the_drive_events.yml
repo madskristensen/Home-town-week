@@ -14,26 +14,6 @@
   same_as: "https://zoo.org/wildlanterns/"
   tags: [holiday-lights]
   blurb: "An evening lantern walk at Woodland Park Zoo, 4–9 p.m., last entry 8:30 p.m., from Nov 13 through Jan 17. New lantern displays and a kids interactive zone. Closed Nov 16, 17, 18, 23, 26, and 30, Dec 7, 14, 24, and 25, and Jan 4, 5, 6, 11, 12, and 13. Timed tickets. The 21+ Night Owls evenings, Nov 20, Dec 18, and Jan 2, are adults only."
-- name: "Honeytree Farm Christmas trees"
-  setting: "Outdoor"
-  start: "2026-11-27"
-  end: "2026-12-24"
-  place: "Honeytree Farm, 21606 SE Green Valley Road"
-  town: Auburn
-  drive: "about 40 min from Bellevue"
-  same_as: "https://www.honeytreefarm.com/"
-  tags: [tree-farm]
-  blurb: "A choose-and-cut tree farm that opens the day after Thanksgiving, Nov 27, at 9 a.m. Weekends run 9 a.m. until dark, and weekdays from 10 a.m. They close when the trees are gone. Santa usually visits the first two weekends, and hot cocoa is free."
-- name: "Pfaff's Christmas Trees"
-  setting: "Outdoor"
-  start: "2026-11-27"
-  end: "2026-12-24"
-  place: "Pfaff's Christmas Trees, 124th Avenue SE"
-  town: Kent
-  drive: "about 30 min from Bellevue"
-  same_as: "https://pfaffschristmastrees.com/"
-  tags: [tree-farm]
-  blurb: "Choose-and-cut and precut firs on the Kent East Hill, two miles south of Kent-Kangley Road on 124th Avenue. Open the day after Thanksgiving through Christmas Eve. Weekends 9 a.m.–6:30 p.m., weekdays 10 a.m.–6:30 p.m."
 - name: "Zoolights"
   setting: "Outdoor"
   signup: true

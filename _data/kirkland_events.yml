@@ -220,28 +220,6 @@
   description: Studio East's family musical for a cast in grades 1 through 8. James and a crew of oversized
     insects ride a magic peach across the ocean.
   hub_blurb: Studio East's family musical for a cast in grades 1 through 8.
-- name: Photos with Santa at The Village at Totem Lake
-  setting: Indoor
-  tags:
-  - santa
-  organizer: Souvenir Photograph
-  organizer_url: https://www.spphotostation.com/
-  start: '2026-11-21'
-  end: '2026-12-24'
-  place: The Village at Totem Lake, 12675 120th Ave NE, Suite 199
-  same_as: https://www.spphotostation.com/book/village-at-totem-lake
-  card: photos-with-santa-village-totem-lake
-  heading_id: photos-with-santa-village-totem-lake
-  when: Sat Nov 21 through Thu Dec 24
-  blurbs:
-  - A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online to skip
-    the line or just walk up. Print and digital packages are paid.
-  links:
-  - href: https://www.spphotostation.com/book/village-at-totem-lake
-    label: Book Santa photos
-  description: A real-bearded Santa poses for family photos in Suite 199 at The Village. Book a time online
-    to skip the line or just walk up. Print and digital packages are paid.
-  hub_blurb: Santa photos at The Village, booked ahead or walk-up.
 - name: LEGO Brick Party at Kingsgate Library
   cost: Free
   ages: Kids
