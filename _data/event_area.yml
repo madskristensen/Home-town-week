@@ -45,6 +45,7 @@ worth_the_drive:
     - Kent
     - Tacoma
     - Federal Way
+    - Everett
   venues:
     - Craven Farm
     - Bob's Corn and Pumpkin Farm
@@ -60,6 +61,7 @@ worth_the_drive:
     - Point Defiance Zoo
     - Washington State Fair
     - Pacific Bonsai Museum
+    - Imagine Children's Museum
   # Standing sources for Worth the Drive, same fields as a city source in
   # cities.yml. Do not add Seattle or other drive towns as cities there.
   sources:
@@ -80,6 +82,23 @@ worth_the_drive:
       url: "https://www.burkemuseum.org/calendar"
       type: museum
       notes: "Natural history museum at UW (4303 Memorial Way NE, Seattle). Check for Fossil Finders family days, Noon Year's Eve party, and other all-ages museum events."
+
+    - name: "Imagine Children's Museum"
+      url: "https://www.imaginecm.org/community-access-night/"
+      type: museum
+      notes: "Hands-on children's museum in downtown Everett (1502 Wall St). Third Thursday of every month is Free Community Access Night (3-7 p.m.)."
+    - name: "Seattle Center Festál"
+      url: "https://www.seattlecenter.com/events/featured-events/festal"
+      type: festival
+      notes: "Year-round series of 25 free cultural festivals at Seattle Center Armory and Fisher Pavilion, including Tết in Seattle (Vietnamese Lunar New Year)."
+    - name: "Seattle Asian Art Museum"
+      url: "https://www.seattleartmuseum.org/whats-on/events"
+      type: museum
+      notes: "Volunteer Park museum (1400 E Prospect St, Seattle). Hosts free all-ages Lunar New Year Community Celebration and family festival days."
+    - name: "Chinatown-International District BIA"
+      url: "https://www.seattlechinatownid.com/experiences/lunar-new-year"
+      type: festival
+      notes: "Annual free Lunar New Year Celebration at Hing Hay Park and S King St in Seattle with dragon and lion dances, stage performances, and a food walk."
 
 # Eastside ZIPs, including Fall City 98024, Kenmore 98028, and the enclaves.
 eastside_zips:

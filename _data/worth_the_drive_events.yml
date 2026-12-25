@@ -98,3 +98,77 @@
     source: "https://www.burkemuseum.org/calendar/fossil-finders-its-about-time-noon-years-eve-party"
     license: "organizer"
   blurb: "Drop-in fossil touch tables, dig pits, volcano hats, and a Noon Year's Eve countdown with a balloon drop and dance party starting at 11:50 a.m. Runs 10 a.m.–1 p.m. on Dec 31 (museum closes at 2 p.m.). Included with museum admission; free for Burke members."
+- name: "Free Community Access Night at Imagine Children's Museum"
+  cost: "Free"
+  setting: "Indoor"
+  start: "2027-01-21"
+  end: "2027-01-21"
+  place: "Imagine Children's Museum, 1502 Wall St"
+  town: Everett
+  drive: "about 35 min from Bellevue"
+  same_as: "https://www.imaginecm.org/community-access-night/"
+  tags: [free, museum]
+  blurb: "Explore all hands-on exhibits at Imagine Children's Museum for free on the third Thursday of the month, 3–7 p.m. on Jan 21. No admission fee for families."
+- name: "Tết in Seattle: Vietnamese Lunar New Year"
+  cost: "Free"
+  setting: "Indoor"
+  start: "2027-01-30"
+  end: "2027-01-31"
+  place: "Seattle Center Armory & Fisher Pavilion, 305 Harrison St"
+  town: Seattle
+  drive: "about 20 min from Bellevue"
+  same_as: "https://www.seattlecenter.com/events/featured-events/festal/tet-in-seattle"
+  tags: [free, lunar-new-year, festival]
+  photo:
+    src: "/assets/images/worth-the-drive/tet-in-seattle.jpg"
+    alt: "Performers wearing colorful traditional Vietnamese ao dai on stage at Tet in Seattle."
+    credit: "Photo: Seattle Center Festál"
+    source: "https://www.seattlecenter.com/events/featured-events/festal/tet-in-seattle"
+    license: "organizer"
+  blurb: "Two free days celebrating Vietnamese Lunar New Year at Seattle Center with lion dances, traditional music, an áo dài fashion show, hands-on cultural activities, and Vietnamese food vendors."
+- name: "Lunar New Year Community Celebration at Seattle Asian Art Museum"
+  cost: "Free"
+  setting: "Indoor"
+  signup: true
+  start: "2027-01-30"
+  end: "2027-01-30"
+  place: "Seattle Asian Art Museum, 1400 E Prospect St"
+  town: Seattle
+  drive: "about 20 min from Bellevue"
+  same_as: "https://www.seattleartmuseum.org/whats-on/events/lunar-new-year-community-celebration-jan-30-27"
+  tags: [free, lunar-new-year, museum]
+  blurb: "Welcome the Year of the Fire Goat at Volunteer Park, 11 a.m.–4 p.m., with outdoor lion dances (12:10 and 2:30 p.m.), live illustrated storytime (11:30 a.m. and 1 p.m.), and all-day drop-in paper crafts. Free with RSVP."
+- name: "Biodiversity Bash"
+  setting: "Indoor"
+  cost: "Free"
+  start: "2027-01-31"
+  end: "2027-01-31"
+  place: "Burke Museum, 4303 Memorial Way NE"
+  town: Seattle
+  drive: "about 20 min from Bellevue"
+  same_as: "https://www.burkemuseum.org/biodiversity-bash"
+  tags: [museum, science, nature]
+  photo:
+    src: "/assets/images/worth-the-drive/burke-biodiversity-bash.jpg"
+    alt: "A family looking at marine and forest wildlife specimens inside the Burke Museum gallery."
+    credit: "Photo: Burke Museum"
+    source: "https://www.burkemuseum.org/biodiversity-bash"
+    license: "organizer"
+  blurb: "Meet UW biology researchers and explore real scientific specimens from 10 a.m.–5 p.m., with Fossil Finders booths, Washington ecosystems, and prep-lab demonstrations. Included with museum admission; free for Burke members."
+- name: "Seattle Chinatown-International District Lunar New Year Celebration"
+  cost: "Free"
+  setting: "Outdoor"
+  start: "2027-02-27"
+  end: "2027-02-27"
+  place: "Hing Hay Park, 423 Maynard Ave S"
+  town: Seattle
+  drive: "about 20 min from Bellevue"
+  same_as: "https://www.seattlechinatownid.com/experiences/lunar-new-year"
+  tags: [free, lunar-new-year, festival]
+  photo:
+    src: "/assets/images/worth-the-drive/cid-lunar-new-year.jpg"
+    alt: "Colorful dragon and lion dancers beneath falling confetti at the Seattle Chinatown-International District Lunar New Year Celebration."
+    credit: "Photo: Chinatown-International District BIA"
+    source: "https://www.seattlechinatownid.com/experiences/lunar-new-year"
+    license: "organizer"
+  blurb: "Free annual Lunar New Year street festival at Hing Hay Park, 11 a.m.–5 p.m., with dragon and lion dances, cultural stage performances, vendor booths along S King St, and a 40+ stop neighborhood food walk."

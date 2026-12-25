@@ -599,3 +599,25 @@
     the ideas. Stay the whole time or pop in for a few minutes. Free, no registration, and little ones
     come with an adult.
   hub_blurb: An open LEGO build for kids and families at Lake Hills Library.
+- name: "Story Time at the Garden for Preschoolers"
+  cost: "Free"
+  ages: "Toddlers"
+  setting: "Indoor"
+  start: "2027-02-05T10:00:00-08:00"
+  end: "2027-02-05T10:30:00-08:00"
+  place: "Sharp Cabin, Bellevue Botanical Garden, 12001 Main St, Bellevue"
+  same_as: "https://bellevuebotanical.org/series/story-time-at-the-garden-for-preschoolers/"
+  card: "bbg-storytime-preschoolers-2027-02-05"
+  heading_id: "bbg-storytime-preschoolers-2027-02-05"
+  when: "Fri Feb 5 · 10:00–10:30 a.m."
+  tags:
+  - "free"
+  - "nature"
+  - "storytime"
+  blurbs:
+  - "Garden-themed picture books and a brief hands-on activity for preschoolers and their grown-ups in the Sharp Cabin at Bellevue Botanical Garden. Free, drop in, no registration required."
+  description: "Garden-themed picture books and a brief hands-on activity for preschoolers and their grown-ups in the Sharp Cabin at Bellevue Botanical Garden. Free, drop in, no registration required."
+  hub_blurb: "Free preschool story time and garden activity in the Sharp Cabin."
+  links:
+  - href: "https://bellevuebotanical.org/series/story-time-at-the-garden-for-preschoolers/"
+    label: "Bellevue Botanical Garden"
