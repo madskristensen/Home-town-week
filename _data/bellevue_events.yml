@@ -53,30 +53,6 @@
     nightly. Kids 10 and under are free, and the event is closed on Christmas Day.
   hub_blurb: Garden d'Lights is a ticketed after-dark walk through Bellevue Botanical Garden, with lights
     shaped into plants, animals, and waterfalls.
-- name: LEGO Brick Builders at Bellevue Library
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - lego
-  start: '2026-12-23T13:30:00-08:00'
-  end: '2026-12-30T14:30:00-08:00'
-  place: Bellevue Library, 1111 110th Ave NE, Bellevue
-  same_as: https://kcls.bibliocommons.com/events/6a921fad2dac6e0037228092
-  card: bellevue-lego-brick-builders-dec-16
-  heading_id: bellevue-lego-brick-builders-dec-16
-  when: Wed Dec 23 and 30 · 1:30–2:30 p.m.
-  blurbs:
-  - 'A relaxed LEGO open house at the Bellevue Library: the library brings the bricks, kids bring the
-    ideas. Pop in for a few minutes or stay the hour. Free, no registration, kids come with an adult.'
-  links:
-  - href: https://kcls.bibliocommons.com/events/6a921fad2dac6e0037228092
-    label: LEGO Brick Builders
-  description: 'A relaxed LEGO open house at the Bellevue Library: the library brings the bricks, kids
-    bring the ideas. Pop in for a few minutes or stay the hour. Free, no registration, kids come with
-    an adult.'
-  hub_blurb: Free drop-in LEGO building at the Bellevue Library.
 - name: Bellevue Downtown Ice Rink
   cost: $12
   setting: Outdoor

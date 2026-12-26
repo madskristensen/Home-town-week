@@ -106,12 +106,11 @@
   same_as: "https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef1"
   card: "playdate-library-mercer-island-dec-22"
   heading_id: "playdate-library-mercer-island-dec-22"
-  heading_id: "playdate-library-mercer-island-dec-22"
-  when: "Tue Dec 22 and Dec 29 · 10:00–11:00 a.m."
+  when: "Tue Dec 29 · 10:00–11:00 a.m."
   blurbs:
   - "Play-centered drop-in time for newborns to age 5 and their grown-ups, with older siblings welcome. Meet other families over winter break. Free, no registration."
   links:
-  - href: "https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef0"
+  - href: "https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef1"
     label: "Playdate at the Library"
   description: "Play-centered drop-in time for newborns to age 5 and their grown-ups, with older siblings welcome. Meet other families over winter break. Free, no registration."
   hub_blurb: "Drop-in play for newborns to age 5 at the library."
