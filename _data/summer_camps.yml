@@ -573,3 +573,22 @@
   source: "https://www.mercerisland.gov/parksrec/page/summer-camps-0"
   source_label: "City page"
   last_verified: "2026-10-03"
+- id: cougar-mountain-stables
+  name: Cougar Mountain Stables horse and farm camps
+  town: renton
+  type: outdoor
+  age_groups: [preschool, kids, tweens, teens]
+  age_label: "Ages 5 to 15, depending on program"
+  day_label: "Full day, half day, and day passes"
+  full_day: true
+  location: "15019 SE May Valley Rd, Renton"
+  lat: 47.515539
+  lng: -122.139745
+  weeks: "Monday through Thursday camp weeks in summer 2027"
+  hint: "Riding, horse care, farm animals, crafts, and outdoor play. Week camps run Monday to Thursday, 9 a.m. to 3 p.m. Half day is 9 a.m. to noon, and day passes are 10 a.m. to 2 p.m. 2027 registration opens January 1."
+  confirmed_2027: true
+  reg_on: "2027-01-01"
+  on_signup_list: true
+  source: "https://www.cougarmountainstables.com/camp"
+  source_label: "Camp page"
+  last_verified: "2026-12-26"
