@@ -56,28 +56,30 @@
         </label>
 
         <label class="camp-field">
+          <span class="camp-field-label">Group by</span>
+          <select id="camp-group" class="camp-select">
+            <option value="town" selected>City</option>
+            <option value="type">Category</option>
+            <option value="signup">Sign-up</option>
+            <option value="ages">Ages</option>
+            <option value="distance">Distance</option>
+          </select>
+        </label>
+
+        <label class="camp-field">
           <span class="camp-field-label">Sort by</span>
           <select id="camp-sort" class="camp-select">
             <option value="signup">Sign-up date</option>
             <option value="name">Name (A-Z)</option>
           </select>
         </label>
+      </div>
 
+      <div class="camp-check-row">
         <label class="camp-check-field">
           <input type="checkbox" id="camp-filter-fullday">
           <span>Full-day only</span>
         </label>
-      </div>
-
-      <div class="camp-group-row">
-        <span class="camp-group-label" id="camp-group-label">Group by</span>
-        <div class="camp-group-pills" role="group" aria-labelledby="camp-group-label">
-          <button type="button" class="camp-pill" data-group="town" aria-pressed="true">City</button>
-          <button type="button" class="camp-pill" data-group="type" aria-pressed="false">Category</button>
-          <button type="button" class="camp-pill" data-group="signup" aria-pressed="false">Sign-up</button>
-          <button type="button" class="camp-pill" data-group="ages" aria-pressed="false">Ages</button>
-          <button type="button" class="camp-pill" data-group="distance" aria-pressed="false">Distance</button>
-        </div>
       </div>
     </div>
 

@@ -8,8 +8,8 @@
 (function () {
   var root = document.querySelector(".camp-directory");
   var host = document.getElementById("camp-groups");
-  var pills = root ? root.querySelector(".camp-group-pills") : null;
-  if (!root || !host || !pills) return;
+  var groupEl = document.getElementById("camp-group");
+  if (!root || !host || !groupEl) return;
 
   var searchEl = document.getElementById("camp-search");
   var townEl = document.getElementById("camp-filter-town");
@@ -337,12 +337,6 @@
     document.dispatchEvent(new CustomEvent("rows-regrouped"));
   }
 
-  function pressPill(mode) {
-    Array.prototype.forEach.call(pills.querySelectorAll(".camp-pill"), function (p) {
-      p.setAttribute("aria-pressed", p.getAttribute("data-group") === mode ? "true" : "false");
-    });
-  }
-
   function resetAll() {
     if (searchEl) searchEl.value = "";
     if (townEl) townEl.value = "";
@@ -409,30 +403,29 @@
     updateToggleAllLabel(Array.prototype.slice.call(host.querySelectorAll(".camp-town")));
   });
 
-  pills.addEventListener("click", function (event) {
-    var pill = event.target.closest ? event.target.closest(".camp-pill") : null;
-    if (!pill || pill.getAttribute("aria-pressed") === "true") return;
-    var mode = pill.getAttribute("data-group");
+  groupEl.addEventListener("change", function () {
+    var mode = groupEl.value || "town";
     if (noteEl) noteEl.textContent = "";
     if (mode !== "distance") {
       currentGroup = mode;
-      pressPill(mode);
       render();
       return;
     }
-    pill.disabled = true;
+    var prevGroup = currentGroup;
+    groupEl.disabled = true;
+    if (noteEl) noteEl.textContent = "Finding your location...";
     window.nearMe(function (here) {
-      pill.disabled = false;
+      groupEl.disabled = false;
       if (here) {
         currentHere = here;
         currentGroup = "distance";
-        pressPill("distance");
+        if (noteEl) noteEl.textContent = "";
         render();
         return;
       }
       if (noteEl) noteEl.textContent = "Location is off, so the list stays by city.";
-      currentGroup = "town";
-      pressPill("town");
+      currentGroup = prevGroup === "distance" ? "town" : prevGroup;
+      groupEl.value = currentGroup;
       render();
     });
   });

@@ -355,11 +355,13 @@
   accent-color: var(--forest);
 }
 
-.camp-controls .camp-group-row {
-  margin-top: 0.65rem;
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--rule);
-  align-items: center;
+.camp-check-row {
+  margin-top: 0.45rem;
+}
+
+.camp-select:disabled {
+  opacity: 0.6;
+  cursor: progress;
 }
 
 .camp-status-bar {
