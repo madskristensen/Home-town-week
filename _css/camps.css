@@ -262,7 +262,7 @@
 /* Search, combinable filters, sort, and collapsible group controls */
 .camp-controls {
   margin: 0 0 0.85rem;
-  padding: 0.75rem 0.85rem;
+  padding: 0.65rem 0.75rem;
   border: 1px solid var(--rule);
   border-radius: calc(var(--radius) + 2px);
   background: var(--sheet);
@@ -275,6 +275,7 @@
 }
 
 .camp-search-input {
+  width: 100%;
   flex: 1 1 auto;
   min-width: 0;
   box-sizing: border-box;
@@ -290,64 +291,23 @@
 
 .camp-search-input:focus-visible,
 .camp-select:focus-visible,
-.camp-filter-toggle:focus-visible,
 .camp-action-btn:focus-visible,
 .camp-group-toggle:focus-visible {
   outline: var(--focus-ring);
   outline-offset: 2px;
 }
 
-.camp-filter-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  flex: 0 0 auto;
-  min-height: 2.35rem;
-  padding: 0 0.75rem;
-  border: 1px solid var(--btn-bg);
-  border-radius: var(--radius);
-  background: transparent;
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 0.84rem;
-  font-weight: 650;
-  cursor: pointer;
-}
-
-.camp-filter-toggle[aria-expanded="true"] {
-  background: var(--btn-bg);
-  color: var(--btn-ink);
-}
-
-.camp-filter-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 1.2rem;
-  height: 1.2rem;
-  padding: 0 0.25rem;
-  border-radius: 999px;
-  background: var(--forest);
-  color: #fff;
-  font-size: 0.72rem;
-  font-weight: 700;
-}
-
 .camp-filter-panel {
-  display: none;
-  margin-top: 0.7rem;
-  padding-top: 0.65rem;
-  border-top: 1px solid var(--rule);
-}
-
-.camp-filter-panel.is-open {
   display: block;
+  margin-top: 0.55rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--rule);
 }
 
 .camp-filter-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.5rem 0.6rem;
+  gap: 0.45rem 0.5rem;
   align-items: end;
 }
 
@@ -497,24 +457,4 @@
 
 .camp-list[hidden] {
   display: none;
-}
-
-@media (min-width: 42rem) {
-  .camp-filter-toggle {
-    display: none;
-  }
-
-  .camp-filter-panel {
-    display: block;
-  }
-
-  .camp-filter-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 56rem) {
-  .camp-filter-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr)) auto;
-  }
 }

@@ -23,9 +23,6 @@
   var toggleAllEl = document.getElementById("camp-toggle-all");
   var emptyEl = document.getElementById("camp-empty");
   var emptyResetEl = document.getElementById("camp-empty-reset");
-  var filterToggleEl = document.getElementById("camp-filter-toggle");
-  var filterPanelEl = document.getElementById("camp-filter-panel");
-  var filterBadgeEl = document.getElementById("camp-filter-badge");
   var noteEl = root.querySelector(".camp-geo-note");
   var holdEl = document.getElementById("camp-sponsor-hold");
 
@@ -326,14 +323,6 @@
     var hasActive = fCount > 0 || tokens.length > 0;
 
     if (clearEl) clearEl.hidden = !hasActive;
-    if (filterBadgeEl) {
-      if (fCount > 0) {
-        filterBadgeEl.textContent = String(fCount);
-        filterBadgeEl.hidden = false;
-      } else {
-        filterBadgeEl.hidden = true;
-      }
-    }
     if (emptyEl) emptyEl.hidden = matched.length > 0;
 
     if (countEl) {
@@ -387,14 +376,6 @@
   });
   if (clearEl) clearEl.addEventListener("click", resetAll);
   if (emptyResetEl) emptyResetEl.addEventListener("click", resetAll);
-
-  if (filterToggleEl && filterPanelEl) {
-    filterToggleEl.addEventListener("click", function () {
-      var open = filterToggleEl.getAttribute("aria-expanded") === "true";
-      filterToggleEl.setAttribute("aria-expanded", open ? "false" : "true");
-      filterPanelEl.classList.toggle("is-open", !open);
-    });
-  }
 
   if (toggleAllEl) {
     toggleAllEl.addEventListener("click", function () {
