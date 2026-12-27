@@ -403,3 +403,110 @@ figure.sponsor-preview > figcaption.sponsor-preview-label {
 .sponsor-preview .camp-sponsored {
   max-width: 24rem;
 }
+
+/* 2027 Summer camps spotlight, anchor offsets, and numbered steps */
+.partner-group[id],
+.prose h2[id],
+.prose h3[id] {
+  scroll-margin-top: 1.25rem;
+}
+
+.partner-group-spotlight {
+  padding: 1.15rem 1.2rem 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--forest) 26%, var(--rule));
+  border-radius: calc(var(--radius) + 6px);
+  background: color-mix(in srgb, var(--forest) 4%, var(--sheet));
+}
+
+.partner-group-spotlight > h3 {
+  margin-top: 0;
+}
+
+.partner-camp-points {
+  margin: 0.7rem 0 0.9rem;
+  padding-left: 1.15rem;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.partner-camp-points li + li {
+  margin-top: 0.3rem;
+}
+
+.partner-options > li:has(.partner-popular-badge) {
+  grid-template-areas:
+    "badge price"
+    "name price"
+    "meta price";
+}
+
+.partner-badge-subtle {
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  color: var(--ink);
+}
+
+.sponsor-preview + .sponsor-preview {
+  margin-top: 0.85rem;
+}
+
+.sponsor-preview .camp-season-sponsor {
+  margin: 0;
+}
+
+.partner-steps {
+  counter-reset: partner-step;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+}
+
+.partner-steps > li {
+  counter-increment: partner-step;
+  position: relative;
+  margin: 0;
+  padding: 0.8rem 0.95rem 0.8rem 2.75rem;
+  border: 1px solid var(--rule);
+  border-radius: calc(var(--radius) + 2px);
+  background: var(--sheet);
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
+.partner-steps > li strong {
+  color: var(--ink);
+}
+
+.partner-steps > li::before {
+  content: counter(partner-step);
+  position: absolute;
+  left: 0.85rem;
+  top: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--forest) 14%, transparent);
+  color: var(--forest);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+@media (max-width: 40rem) {
+  .partner-group-spotlight {
+    padding: 0.95rem 0.9rem 1.05rem;
+  }
+
+  .partner-options > li:has(.partner-popular-badge) {
+    grid-template-areas:
+      "badge"
+      "name"
+      "meta"
+      "price";
+  }
+}
