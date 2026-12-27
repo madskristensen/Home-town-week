@@ -1,8 +1,9 @@
-/* One camp list. Town groups are the HTML. The pills rearrange
-   those rows on click, so the first paint is Town. */
+/* One camp list. Town groups are the HTML. Shared with birthday, market,
+   and playground directories, so summer-camp-only layout tweaks are scoped
+   to .camp-directory-main or dedicated classes. */
 
 .camps-page .camp-directory {
-  margin-top: 1rem;
+  margin-top: 0.75rem;
 }
 
 .camps-page .camp-tips {
@@ -43,15 +44,15 @@
 .camp-pill {
   flex: 0 0 auto;
   box-sizing: border-box;
-  min-height: 1.9rem;
+  min-height: 2.2rem;
   margin: 0;
-  padding: 0 0.55rem;
+  padding: 0 0.65rem;
   border: 1px solid var(--btn-bg);
   border-radius: var(--pill);
   background: transparent;
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 0.78rem;
+  font-size: 0.82rem;
   font-weight: 650;
   line-height: 1.2;
   white-space: nowrap;
@@ -79,22 +80,38 @@
 }
 
 .camp-list {
-  margin: 0.35rem 0 0;
+  margin: 0.25rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.camp-list > li {
+.camp-list > li:not(.camp-sponsored) {
   margin: 0;
-  padding: 0.85rem 0.1rem 0.9rem;
+  padding: 0.8rem 0.15rem 0.85rem;
   background: none;
   border: 0;
   border-bottom: 1px solid var(--rule);
   border-radius: 0;
 }
 
-.camp-list > li:last-child {
+.camp-list > li:not(.camp-sponsored):last-child {
   border-bottom: 0;
+}
+
+.camp-directory-main .camp-row {
+  position: relative;
+  border-radius: var(--radius);
+  transition: background-color 0.12s ease;
+}
+
+.camp-directory-main .camp-row:hover {
+  background: var(--wash);
+}
+
+.camp-directory-main .camp-row .camp-name-line a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
 .camp-name-line a {
@@ -106,7 +123,25 @@
 .camp-name-line a:hover,
 .camp-name-line a:focus-visible {
   text-decoration: underline;
-  text-underline-offset: 0.08em;
+  text-underline-offset: 0.1em;
+}
+
+.camp-name-line a:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.camp-ext {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 0.84em;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.camp-name-line a:hover .camp-ext,
+.camp-name-line a:focus-visible .camp-ext {
+  color: var(--forest);
 }
 
 .camp-name-line,
@@ -121,21 +156,85 @@
   line-height: 1.3;
 }
 
-.camp-meta,
-.camp-signup {
-  margin-top: 0.12rem;
+.camp-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.18rem 0.4rem;
+  margin-top: 0.22rem;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 400;
   line-height: 1.35;
 }
 
+.camp-cat {
+  display: inline-block;
+  padding: 0.05rem 0.45rem;
+  border-radius: var(--pill);
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  color: var(--ink);
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.camp-meta-core + .camp-meta-town::before,
+.camp-meta-town + .row-miles::before,
+.camp-meta-core + .row-miles::before {
+  content: "·";
+  margin-right: 0.4rem;
+  color: var(--muted);
+}
+
+.camp-directory-main[data-group="town"] .camp-meta-town {
+  display: none;
+}
+
+.camp-signup {
+  margin-top: 0.22rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.camp-signup.camp-status-open {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0.12rem 0.52rem;
+  border-radius: var(--pill);
+  background: color-mix(in srgb, var(--forest) 14%, var(--sheet));
+  color: var(--forest-deep);
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.camp-signup.camp-status-dated {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0.12rem 0.52rem;
+  border-radius: var(--pill);
+  background: color-mix(in srgb, var(--gold) 14%, var(--sheet));
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.camp-signup.camp-status-tba {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
 .camp-town {
-  margin-top: 1.15rem;
+  margin-top: 1.05rem;
 }
 
 .camp-town .camp-town-title {
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.25rem;
   color: var(--ink);
   font-size: 1.15rem;
   font-weight: 650;
@@ -151,15 +250,87 @@
   display: none;
 }
 
+/* Upgraded seasonal guide sponsor banner (shown only when configured) */
+.camp-season-sponsor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.85rem;
+  margin: 0.75rem 0 0;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--forest) 34%, var(--rule));
+  border-left: 4px solid var(--forest);
+  border-radius: calc(var(--radius) + 3px);
+  background: color-mix(in srgb, var(--forest) 7%, var(--sheet));
+}
+
+.camp-season-logo {
+  flex: 0 0 auto;
+  max-height: 2.25rem;
+  max-width: 7rem;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.camp-season-body {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.camp-season-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.camp-season-line .sponsor-mark {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--pill);
+  background: color-mix(in srgb, var(--forest) 16%, var(--sheet));
+  color: var(--forest-deep);
+  letter-spacing: 0.07em;
+}
+
+.camp-season-line a {
+  color: var(--ink);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.camp-season-line a:hover,
+.camp-season-line a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.08em;
+}
+
+.camp-season-blurb {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+/* Enhanced sponsored camp / birthday card */
+.camp-list > li.camp-sponsored,
 .camp-sponsored {
-  margin: 0 0 0.85rem;
+  margin: 0.25rem 0 0.75rem;
   padding: 0.9rem 1rem 1rem 1.05rem;
   border: 1px solid color-mix(in srgb, var(--forest) 38%, var(--rule));
   border-left: 4px solid var(--forest);
   border-radius: calc(var(--radius) + 4px);
   background: color-mix(in srgb, var(--forest) 8%, var(--sheet));
   box-shadow: none;
-  break-inside: avoid;
+}
+
+.camp-list > li.camp-sponsored:last-child {
+  border-bottom: 1px solid color-mix(in srgb, var(--forest) 38%, var(--rule));
 }
 
 .camp-sponsored .sponsor-mark {
@@ -167,8 +338,8 @@
   align-items: center;
   width: fit-content;
   margin: 0 0 0.45rem;
-  padding: 0.28rem 0.58rem;
-  border-radius: 999px;
+  padding: 0.24rem 0.55rem;
+  border-radius: var(--pill);
   background: color-mix(in srgb, var(--forest) 16%, var(--sheet));
   color: var(--forest-deep);
   letter-spacing: 0.07em;
@@ -208,6 +379,7 @@
 }
 
 .sponsor-preview .camp-list {
+  display: block;
   margin-top: 0.15rem;
 }
 
@@ -221,25 +393,28 @@
 
 .sponsor-preview .camp-meta,
 .sponsor-preview .camp-signup {
-  margin-top: 0.12rem;
+  margin-top: 0.18rem;
 }
 
 .sponsor-preview .camp-blurb {
-  margin-top: 0.28rem;
+  margin-top: 0.3rem;
 }
 
+/* Desktop 2-column CSS Grid (left-to-right flow) */
 @media (min-width: 42rem) {
   .camp-list {
-    columns: 2;
-    column-gap: 0.7rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.4rem;
+    align-items: start;
   }
 
-  .camp-list > li {
-    break-inside: avoid;
+  .camp-list > li:not(.camp-sponsored):last-child {
+    border-bottom: 1px solid var(--rule);
   }
 
   .sponsor-preview .camp-list {
-    columns: 1;
+    display: block;
   }
 }
 
@@ -261,10 +436,10 @@
 
 /* Search, combinable filters, sort, and collapsible group controls */
 .camp-controls {
-  margin: 0 0 0.85rem;
-  padding: 0.65rem 0.75rem;
+  margin: 0 0 0.7rem;
+  padding: 0.55rem 0.65rem;
   border: 1px solid var(--rule);
-  border-radius: calc(var(--radius) + 2px);
+  border-radius: calc(var(--radius) + 3px);
   background: var(--sheet);
 }
 
@@ -279,14 +454,14 @@
   flex: 1 1 auto;
   min-width: 0;
   box-sizing: border-box;
-  min-height: 2.35rem;
+  min-height: 2.65rem;
   padding: 0.4rem 0.7rem;
-  border: 1px solid var(--rule);
+  border: 1px solid color-mix(in srgb, var(--border-strong) 65%, var(--rule));
   border-radius: var(--radius);
-  background: var(--bg, #fff);
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 0.94rem;
+  font-size: 1rem;
 }
 
 .camp-search-input:focus-visible,
@@ -299,22 +474,22 @@
 
 .camp-filter-panel {
   display: block;
-  margin-top: 0.55rem;
-  padding-top: 0.55rem;
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
   border-top: 1px solid var(--rule);
 }
 
 .camp-filter-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.45rem 0.5rem;
+  gap: 0.4rem 0.5rem;
   align-items: end;
 }
 
 .camp-field {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.16rem;
   min-width: 0;
 }
 
@@ -328,35 +503,60 @@
 .camp-select {
   width: 100%;
   box-sizing: border-box;
-  min-height: 2.1rem;
+  min-height: 2.6rem;
   padding: 0.25rem 0.45rem;
-  border: 1px solid var(--rule);
+  border: 1px solid color-mix(in srgb, var(--border-strong) 65%, var(--rule));
   border-radius: var(--radius);
-  background: var(--bg, #fff);
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 0.84rem;
+  font-size: 1rem;
+}
+
+.camp-select.is-active,
+.camp-search-input.is-active {
+  border-color: var(--forest);
+  background: color-mix(in srgb, var(--forest) 6%, var(--sheet));
+}
+
+@media (min-width: 42rem) {
+  .camp-search-input {
+    min-height: 2.45rem;
+    font-size: 0.94rem;
+  }
+
+  .camp-select {
+    min-height: 2.3rem;
+    font-size: 0.88rem;
+  }
+
+  .camp-filter-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 58rem) {
+  .camp-filter-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
 }
 
 .camp-check-field {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  min-height: 2.1rem;
+  gap: 0.35rem;
+  min-height: 2.2rem;
   color: var(--ink);
   font-size: 0.84rem;
   font-weight: 600;
+  white-space: nowrap;
   cursor: pointer;
 }
 
 .camp-check-field input {
-  width: 1rem;
-  height: 1rem;
+  width: 1.05rem;
+  height: 1.05rem;
   accent-color: var(--forest);
-}
-
-.camp-check-row {
-  margin-top: 0.45rem;
 }
 
 .camp-select:disabled {
@@ -369,10 +569,17 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.4rem 0.75rem;
-  margin-top: 0.6rem;
-  padding-top: 0.55rem;
+  gap: 0.3rem 0.75rem;
+  margin-top: 0.45rem;
+  padding-top: 0.4rem;
   border-top: 1px solid var(--rule);
+}
+
+.camp-status-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.85rem;
 }
 
 .camp-results-count {
@@ -385,16 +592,19 @@
 .camp-status-actions {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.75rem;
 }
 
 .camp-action-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
   padding: 0.15rem 0;
   border: 0;
   background: none;
-  color: var(--forest-deep, var(--ink));
+  color: var(--forest-deep);
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-weight: 650;
   text-decoration: underline;
   text-underline-offset: 0.14em;
@@ -422,12 +632,33 @@
   margin: 0 0 0.6rem;
 }
 
+.camp-empty-provider {
+  margin: 0.85rem 0 0;
+  font-size: 0.84rem;
+}
+
+.camp-provider-note {
+  margin: 1.35rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.camp-provider-note a,
+.camp-empty-provider a {
+  color: var(--forest-deep);
+  font-weight: 600;
+}
+
 .camp-group-toggle {
   display: flex;
   align-items: center;
   gap: 0.3rem;
   width: 100%;
-  padding: 0.25rem 0;
+  min-height: 2.75rem;
+  padding: 0.3rem 0;
   border: 0;
   border-bottom: 1px solid var(--rule);
   background: none;

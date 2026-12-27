@@ -14,14 +14,31 @@
 {%- endif -%}
 {%- if season_slot.size > 0 -%}
 {%- assign season_pack = site.data.sponsors.seasons[season_slot] -%}
-{%- assign season_kind = "" -%}
-{%- if page.camps -%}{%- assign season_kind = "camp-season-sponsor" -%}{%- endif -%}
-{%- include sponsor-line.html name=season_pack.name url=season_pack.url kind=season_kind -%}
-{%- unless page.camps -%}
+{%- if page.camps -%}
+{%- assign sp_name = season_pack.name | append: "" | strip -%}
+{%- assign sp_url = season_pack.url | append: "" | strip -%}
+{%- if sp_name.size > 0 and sp_url.size > 0 -%}
+{%- assign sp_blurb = season_pack.blurb | append: "" | strip -%}
+{%- assign sp_logo = season_pack.logo | append: "" | strip -%}
+{%- assign sp_logo_alt = season_pack.logo_alt | append: "" | strip -%}
+<aside class="camp-season-sponsor" aria-label="Guide sponsor">
+  {%- if sp_logo.size > 0 -%}
+  <img class="camp-season-logo" src="{{ sp_logo | relative_url }}" alt="{{ sp_logo_alt | default: sp_name | escape }}" loading="lazy" decoding="async">
+  {%- endif -%}
+  <div class="camp-season-body">
+    <p class="camp-season-line"><span class="sponsor-mark">Sponsored</span> <a href="{{ sp_url }}" rel="sponsored">{{ sp_name | escape }}<span class="camp-ext" aria-hidden="true"> &#8599;</span></a></p>
+    {%- if sp_blurb.size > 0 -%}
+    <p class="camp-season-blurb">{{ sp_blurb | escape }}</p>
+    {%- endif -%}
+  </div>
+</aside>
+{%- endif -%}
+{%- else -%}
+{%- include sponsor-line.html name=season_pack.name url=season_pack.url kind="" -%}
 {%- assign season_cards = season_pack.cards -%}
 {%- assign season_card_count = season_cards | size -%}
 {%- if season_card_count > 0 -%}
 {%- include card-grid.html events=season_cards show_city=true eager=1 -%}
 {%- endif -%}
-{%- endunless -%}
+{%- endif -%}
 {%- endif -%}

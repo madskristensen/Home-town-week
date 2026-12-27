@@ -1,7 +1,7 @@
 {%- comment -%}
-  Client-side search, combinable filters, grouping, sorting, and collapsible
-  groups for /summer-camps/. Preserves all static rows, #id anchors, and
-  sponsored card metadata (never drops sponsored rows on filter/regroup).
+  Client-side search, combinable filters, grouping, sorting, URL state, and
+  collapsible groups for /summer-camps/. Preserves all static rows, #id anchors,
+  and sponsored card metadata (never drops sponsored rows on filter/regroup).
 {%- endcomment -%}
 {%- include near-me.html -%}
 <script>
@@ -55,6 +55,101 @@
   var currentHere = null;
   var collapsedMap = Object.create(null);
 
+  function hasOption(selectEl, val) {
+    if (!selectEl || !val) return false;
+    for (var i = 0; i < selectEl.options.length; i++) {
+      if (selectEl.options[i].value === val) return true;
+    }
+    return false;
+  }
+
+  function readUrlState() {
+    if (typeof URLSearchParams === "undefined") return false;
+    var params = new URLSearchParams(window.location.search);
+    var changed = false;
+
+    var q = params.get("q");
+    if (q && searchEl) {
+      searchEl.value = q;
+      changed = true;
+    }
+    var town = params.get("town");
+    if (hasOption(townEl, town)) {
+      townEl.value = town;
+      changed = true;
+    }
+    var type = params.get("type");
+    if (hasOption(typeEl, type)) {
+      typeEl.value = type;
+      changed = true;
+    }
+    var age = params.get("age");
+    if (hasOption(ageEl, age)) {
+      ageEl.value = age;
+      changed = true;
+    }
+    var status = params.get("status");
+    if (hasOption(statusEl, status)) {
+      statusEl.value = status;
+      changed = true;
+    }
+    if (params.get("fullday") === "1" && fullEl) {
+      fullEl.checked = true;
+      changed = true;
+    }
+    var group = params.get("group");
+    if (group && group !== "distance" && hasOption(groupEl, group)) {
+      groupEl.value = group;
+      currentGroup = group;
+      changed = true;
+    }
+    var sort = params.get("sort");
+    if (hasOption(sortEl, sort)) {
+      sortEl.value = sort;
+      changed = true;
+    }
+    return changed;
+  }
+
+  function syncUrlState() {
+    if (typeof URLSearchParams === "undefined" || !window.history || !window.history.replaceState) return;
+    var params = new URLSearchParams(window.location.search);
+    var managed = ["q", "town", "type", "age", "status", "fullday", "group", "sort"];
+    managed.forEach(function (k) { params.delete(k); });
+
+    var q = searchEl ? searchEl.value.trim() : "";
+    if (q) params.set("q", q);
+    if (townEl && townEl.value) params.set("town", townEl.value);
+    if (typeEl && typeEl.value) params.set("type", typeEl.value);
+    if (ageEl && ageEl.value) params.set("age", ageEl.value);
+    if (statusEl && statusEl.value) params.set("status", statusEl.value);
+    if (fullEl && fullEl.checked) params.set("fullday", "1");
+    if (currentGroup && currentGroup !== "town" && currentGroup !== "distance") {
+      params.set("group", currentGroup);
+    }
+    if (sortEl && sortEl.value && sortEl.value !== "signup") {
+      params.set("sort", sortEl.value);
+    }
+
+    var qs = params.toString();
+    var nextUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
+    var curUrl = window.location.pathname + window.location.search + window.location.hash;
+    if (nextUrl !== curUrl) {
+      try {
+        window.history.replaceState(null, "", nextUrl);
+      } catch (e) {}
+    }
+  }
+
+  function updateActiveHighlights() {
+    if (searchEl) searchEl.classList.toggle("is-active", searchEl.value.trim().length > 0);
+    [townEl, typeEl, ageEl, statusEl].forEach(function (el) {
+      if (el) el.classList.toggle("is-active", !!el.value);
+    });
+    if (groupEl) groupEl.classList.toggle("is-active", currentGroup !== "town");
+    if (sortEl) sortEl.classList.toggle("is-active", sortEl.value !== "signup");
+  }
+
   function sortRows(list) {
     var mode = sortEl ? sortEl.value : "signup";
     return list.slice().sort(function (a, b) {
@@ -103,8 +198,6 @@
 
   function clearMiles() {
     Array.prototype.forEach.call(root.querySelectorAll(".row-miles"), function (span) {
-      var dot = span.previousSibling;
-      if (dot && dot.nodeType === 3 && dot.nodeValue === " · ") dot.remove();
       span.remove();
     });
     Array.prototype.forEach.call(root.querySelectorAll("[data-made]"), function (made) {
@@ -166,8 +259,6 @@
     var attr = "data-" + mode;
     var map = Object.create(null);
     var keys = [];
-    // Include BOTH free and sponsored rows when building groups so a sponsored
-    // row never vanishes even if it is the only camp in that group.
     matched.forEach(function (row) {
       var order = row.getAttribute(attr + "-order") || "999";
       var val = row.getAttribute(attr) || "other";
@@ -240,13 +331,16 @@
   }
 
   function buildByDistance(matched, here) {
-    var near = [];
-    var rest = [];
+    var nearFree = [];
+    var nearAds = [];
+    var restFree = [];
+    var restAds = [];
     matched.forEach(function (row) {
       var lat = parseFloat(row.getAttribute("data-lat"));
       var lng = parseFloat(row.getAttribute("data-lng"));
       if (isNaN(lat) || isNaN(lng)) {
-        rest.push(row);
+        if (row._isSponsored) restAds.push(row);
+        else restFree.push(row);
         return;
       }
       row._miles = window.milesTo(here, lat, lng);
@@ -261,18 +355,25 @@
       if (meta) {
         var span = document.createElement("span");
         span.className = "row-miles";
-        span.textContent = row._miles.toFixed(1) + " mi";
-        if (meta.textContent.trim()) meta.appendChild(document.createTextNode(" · "));
+        var prefix = row.getAttribute("data-approx") === "1" ? "~" : "";
+        span.textContent = prefix + row._miles.toFixed(1) + " mi";
         meta.appendChild(span);
       }
-      near.push(row);
+      if (row._isSponsored) nearAds.push(row);
+      else nearFree.push(row);
     });
-    near.sort(function (a, b) {
+    function byMiles(a, b) {
       return a._miles - b._miles || (a.getAttribute("data-name-sort") || "").localeCompare(b.getAttribute("data-name-sort") || "");
-    });
+    }
+    nearFree.sort(byMiles);
+    nearAds.sort(byMiles);
     var blocks = [];
-    if (near.length) blocks.push(makeSection("near-you", "Closest to you", near, []));
-    if (rest.length) blocks.push(makeSection("no-address", root.getAttribute("data-no-address") || "No fixed address", sortRows(rest), []));
+    if (nearFree.length || nearAds.length) {
+      blocks.push(makeSection("near-you", "Closest to you", nearFree, nearAds));
+    }
+    if (restFree.length || restAds.length) {
+      blocks.push(makeSection("no-address", root.getAttribute("data-no-address") || "No fixed address", sortRows(restFree), sortRows(restAds)));
+    }
     return blocks;
   }
 
@@ -288,9 +389,31 @@
     toggleAllEl.textContent = allCollapsed ? "Expand all" : "Collapse all";
   }
 
-  function render() {
+  function applyDefaultAgeCollapse(blocks) {
+    if (currentGroup !== "ages") return;
+    if (ageEl && ageEl.value) return;
+    blocks.forEach(function (sec, idx) {
+      var collapse = idx > 0;
+      if (collapse) collapsedMap[sec.id] = true;
+      else delete collapsedMap[sec.id];
+      sec.classList.toggle("is-collapsed", collapse);
+      var btn = sec.querySelector(".camp-group-toggle");
+      var ul = sec.querySelector(".camp-list");
+      if (btn) btn.setAttribute("aria-expanded", collapse ? "false" : "true");
+      if (ul) ul.hidden = collapse;
+    });
+  }
+
+  function render(opts) {
+    opts = opts || {};
     dropClones();
     clearMiles();
+
+    if (opts.autoExpand) {
+      collapsedMap = Object.create(null);
+    }
+
+    root.setAttribute("data-group", currentGroup);
 
     var q = searchEl ? searchEl.value.trim().toLowerCase() : "";
     var tokens = q ? q.split(/\s+/).filter(Boolean) : [];
@@ -302,7 +425,6 @@
       else unmatched.push(row);
     });
 
-    // Park unmatched rows in hidden container so they stay in DOM for later.
     if (holdEl) {
       unmatched.forEach(function (row) { holdEl.appendChild(row); });
     }
@@ -312,6 +434,10 @@
       if (currentGroup === "ages") blocks = buildByAges(matched);
       else if (currentGroup === "distance" && currentHere) blocks = buildByDistance(matched, currentHere);
       else blocks = buildByKey(currentGroup, matched);
+    }
+
+    if (opts.tidyAges && blocks.length > 1) {
+      applyDefaultAgeCollapse(blocks);
     }
 
     var frag = document.createDocumentFragment();
@@ -329,12 +455,19 @@
       if (hasActive) {
         countEl.textContent = "Showing " + matched.length + " of " + totalCount + " camps";
       } else {
-        countEl.textContent = "Showing " + totalCount + " camps across " + blocks.length + " groups";
+        var unit = currentGroup === "town" ? "areas" : "groups";
+        countEl.textContent = "Showing " + totalCount + " camps across " + blocks.length + " " + unit;
       }
     }
 
+    updateActiveHighlights();
     updateToggleAllLabel(blocks);
+    syncUrlState();
     document.dispatchEvent(new CustomEvent("rows-regrouped"));
+  }
+
+  function onFilterChange() {
+    render({ autoExpand: true });
   }
 
   function resetAll() {
@@ -344,7 +477,7 @@
     if (ageEl) ageEl.value = "";
     if (statusEl) statusEl.value = "";
     if (fullEl) fullEl.checked = false;
-    render();
+    render({ autoExpand: true });
   }
 
   function expandForHash() {
@@ -364,10 +497,11 @@
   }
 
   // Event listeners
-  if (searchEl) searchEl.addEventListener("input", render);
-  [townEl, typeEl, ageEl, statusEl, fullEl, sortEl].forEach(function (el) {
-    if (el) el.addEventListener("change", render);
+  if (searchEl) searchEl.addEventListener("input", onFilterChange);
+  [townEl, typeEl, ageEl, statusEl, fullEl].forEach(function (el) {
+    if (el) el.addEventListener("change", onFilterChange);
   });
+  if (sortEl) sortEl.addEventListener("change", function () { render(); });
   if (clearEl) clearEl.addEventListener("click", resetAll);
   if (emptyResetEl) emptyResetEl.addEventListener("click", resetAll);
 
@@ -407,8 +541,9 @@
     var mode = groupEl.value || "town";
     if (noteEl) noteEl.textContent = "";
     if (mode !== "distance") {
+      collapsedMap = Object.create(null);
       currentGroup = mode;
-      render();
+      render({ tidyAges: mode === "ages" });
       return;
     }
     var prevGroup = currentGroup;
@@ -417,6 +552,7 @@
     window.nearMe(function (here) {
       groupEl.disabled = false;
       if (here) {
+        collapsedMap = Object.create(null);
         currentHere = here;
         currentGroup = "distance";
         if (noteEl) noteEl.textContent = "";
@@ -431,6 +567,12 @@
   });
 
   window.addEventListener("hashchange", expandForHash);
+
+  if (readUrlState()) {
+    render({ tidyAges: currentGroup === "ages" });
+  } else {
+    updateActiveHighlights();
+  }
   expandForHash();
 })();
 </script>

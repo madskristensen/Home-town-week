@@ -24,6 +24,10 @@ module EastsideCalendar
       "newcastle" => "Newcastle",
       "preston" => "Preston"
     }.freeze
+    EXTRA_COORDS = {
+      "newcastle" => [47.5390, -122.1557],
+      "preston" => [47.5262, -121.9367]
+    }.freeze
     BANNED = %w[parentmap.com seattleschild.com macaronikid.com].freeze
 
     module_function
@@ -37,15 +41,16 @@ module EastsideCalendar
       today = EventCalendar.pacific_today(site.time)
       year = season_year(today)
       names = city_names(site.data["cities"])
-      sanitize_sponsors(site, names, today, year)
+      coords = city_coords(site.data["cities"])
+      sanitize_sponsors(site, names, coords, today, year)
       rows = Array(site.data["summer_camps"]).select { |row| row.is_a?(Hash) }
       camps = []
       rows.each do |row|
-        camp = build(row, names, today, year, site)
+        camp = build(row, names, coords, today, year, site)
         camps << camp if camp
       end
       directory = camps.select { |camp| camp["in_directory"] }
-      reconciled = reconcile_sponsors(site, directory, names)
+      reconciled = reconcile_sponsors(site, directory, names, coords)
       directory = reconciled["directory"]
       listings = reconciled["listings"]
       towns = group_towns(directory, listings, names)
@@ -69,13 +74,26 @@ module EastsideCalendar
       }
     end
 
+    def city_coords(cities)
+      coords = EXTRA_COORDS.dup
+      Array(cities).each do |city|
+        next unless city.is_a?(Hash)
+
+        id = squash(city["id"])
+        lat = city["lat"]
+        lon = city["lon"] || city["lng"]
+        coords[id] = [lat.to_f, lon.to_f] if !id.empty? && lat.is_a?(Numeric) && lon.is_a?(Numeric)
+      end
+      coords
+    end
+
     def normalize_url(url)
       url.to_s.strip.downcase.sub(%r{\Ahttps?://(?:www\.)?}, "").sub(%r{/+\z}, "")
     end
 
     # Link paid listings to existing free rows so a camp never appears twice,
     # inherit full filter/group metadata, and cap at 1 sponsored listing per city.
-    def reconcile_sponsors(site, directory, names)
+    def reconcile_sponsors(site, directory, names, coords)
       raw = site.data["sponsors"]
       return { "directory" => directory, "listings" => [] } unless raw.is_a?(Hash)
 
@@ -119,8 +137,11 @@ module EastsideCalendar
           end
           listing["ages"] = match["age_groups"] if Array(listing["ages"]).empty?
           listing["full_day"] = match["full_day"] if listing["full_day"].nil?
-          listing["lat"] = match["lat"] if listing["lat"].nil?
-          listing["lng"] = match["lng"] if listing["lng"].nil?
+          if listing["lat"].nil? || listing["lng"].nil?
+            listing["lat"] = match["lat"]
+            listing["lng"] = match["lng"]
+            listing["approx_coords"] = match["approx_coords"]
+          end
           if listing["has_own_signup"] != true
             listing["signup"] = match["signup_group"]
             listing["signup_label"] = match["signup_label"]
@@ -134,6 +155,11 @@ module EastsideCalendar
           listing["search_text"] = [listing["search_text"], match["search_text"]].reject(&:empty?).join(" ")
         else
           listing["dom_id"] = "sponsor-#{listing["id"]}"
+          if (listing["lat"].nil? || listing["lng"].nil?) && coords[town]
+            listing["lat"] = coords[town][0]
+            listing["lng"] = coords[town][1]
+            listing["approx_coords"] = true
+          end
         end
 
         kept << listing
@@ -167,7 +193,7 @@ module EastsideCalendar
 
     def reg_status_for(bucket)
       return "open" if bucket["id"] == "open"
-      return "dated" if bucket["id"].to_s.start_with?("date-")
+      return "dated" if bucket["id"] == "dated" || bucket["id"].to_s.start_with?("date-")
 
       "tba"
     end
@@ -176,29 +202,30 @@ module EastsideCalendar
       parts.map { |part| squash(part).downcase }.reject(&:empty?).uniq.join(" ")
     end
 
-    def build(row, names, today, year, site)
-      name = squash(row["name"])
+    def build(row, names, coords, today, year, site)
+      raw_name = squash(row["name"])
       id = squash(row["id"])
       town = squash(row["town"])
       source = row["source"].to_s.strip
-      if name.empty? || id.empty? || town.empty?
-        Jekyll.logger.error("Summer camps:", "incomplete row #{name}")
+      if raw_name.empty? || id.empty? || town.empty?
+        Jekyll.logger.error("Summer camps:", "incomplete row #{raw_name}")
         return nil
       end
       unless source.match?(%r{\Ahttps://\S+\z})
-        Jekyll.logger.error("Summer camps:", "no https source for #{name}")
+        Jekyll.logger.error("Summer camps:", "no https source for #{raw_name}")
         return nil
       end
       host = source.sub(%r{\Ahttps://(?:www\.)?}i, "").split("/").first.to_s.downcase
       if BANNED.any? { |banned| host.end_with?(banned) }
-        Jekyll.logger.error("Summer camps:", "banned source for #{name}")
+        Jekyll.logger.error("Summer camps:", "banned source for #{raw_name}")
         return nil
       end
       town_name = names[town] || EXTRAS[town] || squash(row["town_name"])
       if town_name.empty?
-        Jekyll.logger.error("Summer camps:", "unknown town #{town} for #{name}")
+        Jekyll.logger.error("Summer camps:", "unknown town #{town} for #{raw_name}")
         return nil
       end
+      name = raw_name.sub(/\s*\(#{Regexp.escape(town_name)}\)\z/i, "")
       ages = Array(row["age_groups"]).map { |value| value.to_s.strip }.reject(&:empty?)
       unknown = ages.reject { |key| AGES.any? { |pair| pair[0] == key } }
       unless unknown.empty?
@@ -218,15 +245,25 @@ module EastsideCalendar
       end
 
       status = status_for(row, today)
-      bucket = signup_bucket(row, today)
+      bucket = signup_bucket(row, today, year)
       featured = row["featured"] == true
       photo = featured ? photo_for(row["photo"], name, site) : nil
       return nil if featured && photo.nil?
 
+      has_exact = row["lat"].is_a?(Numeric) && row["lng"].is_a?(Numeric)
+      fallback = coords[town]
+      lat = has_exact ? row["lat"] : (fallback ? fallback[0] : nil)
+      lng = has_exact ? row["lng"] : (fallback ? fallback[1] : nil)
+      approx_coords = !has_exact && !lat.nil? && !lng.nil?
+
+      reg_sort = signup_sort(row, today)
+      meta_short = join_bits(known_age(row), short_day(row))
+
       camp = {
         "id" => id,
-        "lat" => row["lat"].is_a?(Numeric) ? row["lat"] : nil,
-        "lng" => row["lng"].is_a?(Numeric) ? row["lng"] : nil,
+        "lat" => lat,
+        "lng" => lng,
+        "approx_coords" => approx_coords,
         "name" => name,
         "name_sort" => name.downcase,
         "town_id" => town,
@@ -239,6 +276,7 @@ module EastsideCalendar
         "age_groups" => ages,
         "full_day" => row["full_day"] == true,
         "meta" => skim_meta(row, town_name),
+        "meta_short" => meta_short,
         "signup" => skim_signup(row, today, year),
         "source" => source,
         "source_label" => presence(row["source_label"], "Camp site"),
@@ -247,8 +285,8 @@ module EastsideCalendar
         "in_directory" => row["in_directory"] != false,
         "on_signup_list" => row["on_signup_list"] == true,
         "confirmed_#{year}" => row["confirmed_#{year}"] == true,
-        "signup_sort" => signup_sort(row, today),
-        "group_sort" => "#{bucket["order"]}-#{name.downcase}",
+        "signup_sort" => reg_sort,
+        "group_sort" => "#{reg_sort}-#{name.downcase}",
         "signup_group" => bucket["id"],
         "signup_label" => bucket["label"],
         "signup_order" => bucket["order"],
@@ -356,27 +394,72 @@ module EastsideCalendar
       nil
     end
 
-    # Open now, Sign-up opens Jan 19, or a one-line not-posted note.
+    def abbr_date(date)
+      "#{Date::ABBR_MONTHNAMES[date.month]} #{date.day}"
+    end
+
+    def abbr_month_name(name)
+      idx = Date::MONTHNAMES.index { |m| m && m.casecmp?(name) }
+      idx ? Date::ABBR_MONTHNAMES[idx] : name[0, 3]
+    end
+
+    # Open now, Sign-up opens Jan 19, resident/general split, or confirmed/not-posted note.
     def skim_signup(row, today, year)
       return "Open now" if row["signup_open"] == true
 
-      dates = [camp_date(row["reg_on"])]
-      Array(row["audiences"]).each do |line|
-        dates << camp_date(line["reg_on"]) if line.is_a?(Hash)
+      auds = Array(row["audiences"]).select { |line| line.is_a?(Hash) }
+      dated_auds = auds.filter_map do |line|
+        d = camp_date(line["reg_on"])
+        d ? { who: squash(line["who"]), date: d } : nil
       end
+      if dated_auds.size >= 2
+        res = dated_auds.find { |a| a[:who].match?(/resident/i) } || dated_auds.first
+        gen = dated_auds.find { |a| a != res } || dated_auds.last
+        if res[:date] != gen[:date]
+          if res[:date] <= today && gen[:date] > today
+            return "Residents open now, general #{abbr_date(gen[:date])}"
+          elsif res[:date] <= today && gen[:date] <= today
+            return "Open now"
+          elsif res[:date] > today && gen[:date] > today
+            return "Residents #{abbr_date(res[:date])}, general #{abbr_date(gen[:date])}"
+          end
+        end
+      end
+
+      dates = [camp_date(row["reg_on"])]
+      auds.each { |line| dates << camp_date(line["reg_on"]) }
       dates.compact!
       return "Open now" if dates.any? { |date| date <= today }
 
       future = dates.select { |date| date > today }.min
-      if future
-        return "Sign-up opens #{Date::ABBR_MONTHNAMES[future.month]} #{future.day}"
+      return "Sign-up opens #{abbr_date(future)}" if future
+
+      if row["confirmed_#{year}"] == true
+        return confirmed_tba_text(row, year)
       end
 
       hint = past_signup_phrase(row, year - 1)
-      hint ? "#{year} dates not posted yet (#{hint})" : "#{year} dates not posted yet"
+      hint ? "#{year} dates not posted yet · #{hint}" : "#{year} dates not posted yet"
     end
 
-    def past_signup_phrase(row, fallback_year)
+    def confirmed_tba_text(row, year)
+      hint = squash(row["hint"])
+      if (m = hint.match(/early\s+(January|February|March|April|May|June)\b/i))
+        return "Opens early #{abbr_month_name(m[1])} #{year}"
+      end
+      if hint.match?(/brochure/i)
+        return "#{year} brochure posted, registration TBA"
+      end
+      if hint.match?(/waitlist/i)
+        return "#{year} dates TBA (waitlist open)"
+      end
+      if (m = hint.match(/check back in\s+(January|February|March|April|May)\b/i))
+        return "#{year} info posted (check in #{abbr_month_name(m[1])})"
+      end
+      "#{year} info posted, registration TBA"
+    end
+
+    def past_signup_phrase(row, _fallback_year)
       hint = squash(row["hint"])
       return nil unless hint.match?(/regist/i)
 
@@ -386,8 +469,7 @@ module EastsideCalendar
       day = match[2].to_i
       span = day <= 10 ? "early" : day <= 20 ? "mid-" : "late"
       gap = span.end_with?("-") ? "" : " "
-      year = hint[/\b(20\d{2})\b/, 1] || fallback_year.to_s
-      "#{span}#{gap}#{match[1]} #{year}"
+      "Last year: #{span}#{gap}#{match[1]}"
     end
 
     def card_when(row, status, year)
@@ -399,8 +481,9 @@ module EastsideCalendar
       "#{year} dates not posted yet"
     end
 
-    # Open now, then a future registration date, then not posted yet.
-    def signup_bucket(row, today)
+    # Three clean buckets: Open now, {year} date set, Not posted yet.
+    def signup_bucket(row, today, year = nil)
+      year ||= season_year(today)
       if row["signup_open"] == true
         return { "id" => "open", "label" => "Open now", "order" => "0" }
       end
@@ -413,11 +496,10 @@ module EastsideCalendar
       return { "id" => "later", "label" => "Not posted yet", "order" => "2" } if dates.empty?
       return { "id" => "open", "label" => "Open now", "order" => "0" } if dates.any? { |date| date <= today }
 
-      date = dates.min
       {
-        "id" => "date-#{date.iso8601}",
-        "label" => "#{Date::MONTHNAMES[date.month]} #{date.day}, #{date.year}",
-        "order" => "1-#{date.iso8601}"
+        "id" => "dated",
+        "label" => "#{year} date set",
+        "order" => "1"
       }
     end
 
@@ -444,7 +526,7 @@ module EastsideCalendar
       nil
     end
 
-    def sanitize_sponsors(site, names, today, year)
+    def sanitize_sponsors(site, names, coords, today, year)
       raw = site.data["sponsors"]
       return unless raw.is_a?(Hash)
 
@@ -452,7 +534,7 @@ module EastsideCalendar
       seasons.each do |key, season|
         next unless season.is_a?(Hash)
 
-        clean_sponsor_line(season, "season #{key}")
+        clean_sponsor_line(season, "season #{key}", site)
         season["cards"] = Array(season["cards"]).filter_map { |card| clean_sponsor_card(card, "season #{key}") }
       end
       raw["seasons"] = seasons
@@ -466,10 +548,10 @@ module EastsideCalendar
       cards["cities"] = cities
       raw["cards"] = cards
 
-      raw["listings"] = Array(raw["listings"]).filter_map { |row| clean_listing(row, names, site, today, year) }
+      raw["listings"] = Array(raw["listings"]).filter_map { |row| clean_listing(row, names, coords, site, today, year) }
 
       email = raw["email"].is_a?(Hash) ? raw["email"] : {}
-      clean_sponsor_line(email, "email")
+      clean_sponsor_line(email, "email", site)
       if email["line"].to_s.include?("—")
         Jekyll.logger.error("Sponsors:", "em dash in the email line")
         email["line"] = ""
@@ -479,7 +561,7 @@ module EastsideCalendar
       raw["email"] = email
     end
 
-    def clean_sponsor_line(row, label)
+    def clean_sponsor_line(row, label, site = nil)
       name = squash(row["name"])
       url = row["url"].to_s.strip
       if name.include?("—")
@@ -498,6 +580,17 @@ module EastsideCalendar
       end
       row["name"] = name
       row["url"] = url
+      if row["blurb"]
+        blurb = squash(row["blurb"])
+        row["blurb"] = blurb.include?("—") ? "" : blurb
+      end
+      if row["logo"] && site
+        logo = squash(row["logo"])
+        path = File.join(site.source, logo.sub(%r{\A/}, ""))
+        row["logo"] = (!logo.empty? && File.file?(path)) ? logo : ""
+        logo_alt = squash(row["logo_alt"])
+        row["logo_alt"] = logo_alt.include?("—") ? "" : logo_alt
+      end
     end
 
     def clean_sponsor_card(card, label)
@@ -522,7 +615,7 @@ module EastsideCalendar
       card
     end
 
-    def clean_listing(row, names, site, today, year)
+    def clean_listing(row, names, coords, site, today, year)
       return nil unless row.is_a?(Hash)
 
       name = squash(row["name"])
@@ -565,9 +658,14 @@ module EastsideCalendar
       return nil if photo.nil?
 
       has_own_signup = row["signup_open"] == true || !squash(row["reg_on"]).empty?
-      bucket = signup_bucket(row, today)
+      bucket = signup_bucket(row, today, year)
       signup_text = squash(row["signup"])
       signup_text = skim_signup(row, today, year) if signup_text.empty? && has_own_signup
+
+      has_exact = row["lat"].is_a?(Numeric) && row["lng"].is_a?(Numeric)
+      fallback = coords[town]
+      lat = has_exact ? row["lat"] : (fallback ? fallback[0] : nil)
+      lng = has_exact ? row["lng"] : (fallback ? fallback[1] : nil)
 
       id = squash(row["id"])
       id = name.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-|-\z/, "") if id.empty?
@@ -588,8 +686,9 @@ module EastsideCalendar
         "type_order" => type_order,
         "ages" => ages,
         "full_day" => row.key?("full_day") ? (row["full_day"] == true) : nil,
-        "lat" => row["lat"].is_a?(Numeric) ? row["lat"] : nil,
-        "lng" => row["lng"].is_a?(Numeric) ? row["lng"] : nil,
+        "lat" => lat,
+        "lng" => lng,
+        "approx_coords" => !has_exact && !lat.nil? && !lng.nil?,
         "has_own_signup" => has_own_signup,
         "signup" => bucket["id"],
         "signup_label" => bucket["label"],

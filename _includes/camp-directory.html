@@ -6,10 +6,10 @@
 {%- endcomment -%}
 {%- assign camp_page = site.data.summer_camps_page -%}
 {%- assign camp_listings = site.data.sponsors.listings -%}
-<section class="camp-directory" data-no-address="No fixed address" data-total="{{ camp_page.total }}">
+<section class="camp-directory camp-directory-main" data-no-address="No fixed address" data-total="{{ camp_page.total }}" data-group="town">
   <div class="camp-controls" aria-label="Search and filter summer camps">
     <div class="camp-search-bar">
-      <label class="sr-only" for="camp-search">Search summer camps</label>
+      <label class="visually-hidden" for="camp-search">Search summer camps</label>
       <input type="search" id="camp-search" class="camp-search-input" placeholder="Search camps, cities, or activities..." autocomplete="off" spellcheck="false">
     </div>
 
@@ -74,19 +74,18 @@
           </select>
         </label>
       </div>
+    </div>
 
-      <div class="camp-check-row">
+    <div class="camp-status-bar">
+      <div class="camp-status-left">
+        <p class="camp-results-count" id="camp-results-count" role="status" aria-live="polite">
+          Showing {{ camp_page.total }} camps across {{ camp_page.towns.size }} areas
+        </p>
         <label class="camp-check-field">
           <input type="checkbox" id="camp-filter-fullday">
           <span>Full-day only</span>
         </label>
       </div>
-    </div>
-
-    <div class="camp-status-bar">
-      <p class="camp-results-count" id="camp-results-count" role="status" aria-live="polite">
-        Showing {{ camp_page.total }} camps across {{ camp_page.towns.size }} areas
-      </p>
       <div class="camp-status-actions">
         <button type="button" class="camp-action-btn" id="camp-clear-filters" hidden>Clear filters</button>
         <button type="button" class="camp-action-btn" id="camp-toggle-all" data-collapsed="0">Collapse all</button>
@@ -99,6 +98,7 @@
   <div class="camp-empty" id="camp-empty" hidden>
     <p>No camps match those filters right now.</p>
     <button type="button" class="camp-pill" id="camp-empty-reset">Reset filters</button>
+    <p class="camp-empty-provider">Run a camp? <a href="{{ '/suggest/' | relative_url }}">Add it for free</a> or <a href="{{ '/partner/#partner-camps' | relative_url }}">feature your camp</a>.</p>
   </div>
 
   <div id="camp-groups">
@@ -125,5 +125,7 @@
     {%- endfor -%}
   </div>
   <div id="camp-sponsor-hold" hidden></div>
+
+  <p class="camp-provider-note">Run a camp? <a href="{{ '/suggest/' | relative_url }}">Add it for free</a> or <a href="{{ '/partner/#partner-camps' | relative_url }}">feature your camp</a>.</p>
 </section>
 {%- include camp-directory-script.html -%}
