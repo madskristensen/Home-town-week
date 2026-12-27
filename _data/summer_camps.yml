@@ -1,594 +1,2381 @@
-# Day camps for /summer-camps/. One row per camp.
-# The build compares reg_on and signup_open with today in
-# America/Los_Angeles and writes Open now, Opens in N days, or
-# Not posted yet. confirmed_<year> is only for a fact posted on the
-# camp's own site for that summer. The year is the coming summer
-# (next year after August). A date from the previous summer is a hint.
-# Day camps only. Church camps stay off, except SAMBICA day camp,
-# whose 2027 registration date is posted. Newcastle and Preston are
-# just outside the 15 cities. Chains such as Skyhawks are a basic row.
-# source is the camp's own page. Never a lead site.
-# price is plain text. Do not set cost. Free is the only cost pill,
-# and none of these rows are free.
-# featured rows need a photo of the venue or organizer. No kids.
-# in_directory: false keeps a catalog card out of the town list when
-# the named camps under it are already rows.
-# {{status}} in signup is replaced at build.
 - id: bellevue-parks
   name: Bellevue Parks summer day camps
   town: bellevue
   type: parks
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages 4 to 15"
-  day_label: "Full day and half day"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 15
+  day_label: Full day and half day
   full_day: true
-  location: "Bellevue community centers"
-  weeks: "June through August in 2026"
-  price: "About $280 to $412 a week in 2026"
-  hint: "In 2026, Bellevue residents registered March 30 at noon and everyone else April 6 at noon."
-  source: "https://bellevuewa.gov/city-government/departments/parks/activity-guide"
-  source_label: "City guide"
-  last_verified: "2026-12-15"
+  location: Bellevue community centers
+  weeks: June through August in 2026
+  price: About $280 to $412 a week in 2026
+  hint: Bellevue registration catalog lists 2027 summer camp registration for residents on March 29, 2027 at noon and for everyone on April 5, 2027 at noon.
+  source: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  source_label: City guide
+  last_verified: '2026-12-27'
   featured: true
   feature_rank: 1
   on_signup_list: true
-  ref_sort: "2026-03-30"
-  card_place: "Community centers"
-  blurb: "The city catalog is the wide net: sports, art, outdoor days, and the general day camps at the community centers. In 2026 a week ran about $280 to $412 for residents, and a bit more for everyone else. Next summer is not posted yet."
+  ref_sort: '2026-03-30'
+  card_place: Community centers
+  blurb: 'The city catalog is the wide net: sports, art, outdoor days, and the general day camps at the community centers. In 2026 a week ran about $280 to $412 for residents, and a bit more for everyone else. Next summer is not posted yet.'
   audiences:
-    - who: Bellevue residents
-      hint: "In 2026, registration opened March 30 at noon."
-    - who: Everyone else
-      hint: "In 2026, registration opened April 6 at noon."
+  - who: Bellevue residents
+    reg_on: '2027-03-29'
+    hint: Resident registration opens March 29, 2027 at noon.
+  - who: Everyone else
+    reg_on: '2027-04-05'
+    hint: General registration opens April 5, 2027 at noon.
   photo:
     image: /assets/images/bellevue/crossroads-community-center.webp
-    alt: "The games room at Crossroads Community Center, with foosball and air hockey tables and orange chairs."
-    credit: "Photo: City of Bellevue"
-    source: "https://bellevuewa.gov/city-government/departments/parks/community-centers/crossroads"
+    alt: The games room at Crossroads Community Center, with foosball and air hockey tables and orange chairs.
+    credit: 'Photo: City of Bellevue'
+    source: https://bellevuewa.gov/city-government/departments/parks/community-centers/crossroads
+  confirmed_2027: true
+  reg_on: '2027-03-29'
 - id: kirkland-parks
   name: Kirkland Parks summer camps
   town: kirkland
   type: parks
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages vary by camp"
-  day_label: "Day camp"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages vary by camp
+  day_label: Day camp
   full_day: true
-  location: "Kirkland community centers"
-  weeks: "Spring and summer guide in 2026"
-  hint: "In 2026, Kirkland residents registered March 17 and everyone else March 19. Aquatics opened for residents on March 18."
-  source: "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Recreation-Programs-Services/Recreation-Activity-Guide"
-  source_label: "City guide"
-  last_verified: "2026-12-15"
+  location: Kirkland community centers
+  weeks: Spring and summer guide in 2026
+  hint: Spring and summer 2027 registration opens March 16, 2027 at 7 a.m. for Kirkland residents (March 17 for aquatics) and March 18 at 8 a.m. for non-residents.
+  source: https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Recreation-Programs-Services/Recreation-Activity-Guide
+  source_label: City guide
+  last_verified: '2026-12-27'
   featured: true
   feature_rank: 2
   on_signup_list: true
-  ref_sort: "2026-03-17"
-  card_place: "Peter Kirk Building and other centers"
-  blurb: "This is the guide that fills in a morning. In 2026, residents got March 17 and everyone else March 19. The 2027 guide is not up yet."
+  ref_sort: '2026-03-17'
+  card_place: Peter Kirk Building and other centers
+  blurb: This is the guide that fills in a morning. In 2026, residents got March 17 and everyone else March 19. The 2027 guide is not up yet.
   audiences:
-    - who: Kirkland residents
-      hint: "In 2026, camps opened March 17 at 7 a.m. Aquatics opened March 18."
-    - who: Everyone else
-      hint: "In 2026, registration opened March 19 at 8 a.m."
+  - who: Kirkland residents
+    reg_on: '2027-03-16'
+    hint: Opens March 16, 2027 at 7 a.m. for non-aquatic camps and March 17 at 7 a.m. for aquatics.
+  - who: Everyone else
+    reg_on: '2027-03-18'
+    hint: Non-resident registration opens March 18, 2027 at 8 a.m.
   photo:
     image: /assets/images/kirkland/peter-kirk-building.webp
-    alt: "Front of the Peter Kirk Building in downtown Kirkland, a brick building with a covered entry."
-    credit: "Photo: Carl Waluconis, CC BY-SA 4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Peter_Kirk_Building_Front_and_Right.jpg"
+    alt: Front of the Peter Kirk Building in downtown Kirkland, a brick building with a covered entry.
+    credit: 'Photo: Carl Waluconis, CC BY-SA 4.0'
+    source: https://commons.wikimedia.org/wiki/File:Peter_Kirk_Building_Front_and_Right.jpg
+  confirmed_2027: true
+  reg_on: '2027-03-16'
 - id: redmond-parks
   name: Redmond Parks summer camps
   town: redmond
   type: parks
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages 4 to 16"
-  day_label: "Full day and shorter camps"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 16
+  day_label: Full day and shorter camps
   full_day: true
-  location: "Redmond community centers and parks"
-  weeks: "June 22 through August 28 in 2026"
-  hint: "The city gives people who live or work in Redmond an earlier registration day. The 2026 weeks ran June 22 through August 28. The 2027 day is not posted."
-  source: "https://www.redmond.gov/1156/Summer-Camps"
-  source_label: "City page"
-  last_verified: "2026-12-15"
+  location: Redmond community centers and parks
+  weeks: June 22 through August 28 in 2026
+  hint: The city gives people who live or work in Redmond an earlier registration day. The 2026 weeks ran June 22 through August 28. The 2027 day is not posted.
+  source: https://www.redmond.gov/1156/Summer-Camps
+  source_label: City page
+  last_verified: '2026-12-15'
   featured: true
   feature_rank: 3
   on_signup_list: true
-  ref_sort: "2026-06-22"
-  card_place: "Redmond Community Center at Marymoor Village"
-  blurb: "Art, drama, sports, STEM, tennis, and Camp Redmond, the city's full day program. Extended care is at the community center at Marymoor Village. 2027 is not posted yet."
+  ref_sort: '2026-06-22'
+  card_place: Redmond Community Center at Marymoor Village
+  blurb: Art, drama, sports, STEM, tennis, and Camp Redmond, the city's full day program. Extended care is at the community center at Marymoor Village. 2027 is not posted yet.
   audiences:
-    - who: Redmond residents
-      hint: "People who live or work in Redmond register first. The 2027 day is not posted."
-    - who: Everyone else
-      hint: "General registration opens after the resident day. That day is not posted for 2027."
+  - who: Redmond residents
+    hint: People who live or work in Redmond register first. The 2027 day is not posted.
+  - who: Everyone else
+    hint: General registration opens after the resident day. That day is not posted for 2027.
   photo:
     image: /assets/images/redmond/marymoor-center.webp
-    alt: "Front of the Redmond Community Center at Marymoor Village, a low building with a covered entrance and young trees."
-    credit: "Photo: City of Redmond"
-    source: "https://www.redmond.gov/1156/Summer-Camps"
+    alt: Front of the Redmond Community Center at Marymoor Village, a low building with a covered entrance and young trees.
+    credit: 'Photo: City of Redmond'
+    source: https://www.redmond.gov/1156/Summer-Camps
 - id: issaquah-parks
   name: Issaquah Parks day camps
   town: issaquah
   type: parks
-  age_groups: [kids, tweens, teens]
-  age_label: "Ages 6 to 14"
-  day_label: "Full day, 9 a.m. to 4 p.m."
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 14
+  day_label: Full day, 9 a.m. to 4 p.m.
   full_day: true
-  location: "Issaquah schools and the community center"
-  weeks: "June through August in 2026"
-  price: "Extended care was $50 in 2026"
+  location: Issaquah schools and the community center
+  weeks: June through August in 2026
+  price: Extended care was $50 in 2026
   in_directory: false
-  hint: "In 2026, Issaquah residents registered March 21 at 9 a.m. and everyone else March 28 at 9 a.m."
-  source: "https://www.issaquahwa.gov/753/Day-Camps"
-  source_label: "City page"
-  last_verified: "2026-12-15"
+  hint: In 2026, Issaquah residents registered March 21 at 9 a.m. and everyone else March 28 at 9 a.m.
+  source: https://www.issaquahwa.gov/753/Day-Camps
+  source_label: City page
+  last_verified: '2026-12-15'
   featured: true
   feature_rank: 4
   on_signup_list: true
-  ref_sort: "2026-03-21"
-  card_place: "Issaquah Community Center"
-  blurb: "Three city day camps, 9 a.m. to 4 p.m. Issy Camp is ages 6 to 7, Camp 'Quah is 8 to 10, and Adventure Camp is 11 to 14. Extended care was another $50 in 2026. Next summer is not posted yet."
+  ref_sort: '2026-03-21'
+  card_place: Issaquah Community Center
+  blurb: Three city day camps, 9 a.m. to 4 p.m. Issy Camp is ages 6 to 7, Camp 'Quah is 8 to 10, and Adventure Camp is 11 to 14. Extended care was another $50 in 2026. Next summer is not posted yet.
   audiences:
-    - who: Issaquah residents
-      hint: "In 2026, registration opened March 21 at 9 a.m."
-    - who: Everyone else
-      hint: "In 2026, registration opened March 28 at 9 a.m."
+  - who: Issaquah residents
+    hint: In 2026, registration opened March 21 at 9 a.m.
+  - who: Everyone else
+    hint: In 2026, registration opened March 28 at 9 a.m.
   photo:
     image: /assets/images/issaquah/community-center.webp
-    alt: "Issaquah Community Center, a brick building with a covered entry and a lawn in front."
-    credit: "Photo: City of Issaquah"
-    source: "https://www.issaquahwa.gov/Facilities/Facility/Details/Issaquah-Community-Center-41"
+    alt: Issaquah Community Center, a brick building with a covered entry and a lawn in front.
+    credit: 'Photo: City of Issaquah'
+    source: https://www.issaquahwa.gov/Facilities/Facility/Details/Issaquah-Community-Center-41
 - id: ymca-east
   name: YMCA East day camps
   town: bellevue
   type: general
-  age_groups: [kids]
-  age_label: "Ages vary by camp"
-  day_label: "Day camp"
-  location: "Bellevue, Sammamish, Newcastle, and Preston"
-  weeks: "Late June through late August in 2026"
+  age_groups:
+  - kids
+  age_label: Ages vary by camp
+  day_label: Day camp
+  location: Bellevue, Sammamish, Newcastle, and Preston
+  weeks: Late June through late August in 2026
   in_directory: false
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. Members saved about $50 a week. The Y says 2027 registration opens in early February."
-  source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/region/east"
-  source_label: "YMCA page"
-  last_verified: "2026-12-15"
+  hint: 2027 YMCA day camp registration opens in early February 2027.
+  source: https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/region/east
+  source_label: YMCA page
+  last_verified: '2026-12-27'
   featured: true
   feature_rank: 5
   on_signup_list: true
-  ref_sort: "2026-02-04"
-  card_place: "Bellevue Family YMCA"
-  blurb: "Day camps at the Bellevue Family Y, the Sammamish Community Y, and Coal Creek Family Y in Newcastle, plus outdoor days at Camp Terry in Preston. The Y says 2027 registration opens in early February, with exact dates to come."
+  ref_sort: '2026-02-04'
+  card_place: Bellevue Family YMCA
+  blurb: Day camps at the Bellevue Family Y, the Sammamish Community Y, and Coal Creek Family Y in Newcastle, plus outdoor days at Camp Terry in Preston. The Y says 2027 registration opens in early February, with exact dates to come.
   photo:
     image: /assets/images/bellevue/bellevue-family-ymca.webp
-    alt: "The entrance of Bellevue Family YMCA, with the YMCA sign over the doors."
-    credit: "Photo: YMCA of Greater Seattle"
-    source: "https://www.seattleymca.org/locations/bellevue-family-ymca"
+    alt: The entrance of Bellevue Family YMCA, with the YMCA sign over the doors.
+    credit: 'Photo: YMCA of Greater Seattle'
+    source: https://www.seattleymca.org/locations/bellevue-family-ymca
+  confirmed_2027: true
 - id: bgc-bellevue
   name: Boys & Girls Clubs of Bellevue summer camp
   town: bellevue
   type: general
-  age_label: "Ages on the club page"
-  day_label: "Day camp"
-  location: "Clubhouses across Bellevue"
-  weeks: "The page still describes summer 2026"
-  hint: "The club page lists eight Bellevue clubhouses, including South Bellevue Community Center and the downtown clubhouse. 2027 is not posted."
-  source: "https://www.bgcbellevue.org/Programs/Summer-Camp"
-  source_label: "Club page"
-  last_verified: "2026-10-03"
+  age_label: Ages on the club page
+  day_label: Day camp
+  location: Clubhouses across Bellevue
+  weeks: The page still describes summer 2026
+  hint: Summer 2027 camp information will be available in January 2027.
+  source: https://www.bgcbellevue.org/Programs/Summer-Camp
+  source_label: Club page
+  last_verified: '2026-12-27'
   featured: true
   feature_rank: 6
-  card_place: "South Bellevue Community Center"
-  blurb: "Summer camp at the Bellevue clubhouses, including South Bellevue Community Center, the downtown clubhouse, and the school sites. The page still describes 2026. Next summer is not posted yet."
+  card_place: South Bellevue Community Center
+  blurb: Summer camp at the Bellevue clubhouses, including South Bellevue Community Center, the downtown clubhouse, and the school sites. The page still describes 2026. Next summer is not posted yet.
   photo:
     image: /assets/images/bellevue/south-bellevue-cc.webp
-    alt: "The main entrance of South Bellevue Community Center, with the building sign by the doors."
-    credit: "Photo: City of Bellevue"
-    source: "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc"
+    alt: The main entrance of South Bellevue Community Center, with the building sign by the doors.
+    credit: 'Photo: City of Bellevue'
+    source: https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc
 - id: kidsquest
   name: KidsQuest summer camps
   town: bellevue
   type: stem
-  age_groups: [preschool, kids]
-  age_label: "Ages 4 to 10"
-  day_label: "Half day or full day"
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 4 to 10
+  day_label: Half day or full day
   full_day: true
-  location: "KidsQuest Children's Museum, Bellevue"
+  location: KidsQuest Children's Museum, Bellevue
   lat: 47.620866
   lng: -122.195904
-  weeks: "2027 weeks are still TBD"
-  price: "About $350 for a half-day week, or $525 for a full day"
+  weeks: 2027 weeks are still TBD
+  price: About $350 for a half-day week, or $525 for a full day
   confirmed_2027: true
   signup_open: true
   on_signup_list: true
-  signup: "Open now. 2027 themes and prices are posted, and enrollment is open. The weeks are still TBD. A five-day half day is $350. A five-day full day is $525."
-  source: "https://www.kidsquestmuseum.org/programs/summer-camp/"
-  source_label: "Museum page"
-  last_verified: "2026-12-15"
+  signup: Open now. 2027 themes and prices are posted, and enrollment is open. The weeks are still TBD. A five-day half day is $350. A five-day full day is $525.
+  source: https://www.kidsquestmuseum.org/programs/summer-camp/
+  source_label: Museum page
+  last_verified: '2026-12-15'
   featured: true
   feature_rank: 7
-  card_place: "1116 108th Ave NE"
-  blurb: "Hands-on camps at the museum for ages 4 to 10. The 2027 themes are up and enrollment is open. The weeks are still TBD. A five-day half day is $350, and a five-day full day is $525."
+  card_place: 1116 108th Ave NE
+  blurb: Hands-on camps at the museum for ages 4 to 10. The 2027 themes are up and enrollment is open. The weeks are still TBD. A five-day half day is $350, and a five-day full day is $525.
   photo:
     image: /assets/images/bellevue/kidsquest.webp
-    alt: "Front of KidsQuest Children's Museum in downtown Bellevue, with the museum sign over the entrance."
-    credit: "Photo: Julian Fong, CC BY-SA 4.0"
-    source: "https://commons.wikimedia.org/wiki/File:KidsQuest_Children%27s_Museum_2.jpg"
+    alt: Front of KidsQuest Children's Museum in downtown Bellevue, with the museum sign over the entrance.
+    credit: 'Photo: Julian Fong, CC BY-SA 4.0'
+    source: https://commons.wikimedia.org/wiki/File:KidsQuest_Children%27s_Museum_2.jpg
 - id: pacsci
   name: Pacific Science Center camps
   town: bellevue
   type: stem
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Grades PreK to 8"
-  day_label: "Day camp"
-  location: "Bellevue, Bothell, and Kenmore"
-  weeks: "June 22 through August 21 in 2026"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades PreK to 8
+  day_label: Day camp
+  location: Bellevue, Bothell, and Kenmore
+  weeks: June 22 through August 21 in 2026
   in_directory: false
-  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m."
-  source: "https://pacificsciencecenter.org/education/camps/"
-  source_label: "Camp guide"
+  hint: For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m.
+  source: https://pacificsciencecenter.org/education/camps/
+  source_label: Camp guide
   confirmed_2027: true
-  last_verified: "2026-12-15"
+  last_verified: '2026-12-15'
   featured: true
   feature_rank: 8
   on_signup_list: true
-  card_place: "Mercer Slough Environmental Education Center"
-  blurb: "Camps for grades PreK to 8. On the Eastside they use Mercer Slough in Bellevue, a Bothell campus, and an all-outdoors week in Kenmore. 2027 registration dates are posted. Weeks are not dated yet."
+  card_place: Mercer Slough Environmental Education Center
+  blurb: Camps for grades PreK to 8. On the Eastside they use Mercer Slough in Bellevue, a Bothell campus, and an all-outdoors week in Kenmore. 2027 registration dates are posted. Weeks are not dated yet.
   audiences:
-    - who: Members
-      reg_on: "2027-02-01"
-      hint: "Member registration opens Monday, February 1, 2027 at 10 a.m."
-    - who: Everyone else
-      reg_on: "2027-02-08"
-      hint: "General registration opens Monday, February 8, 2027 at 10 a.m."
+  - who: Members
+    reg_on: '2027-02-01'
+    hint: Member registration opens Monday, February 1, 2027 at 10 a.m.
+  - who: Everyone else
+    reg_on: '2027-02-08'
+    hint: General registration opens Monday, February 8, 2027 at 10 a.m.
   photo:
     image: /assets/images/bellevue/mercer-slough.webp
-    alt: "Mercer Slough Nature Park, with the downtown Bellevue skyline beyond the wetland trees."
-    credit: "Photo: Joe Mabel, CC BY-SA 3.0"
-    source: "https://commons.wikimedia.org/wiki/File:Downtown_Bellevue,_WA_from_Mercer_Slough_Nature_Park.jpg"
+    alt: Mercer Slough Nature Park, with the downtown Bellevue skyline beyond the wetland trees.
+    credit: 'Photo: Joe Mabel, CC BY-SA 3.0'
+    source: https://commons.wikimedia.org/wiki/File:Downtown_Bellevue,_WA_from_Mercer_Slough_Nature_Park.jpg
 - id: issy-camp
   name: Issy Camp
   town: issaquah
   type: parks
-  age_groups: [kids]
-  age_label: "Ages 6 to 7"
-  day_label: "Full day, 9 a.m. to 4 p.m."
+  age_groups:
+  - kids
+  age_label: Ages 6 to 7
+  day_label: Full day, 9 a.m. to 4 p.m.
   full_day: true
-  location: "Clark Elementary, Issaquah"
+  location: Clark Elementary, Issaquah
   lat: 47.526007
   lng: -122.035061
-  weeks: "8 weeks, June through August in 2026"
-  price: "Extended care was $50"
-  hint: "In 2026, Issaquah residents registered March 21 and everyone else March 28."
-  source: "https://www.issaquahwa.gov/753/Day-Camps"
-  source_label: "City page"
-  last_verified: "2026-12-15"
+  weeks: 8 weeks, June through August in 2026
+  price: Extended care was $50
+  hint: In 2026, Issaquah residents registered March 21 and everyone else March 28.
+  source: https://www.issaquahwa.gov/753/Day-Camps
+  source_label: City page
+  last_verified: '2026-12-15'
 - id: camp-quah
-  name: "Camp 'Quah"
+  name: Camp 'Quah
   town: issaquah
   type: parks
-  age_groups: [kids]
-  age_label: "Ages 8 to 10"
-  day_label: "Full day, 9 a.m. to 4 p.m."
+  age_groups:
+  - kids
+  age_label: Ages 8 to 10
+  day_label: Full day, 9 a.m. to 4 p.m.
   full_day: true
-  location: "Issaquah Middle School"
+  location: Issaquah Middle School
   lat: 47.524202
   lng: -122.029461
-  weeks: "9 weeks, June through August in 2026"
-  price: "Extended care was $50"
-  hint: "In 2026, Issaquah residents registered March 21 and everyone else March 28."
-  source: "https://www.issaquahwa.gov/753/Day-Camps"
-  source_label: "City page"
-  last_verified: "2026-12-15"
+  weeks: 9 weeks, June through August in 2026
+  price: Extended care was $50
+  hint: In 2026, Issaquah residents registered March 21 and everyone else March 28.
+  source: https://www.issaquahwa.gov/753/Day-Camps
+  source_label: City page
+  last_verified: '2026-12-15'
 - id: adventure-camp
   name: Adventure Camp
   town: issaquah
   type: parks
-  age_groups: [tweens, teens]
-  age_label: "Ages 11 to 14"
-  day_label: "Full day, 9 a.m. to 4 p.m."
+  age_groups:
+  - tweens
+  - teens
+  age_label: Ages 11 to 14
+  day_label: Full day, 9 a.m. to 4 p.m.
   full_day: true
-  location: "Issaquah Community Center"
+  location: Issaquah Community Center
   lat: 47.527273
   lng: -122.034274
-  weeks: "8 weeks, June through August in 2026"
-  price: "Extended care was $50"
-  hint: "In 2026, Issaquah residents registered March 21 and everyone else March 28."
-  source: "https://www.issaquahwa.gov/753/Day-Camps"
-  source_label: "City page"
-  last_verified: "2026-12-15"
+  weeks: 8 weeks, June through August in 2026
+  price: Extended care was $50
+  hint: In 2026, Issaquah residents registered March 21 and everyone else March 28.
+  source: https://www.issaquahwa.gov/753/Day-Camps
+  source_label: City page
+  last_verified: '2026-12-15'
 - id: arena-issaquah
   name: Arena Sports Issaquah summer camp
   town: issaquah
   type: sports
-  age_groups: [preschool, kids, tweens]
-  age_label: "Ages 3 to 12"
-  day_label: "Half day or full day, 9 a.m. to 4 p.m."
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 12
+  day_label: Half day or full day, 9 a.m. to 4 p.m.
   full_day: true
-  location: "2115 NW Poplar Way, Issaquah"
+  location: 2115 NW Poplar Way, Issaquah
   lat: 47.551161
   lng: -122.070564
-  weeks: "2027 weeks are not dated yet"
+  weeks: 2027 weeks are not dated yet
   confirmed_2027: true
   on_signup_list: true
-  ref_sort: "2026-06-01"
-  signup: "Not posted yet. 2027 weeks are not dated yet. The Issaquah page lists summer 2027 ages and hours: half days at 9 a.m. to noon, and a full day from 9 a.m. to 4 p.m. for ages 6 to 12."
-  source: "https://www.arenasports.net/locations/issaquah/camps/"
-  source_label: "Camp page"
-  last_verified: "2026-12-15"
+  ref_sort: '2026-06-01'
+  signup: 'Not posted yet. 2027 weeks are not dated yet. The Issaquah page lists summer 2027 ages and hours: half days at 9 a.m. to noon, and a full day from 9 a.m. to 4 p.m. for ages 6 to 12.'
+  source: https://www.arenasports.net/locations/issaquah/camps/
+  source_label: Camp page
+  last_verified: '2026-12-15'
 - id: camp-invention-redmond
   name: Camp Invention Redmond
   town: redmond
   type: stem
-  age_groups: [preschool, kids, tweens]
-  age_label: "Entering grades K to 6"
-  day_label: "Day camp"
-  location: "Redmond. The 2027 site is still TBD."
-  weeks: "2027 week is still TBD"
-  price: "About $340"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Entering grades K to 6
+  day_label: Day camp
+  location: Redmond. The 2027 site is still TBD.
+  weeks: 2027 week is still TBD
+  price: About $340
   confirmed_2027: true
   signup_open: true
   on_signup_list: true
-  signup: "Open now. 2027 preregistration is open. The Redmond site and the week are still TBD. About $340 for kids entering grades K to 6."
-  source: "https://www.invent.org/program-search/camp-invention/wa18/10311"
-  source_label: "Camp page"
-  last_verified: "2026-12-15"
+  signup: Open now. 2027 preregistration is open. The Redmond site and the week are still TBD. About $340 for kids entering grades K to 6.
+  source: https://www.invent.org/program-search/camp-invention/wa18/10311
+  source_label: Camp page
+  last_verified: '2026-12-15'
 - id: camp-invention-maple-valley
   name: Camp Invention Maple Valley
   town: maple-valley
   type: stem
-  age_groups: [preschool, kids, tweens]
-  age_label: "Entering grades K to 6"
-  day_label: "Day camp"
-  location: "Maple Valley. The 2027 site is still TBD."
-  weeks: "2027 week is still TBD"
-  price: "About $310"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Entering grades K to 6
+  day_label: Day camp
+  location: Maple Valley. The 2027 site is still TBD.
+  weeks: 2027 week is still TBD
+  price: About $310
   confirmed_2027: true
   signup_open: true
   on_signup_list: true
-  signup: "Open now. 2027 preregistration is open. The Maple Valley site and the week are still TBD. About $310 for kids entering grades K to 6."
-  source: "https://www.invent.org/program-search/camp-invention/wa18/17943"
-  source_label: "Camp page"
-  last_verified: "2026-12-15"
+  signup: Open now. 2027 preregistration is open. The Maple Valley site and the week are still TBD. About $310 for kids entering grades K to 6.
+  source: https://www.invent.org/program-search/camp-invention/wa18/17943
+  source_label: Camp page
+  last_verified: '2026-12-15'
 - id: real-madrid-bellevue
   name: Real Madrid Foundation soccer camp
   town: bellevue
   type: sports
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages 5 to 17"
-  day_label: "Full day in 2026, 9 a.m. to 3 p.m."
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 17
+  day_label: Full day in 2026, 9 a.m. to 3 p.m.
   full_day: true
-  location: "Bellevue. The 2027 field is not posted yet."
-  weeks: "2026 camp was a weekday clinic"
+  location: Bellevue. The 2027 field is not posted yet.
+  weeks: 2026 camp was a weekday clinic
   confirmed_2027: true
   signup_open: true
   on_signup_list: true
-  signup: "Open now. A 2027 waiting list is open for ages 5 to 17. 2027 dates not posted yet. In 2026 the camp ran 9 a.m. to 3 p.m. at Ivanhoe Sports Fields."
-  source: "https://rmfclinicsusa.com/waiting-list-486-soccer-summer-camp-bellevue-2027"
-  source_label: "Camp page"
-  last_verified: "2026-12-15"
+  signup: Open now. A 2027 waiting list is open for ages 5 to 17. 2027 dates not posted yet. In 2026 the camp ran 9 a.m. to 3 p.m. at Ivanhoe Sports Fields.
+  source: https://rmfclinicsusa.com/waiting-list-486-soccer-summer-camp-bellevue-2027
+  source_label: Camp page
+  last_verified: '2026-12-15'
 - id: sambica-day
   name: SAMBICA day camp
   town: bellevue
   type: outdoor
-  age_groups: [kids, tweens, teens]
-  age_label: "Grades 2 to 9"
-  day_label: "Day camp"
-  location: "4114 W Lake Sammamish Pkwy SE, Bellevue"
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Grades 2 to 9
+  day_label: Day camp
+  location: 4114 W Lake Sammamish Pkwy SE, Bellevue
   lat: 47.570179
   lng: -122.104378
-  weeks: "June 21 through August 27, 2027"
-  price: "About $997 a week"
+  weeks: June 21 through August 27, 2027
+  price: About $997 a week
   confirmed_2027: true
-  reg_on: "2027-01-19"
+  reg_on: '2027-01-19'
   on_signup_list: true
-  signup: "2027 day camp weeks run June 21 through August 27. About $997 a week. Registration opens January 19, 2027. {{status}}."
-  source: "https://www.sambica.com/dates-and-availabilities"
-  source_label: "Camp dates"
-  last_verified: "2026-12-15"
+  signup: 2027 day camp weeks run June 21 through August 27. About $997 a week. Registration opens January 19, 2027. {{status}}.
+  source: https://www.sambica.com/dates-and-availabilities
+  source_label: Camp dates
+  last_verified: '2026-12-15'
 - id: ymca-bellevue-sports
   name: Bellevue Family Y sport and swim camp
   town: bellevue
   type: sports
-  age_label: "Ages on the camp page"
-  day_label: "Day camp"
-  location: "14230 Bel-Red Rd, Bellevue"
+  age_label: Ages on the camp page
+  day_label: Day camp
+  location: 14230 Bel-Red Rd, Bellevue
   lat: 47.626083
   lng: -122.149858
-  weeks: "Selected weeks from June 22 to August 21 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
-  source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
-  source_label: "YMCA page"
-  last_verified: "2026-12-15"
+  weeks: Selected weeks from June 22 to August 21 in 2026
+  hint: 2027 YMCA day camp registration opens in early February 2027.
+  source: https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports
+  source_label: YMCA page
+  last_verified: '2026-12-27'
+  confirmed_2027: true
 - id: ymca-coal-creek
   name: Coal Creek Family Y sport and swim camp
   town: newcastle
   type: sports
-  age_label: "Ages on the camp page"
-  day_label: "Day camp"
-  location: "13750 Newcastle Golf Club Rd, Newcastle"
+  age_label: Ages on the camp page
+  day_label: Day camp
+  location: 13750 Newcastle Golf Club Rd, Newcastle
   lat: 47.540969
   lng: -122.155923
-  weeks: "Selected weeks from June 22 to August 21 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
-  source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
-  source_label: "YMCA page"
-  last_verified: "2026-12-15"
+  weeks: Selected weeks from June 22 to August 21 in 2026
+  hint: In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February.
+  source: https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports
+  source_label: YMCA page
+  last_verified: '2026-12-15'
 - id: ymca-sammamish-sports
   name: Sammamish Community Y sport and swim camp
   town: sammamish
   type: sports
-  age_label: "Ages on the camp page"
-  day_label: "Day camp"
-  location: "831 228th Ave SE, Sammamish"
+  age_label: Ages on the camp page
+  day_label: Day camp
+  location: 831 228th Ave SE, Sammamish
   lat: 47.600661
   lng: -122.038773
-  weeks: "Selected weeks from June 22 to August 21 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
-  source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports"
-  source_label: "YMCA page"
-  last_verified: "2026-12-15"
+  weeks: Selected weeks from June 22 to August 21 in 2026
+  hint: 2027 YMCA day camp registration opens in early February 2027.
+  source: https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/swim-sports
+  source_label: YMCA page
+  last_verified: '2026-12-27'
+  confirmed_2027: true
 - id: code-ninjas-sammamish
   name: Code Ninjas Sammamish
   town: sammamish
   type: stem
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages 5 to 14+"
-  day_label: "Half day or full day"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 14+
+  day_label: Half day or full day
   full_day: true
-  location: "Pine Lake Village, 3056 Issaquah Pine Lake Road SE, Sammamish"
+  location: Pine Lake Village, 3056 Issaquah Pine Lake Road SE, Sammamish
   lat: 47.581861
   lng: -122.032992
-  weeks: "The center listed ten weeks, June 21 to August 25, 2027. Those weeks are not on the camp calendar yet."
-  hint: "Morning and afternoon sessions can be paired for a full day. Themes include Minecraft, robotics, AI, 3D printing, game development, digital art, and web and mobile apps."
-  source: "https://www.codeninjas.com/wa-sammamish/camps"
-  source_label: "Camp page"
-  last_verified: "2026-12-02"
+  weeks: The center listed ten weeks, June 21 to August 25, 2027. Those weeks are not on the camp calendar yet.
+  hint: Morning and afternoon sessions can be paired for a full day. Themes include Minecraft, robotics, AI, 3D printing, game development, digital art, and web and mobile apps.
+  source: https://www.codeninjas.com/wa-sammamish/camps
+  source_label: Camp page
+  last_verified: '2026-12-02'
 - id: ymca-outdoor
   name: YMCA Outdoor Day Camp at Camp Terry
   town: preston
   type: outdoor
-  age_groups: [kids]
-  age_label: "Entering grades 1 to 4"
-  day_label: "Full day, 9 a.m. to 4 p.m."
+  age_groups:
+  - kids
+  age_label: Entering grades 1 to 4
+  day_label: Full day, 9 a.m. to 4 p.m.
   full_day: true
-  location: "Camp Terry, Preston. Drop-off also at Coal Creek Y in Newcastle."
-  weeks: "June 22 through August 26 in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
-  source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/outdoor-day"
-  source_label: "YMCA page"
-  last_verified: "2026-12-15"
+  location: Camp Terry, Preston. Drop-off also at Coal Creek Y in Newcastle.
+  weeks: June 22 through August 26 in 2026
+  hint: In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February.
+  source: https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/programs/outdoor-day
+  source_label: YMCA page
+  last_verified: '2026-12-15'
 - id: ymca-discovery-redmond
   name: YMCA Discovery Camp in Redmond
   town: redmond
   type: general
-  age_label: "Ages on the camp page"
-  day_label: "Day camp"
-  location: "Ben Rush Elementary and Horace Mann Elementary"
-  weeks: "East region day camps in 2026"
-  hint: "In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February."
-  source: "https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/region/east"
-  source_label: "YMCA page"
-  last_verified: "2026-12-15"
+  age_label: Ages on the camp page
+  day_label: Day camp
+  location: Ben Rush Elementary and Horace Mann Elementary
+  weeks: East region day camps in 2026
+  hint: In 2026, returning families registered February 4, members February 11, and everyone else February 18. The Y says 2027 registration opens in early February.
+  source: https://www.seattleymca.org/programs/camp-and-outdoor-leadership/day-camp/region/east
+  source_label: YMCA page
+  last_verified: '2026-12-15'
 - id: pacsci-bellevue
   name: Pacific Science Center at Mercer Slough
   town: bellevue
   type: stem
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Grades PreK to 8"
-  day_label: "Day camp"
-  location: "1625 118th Ave SE, Bellevue"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades PreK to 8
+  day_label: Day camp
+  location: 1625 118th Ave SE, Bellevue
   lat: 47.595898
   lng: -122.183215
-  weeks: "June 22 through August 21 in 2026"
-  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m."
-  source: "https://pacificsciencecenter.org/education/camps/"
-  source_label: "Camp guide"
+  weeks: June 22 through August 21 in 2026
+  hint: For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m.
+  source: https://pacificsciencecenter.org/education/camps/
+  source_label: Camp guide
   confirmed_2027: true
-  reg_on: "2027-02-08"
-  last_verified: "2026-12-15"
+  reg_on: '2027-02-08'
+  last_verified: '2026-12-15'
 - id: pacsci-bothell
   name: Pacific Science Center in Bothell
   town: bothell
   type: stem
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Grades PreK to 8"
-  day_label: "Day camp"
-  location: "Woodinville Montessori, 19102 N Creek Pkwy, Bothell"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades PreK to 8
+  day_label: Day camp
+  location: Woodinville Montessori, 19102 N Creek Pkwy, Bothell
   lat: 47.766897
   lng: -122.183279
-  weeks: "June 22 through August 21 in 2026"
-  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m."
-  source: "https://pacificsciencecenter.org/education/camps/"
-  source_label: "Camp guide"
+  weeks: June 22 through August 21 in 2026
+  hint: For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m.
+  source: https://pacificsciencecenter.org/education/camps/
+  source_label: Camp guide
   confirmed_2027: true
-  reg_on: "2027-02-08"
-  last_verified: "2026-12-15"
+  reg_on: '2027-02-08'
+  last_verified: '2026-12-15'
 - id: pacsci-kenmore
   name: Pacific Science Center in Kenmore
   town: kenmore
   type: outdoor
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Grades PreK to 8"
-  day_label: "All outdoors"
-  location: "14445 Juanita Dr NE, Kenmore"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades PreK to 8
+  day_label: All outdoors
+  location: 14445 Juanita Dr NE, Kenmore
   lat: 47.733531
   lng: -122.256648
-  weeks: "June 22 through August 21 in 2026"
-  hint: "For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m. This site is all outdoors."
-  source: "https://pacificsciencecenter.org/education/camps/"
-  source_label: "Camp guide"
+  weeks: June 22 through August 21 in 2026
+  hint: For 2027, members register Monday, February 1 at 10 a.m. and everyone else Monday, February 8 at 10 a.m. This site is all outdoors.
+  source: https://pacificsciencecenter.org/education/camps/
+  source_label: Camp guide
   confirmed_2027: true
-  reg_on: "2027-02-08"
-  last_verified: "2026-12-15"
+  reg_on: '2027-02-08'
+  last_verified: '2026-12-15'
 - id: skyhawks-kirkland
   name: Skyhawks sports camps in Kirkland
   town: kirkland
   type: sports
-  age_label: "Ages vary by session"
-  day_label: "Session length varies"
-  location: "Kirkland. The site varies by session."
-  weeks: "2027 sessions are not posted yet"
-  hint: "Skyhawks lists summer sports camps for Kirkland. The 2027 weeks are not on the page yet."
-  source: "https://skyhawks.com/sports-academy-in-kirkland-wa-98034/"
-  source_label: "Skyhawks page"
-  last_verified: "2026-12-15"
+  age_label: Ages vary by session
+  day_label: Session length varies
+  location: Kirkland. The site varies by session.
+  weeks: 2027 sessions are not posted yet
+  hint: Skyhawks lists summer sports camps for Kirkland. The 2027 weeks are not on the page yet.
+  source: https://skyhawks.com/sports-academy-in-kirkland-wa-98034/
+  source_label: Skyhawks page
+  last_verified: '2026-12-15'
 - id: skyhawks-issaquah
   name: Skyhawks sports camps in Issaquah
   town: issaquah
   type: sports
-  age_label: "Ages vary by session"
-  day_label: "Session length varies"
-  location: "Issaquah. The site varies by session."
-  weeks: "2027 sessions are not posted yet"
-  hint: "Skyhawks lists summer sports camps for Issaquah. The 2027 weeks are not on the page yet."
-  source: "https://skyhawks.com/youth-sports-near-me-in-issaquah-wa-98027/"
-  source_label: "Skyhawks page"
-  last_verified: "2026-12-15"
+  age_label: Ages vary by session
+  day_label: Session length varies
+  location: Issaquah. The site varies by session.
+  weeks: 2027 sessions are not posted yet
+  hint: Skyhawks lists summer sports camps for Issaquah. The 2027 weeks are not on the page yet.
+  source: https://skyhawks.com/youth-sports-near-me-in-issaquah-wa-98027/
+  source_label: Skyhawks page
+  last_verified: '2026-12-15'
 - id: outdoors-for-all
   name: Outdoors for All at Lake Sammamish
   town: issaquah
   type: outdoor
-  age_groups: [kids, tweens, teens]
-  age_label: "Ages 7 to 17"
-  day_label: "9 a.m. to 3 p.m."
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 17
+  day_label: 9 a.m. to 3 p.m.
   full_day: true
-  location: "Lake Sammamish State Park, Issaquah"
+  location: Lake Sammamish State Park, Issaquah
   lat: 47.558673
   lng: -122.059308
-  weeks: "A posted 2026 week was June 22 to 26"
-  hint: "In 2026, one posted week was June 22 to 26, 9 a.m. to 3 p.m., with cycling, swimming, hiking, and climbing."
-  source: "https://outdoorsforall.org/events/youth-summer-camp-at-lake-sammamish/"
-  source_label: "Camp page"
-  last_verified: "2026-12-15"
+  weeks: A posted 2026 week was June 22 to 26
+  hint: In 2026, one posted week was June 22 to 26, 9 a.m. to 3 p.m., with cycling, swimming, hiking, and climbing.
+  source: https://outdoorsforall.org/events/youth-summer-camp-at-lake-sammamish/
+  source_label: Camp page
+  last_verified: '2026-12-15'
 - id: mercer-island-partners
   name: Mercer Island partner summer camps
   town: mercer-island
   type: general
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages 5 to 18"
-  day_label: "Full day and shorter options"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 18
+  day_label: Full day and shorter options
   full_day: true
-  location: "Mercer Island Parks partners"
-  weeks: "June 22 through August 14 in 2026"
-  hint: "In 2026 the city listed Coding with Kids for ages 5 to 12, June 22 through August 7, and a learn-to-row week series for ages 13 to 18. 2027 is not posted."
-  source: "https://www.mercerisland.gov/parksrec/page/summer-camps-0"
-  source_label: "City page"
-  last_verified: "2026-10-03"
+  location: Mercer Island Parks partners
+  weeks: June 22 through August 14 in 2026
+  hint: In 2026 the city listed Coding with Kids for ages 5 to 12, June 22 through August 7, and a learn-to-row week series for ages 13 to 18. 2027 is not posted.
+  source: https://www.mercerisland.gov/parksrec/page/summer-camps-0
+  source_label: City page
+  last_verified: '2026-10-03'
 - id: cougar-mountain-stables
   name: Cougar Mountain Stables horse and farm camps
   town: renton
   type: outdoor
-  age_groups: [preschool, kids, tweens, teens]
-  age_label: "Ages 5 to 15, depending on program"
-  day_label: "Full day, half day, and day passes"
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 15, depending on program
+  day_label: Full day, half day, and day passes
   full_day: true
-  location: "15019 SE May Valley Rd, Renton"
+  location: 15019 SE May Valley Rd, Renton
   lat: 47.515539
   lng: -122.139745
-  weeks: "Monday through Thursday camp weeks in summer 2027"
-  hint: "Riding, horse care, farm animals, crafts, and outdoor play. Week camps run Monday to Thursday, 9 a.m. to 3 p.m. Half day is 9 a.m. to noon, and day passes are 10 a.m. to 2 p.m. 2027 registration opens January 1."
+  weeks: Monday through Thursday camp weeks in summer 2027
+  hint: Riding, horse care, farm animals, crafts, and outdoor play. Week camps run Monday to Thursday, 9 a.m. to 3 p.m. Half day is 9 a.m. to noon, and day passes are 10 a.m. to 2 p.m. 2027 registration opens January 1.
   confirmed_2027: true
-  reg_on: "2027-01-01"
+  reg_on: '2027-01-01'
   on_signup_list: true
-  source: "https://www.cougarmountainstables.com/camp"
-  source_label: "Camp page"
-  last_verified: "2026-12-26"
+  source: https://www.cougarmountainstables.com/camp
+  source_label: Camp page
+  last_verified: '2026-12-26'
+- id: bothell-parks-camps
+  name: Bothell Parks sports clinics and camps
+  town: bothell
+  type: parks
+  age_groups:
+  - kids
+  - tweens
+  age_label: Youth ages vary by camp
+  location: Bothell parks and fields
+  hint: City of Bothell youth sports clinics and summer camps. 2027 schedule not posted yet.
+  source: https://www.bothellwa.gov/255/Sports-Clinics-Camps
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: carnation-skyhawks-parks
+  name: Carnation Parks summer sports camps
+  town: carnation
+  type: parks
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  location: Carnation parks
+  hint: City of Carnation partner summer sports camps with Skyhawks. Check the city page for 2027 dates.
+  source: https://www.carnationwa.gov/departments/parks/
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: duvall-recreation-camps
+  name: Duvall Recreation summer programs
+  town: duvall
+  type: parks
+  age_groups:
+  - kids
+  - tweens
+  location: Duvall parks and schools
+  hint: City of Duvall summer recreation programs and partner camps including YMCA day camp. 2027 dates not posted yet.
+  source: https://duvallwa.gov/197/Recreation
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: kenmore-recreation-camps
+  name: Kenmore waterfront and partner summer camps
+  town: kenmore
+  type: parks
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Kenmore parks and waterfront
+  hint: City of Kenmore partner summer camps including waterfront rowing, paddling, and Skyhawks sports. 2027 dates not posted yet.
+  source: https://www.kenmorewa.gov/our-city/recreation
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: maple-valley-camp-wild
+  name: Maple Valley Camp Wild
+  town: maple-valley
+  type: parks
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 11
+  full_day: true
+  day_label: Full day
+  location: Lake Wilderness Park, Maple Valley
+  hint: City of Maple Valley summer day camp at Lake Wilderness Park. 2027 dates not posted yet.
+  source: https://maplevalleywa.gov/government/departments/parks_and_recreation/recreation_programs/camp_wild.php
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: maple-valley-expedition-outdoors
+  name: Maple Valley Expedition Outdoors
+  town: maple-valley
+  type: outdoor
+  age_groups:
+  - tweens
+  - teens
+  age_label: Ages 11 to 14
+  full_day: true
+  day_label: Full day
+  location: Maple Valley parks
+  hint: City of Maple Valley outdoor adventure camp for tweens and teens. 2027 dates not posted yet.
+  source: https://www.maplevalleywa.gov/government/departments/parks_and_recreation/recreation_programs/expedition_outdoors.php
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: maple-valley-wilderness-adventure
+  name: Maple Valley Wilderness Adventure Camp
+  town: maple-valley
+  type: parks
+  age_groups:
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Lake Wilderness, Maple Valley
+  hint: City of Maple Valley outdoor day camp program. 2027 dates not posted yet.
+  source: https://www.maplevalleywa.gov/government/departments/parks_and_recreation/recreation_programs/wilderness_adventure_camp.php
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: si-view-kids-camps
+  name: Si View Metro Parks kids summer camps
+  town: north-bend
+  type: parks
+  age_groups:
+  - kids
+  age_label: Grades K to 5
+  full_day: true
+  day_label: Full day
+  location: Si View Park, North Bend
+  confirmed_2027: true
+  reg_on: '2027-04-02'
+  hint: 2027 summer camp registration opens April 2, 2027. Activity details expected in mid-March.
+  source: https://www.siviewpark.org/summer-camps-kids.phtml
+  source_label: Si View Parks
+  last_verified: '2026-12-27'
+- id: si-view-sports-camps
+  name: Si View Metro Parks sports camps
+  town: north-bend
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Si View Park and North Bend fields
+  confirmed_2027: true
+  reg_on: '2027-04-02'
+  hint: 2027 summer sports camp registration opens April 2, 2027, including Skyhawks camps.
+  source: https://www.siviewpark.org/summer-camps-sports.phtml
+  source_label: Si View Parks
+  last_verified: '2026-12-27'
+- id: si-view-teen-camps
+  name: Si View Metro Parks teen summer camps
+  town: north-bend
+  type: parks
+  age_groups:
+  - tweens
+  - teens
+  age_label: Grades 6 to 9
+  full_day: true
+  day_label: Full day
+  location: Si View Park, North Bend
+  confirmed_2027: true
+  reg_on: '2027-04-02'
+  hint: 2027 teen summer camp registration opens April 2, 2027.
+  source: https://www.siviewpark.org/summer-camps-teens.phtml
+  source_label: Si View Parks
+  last_verified: '2026-12-27'
+- id: renton-parks-youth-camps
+  name: Renton Parks youth summer programs and camps
+  town: renton
+  type: parks
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  location: Renton community centers and parks
+  hint: City of Renton youth recreation and summer day camps. 2027 dates not posted yet.
+  source: https://www.rentonwa.gov/Activities-Events/Activities/Youth-and-Family-Programs
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: sammamish-parks-recreation
+  name: Sammamish Recreation summer camps
+  town: sammamish
+  type: parks
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  location: Sammamish parks and community center
+  hint: City of Sammamish partner summer camps and recreation guide. 2027 dates not posted yet.
+  source: https://www.sammamish.us/our-community/recreation
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: snoqualmie-parks-recreation
+  name: Snoqualmie Parks and Recreation summer camps
+  town: snoqualmie
+  type: parks
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Snoqualmie parks and community centers
+  hint: City of Snoqualmie recreation catalog and summer programs. 2027 dates not posted yet.
+  source: https://secure.rec1.com/WA/snoqualmie-wa
+  source_label: City catalog
+  last_verified: '2026-12-27'
+- id: bellevue-kelsey-creek-farm
+  name: Kelsey Creek Farm summer camps
+  town: bellevue
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 4 to 10
+  day_label: Half or full day
+  full_day: true
+  location: Kelsey Creek Farm Park, Bellevue
+  confirmed_2027: true
+  reg_on: '2027-03-29'
+  hint: Bellevue Parks farm animal and nature camps. Resident registration opens March 29, 2027; general registration April 5, 2027.
+  source: https://bellevuewa.gov/city-government/departments/parks/community-centers/kelsey-creek-farm/kelsey-creek-farm-programs
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: redmond-farrel-mcwhirter-farm
+  name: Farrel-McWhirter Park farm and pony camps
+  town: redmond
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 11
+  day_label: Half or full day
+  full_day: true
+  location: Farrel-McWhirter Park, Redmond
+  hint: Redmond Parks farm, garden, and pony camps at Farrel-McWhirter Park. 2027 registration day not posted yet.
+  source: https://www.redmond.gov/288/Farrel-McWhirter-Park
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: bellevue-youth-theatre
+  name: Bellevue Youth Theatre summer camps
+  town: bellevue
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue Youth Theatre, Crossroads
+  confirmed_2027: true
+  reg_on: '2027-03-29'
+  hint: Inclusive youth theater camps through Bellevue Parks. Resident registration opens March 29, 2027.
+  source: https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre
+  source_label: City page
+  last_verified: '2026-12-27'
+- id: ymca-northshore-bothell
+  name: Northshore YMCA summer day camps
+  town: bothell
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 12
+  full_day: true
+  day_label: Full day
+  location: Northshore YMCA, Bothell
+  confirmed_2027: true
+  hint: 2027 YMCA day camp registration opens in early February 2027.
+  source: https://www.seattleymca.org/locations/northshore-ymca
+  source_label: YMCA page
+  last_verified: '2026-12-27'
+- id: ymca-snoqualmie-valley
+  name: Snoqualmie Valley YMCA summer day camps
+  town: snoqualmie
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 12
+  full_day: true
+  day_label: Full day
+  location: Snoqualmie Valley YMCA, Snoqualmie
+  confirmed_2027: true
+  hint: 2027 YMCA day camp registration opens in early February 2027.
+  source: https://www.seattleymca.org/locations/snoqualmie-valley-ymca
+  source_label: YMCA page
+  last_verified: '2026-12-27'
+- id: bgc-mercer-island
+  name: Boys & Girls Clubs of King County (Mercer Island)
+  town: mercer-island
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades K to 8
+  full_day: true
+  day_label: Full day
+  location: Mercer Island Boys & Girls Club
+  hint: Weekly summer day camps at the Mercer Island club. 2027 dates not posted yet.
+  source: https://positiveplace.org/clubs/mercer-island/
+  source_label: Club page
+  last_verified: '2026-12-27'
+- id: bgc-kirkland
+  name: Boys & Girls Clubs of King County (Kirkland)
+  town: kirkland
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades K to 8
+  full_day: true
+  day_label: Full day
+  location: Kirkland Boys & Girls Club
+  hint: Summer day camps and sports camps at the Kirkland club. 2027 dates not posted yet.
+  source: https://positiveplace.org/clubs/kirkland/
+  source_label: Club page
+  last_verified: '2026-12-27'
+- id: bgc-redmond
+  name: Boys & Girls Clubs of King County (Redmond)
+  town: redmond
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades K to 5
+  full_day: true
+  day_label: Full day
+  location: Redmond Elementary club site
+  hint: Summer day camp program through Boys & Girls Clubs of King County. 2027 dates not posted yet.
+  source: https://positiveplace.org/clubs/redmond/
+  source_label: Club page
+  last_verified: '2026-12-27'
+- id: id-tech-bellevue-college
+  name: iD Tech Camps at Bellevue College
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 17
+  full_day: true
+  day_label: Full day
+  location: Bellevue College
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 coding, game design, AI, and robotics camps at Bellevue College.
+  source: https://www.idtech.com/locations/washington-summer-camps/bellevue-college
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: digipen-open-world-redmond
+  name: DigiPen Open World summer camps (Redmond)
+  town: redmond
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 18
+  full_day: true
+  day_label: Full day
+  location: DigiPen campus, Redmond
+  weeks: Sessions start June 21, 2027
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 game design, coding, art, and music tech camps at DigiPen in Redmond.
+  source: https://discoveropenworld.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: digipen-open-world-bothell
+  name: DigiPen Open World summer camps (Bothell)
+  town: bothell
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 18
+  full_day: true
+  day_label: Full day
+  location: Bothell campus
+  weeks: Summer 2027 sessions posted
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 coding, game design, and digital art camps in Bothell.
+  source: https://discoveropenworld.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: coding-with-kids-eastside
+  name: Coding with Kids summer camps
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue and Eastside locations
+  hint: Summer camp registrations typically open in January.
+  source: https://www.codingwithkids.com/region/seattle
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: code-ninjas-kirkland
+  name: Code Ninjas Kirkland summer camps
+  town: kirkland
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 5 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Code Ninjas, Kirkland
+  hint: Minecraft, Roblox, robotics, and coding camps. 2027 dates not posted yet.
+  source: https://www.codeninjas.com/wa-kirkland/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: snapology-eastside
+  name: Snapology of Eastside LEGO and robotics camps
+  town: bellevue
+  type: stem
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue and Eastside partner sites
+  hint: LEGO engineering, robotics, and STEAM camps across the Eastside. 2027 dates not posted yet.
+  source: https://snapologyofeastside.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: destination-science-bellevue
+  name: Destination Science summer camps
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  age_label: Ages 5 to 11
+  full_day: true
+  day_label: Full day
+  location: Bellevue and Eastside school sites
+  hint: Hands-on science and robotics day camps. 2027 dates not posted yet.
+  source: https://destinationscience.org/seattle-science-camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: popsmart-academy-sammamish
+  name: PopSmart Academy summer camps
+  town: sammamish
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Sammamish and Issaquah
+  hint: Public speaking, coding, and STEM enrichment camps. 2027 dates not posted yet.
+  source: https://popsmartacademy.com/campsnew.asp
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: thinkahead-lab-redmond
+  name: ThinkAhead Lab STEM camps
+  town: redmond
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Redmond, Bellevue, and Bothell
+  hint: Hands-on robotics, coding, and maker camps. 2027 dates not posted yet.
+  source: https://thinkaheadlab.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: blaze-robotics-bellevue
+  name: Blaze Robotics Academy summer camps
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Grades 1 to 10
+  full_day: true
+  day_label: Full day
+  location: Bellevue
+  hint: Robotics, programming, and chess summer camps. 2027 dates not posted yet.
+  source: https://www.blazeroboticsacademy.org/chess-plus-blaze-robotics-summer-programming
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: chess4life-bellevue
+  name: Chess4Life summer chess camps
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 5 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue and Eastside locations
+  hint: Beginner through tournament chess camps. 2027 dates not posted yet.
+  source: https://chess4life.com/programs/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: camp-galileo-eastside
+  name: Camp Galileo innovation camps
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades K to 10
+  full_day: true
+  day_label: Full day
+  location: Eastside and Seattle area campuses
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 enrollment is open now for STEAM art, science, and outdoor innovation camps.
+  source: https://galileo-camps.com/our-camps/seattle-locations/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: studio-east-kirkland
+  name: Studio East theater summer camps
+  town: kirkland
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 19
+  day_label: Half or full day
+  full_day: true
+  location: Studio East, Kirkland and Eastside sites
+  confirmed_2027: true
+  reg_on: '2027-02-01'
+  hint: 2027 summer theater camp schedule is posted. Registration opens February 1, 2027.
+  source: https://studio-east.org/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: kirkland-arts-center
+  name: Kirkland Arts Center summer art camps
+  town: kirkland
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 17
+  day_label: Half or full day
+  full_day: true
+  location: Kirkland Arts Center, Peter Kirk Building
+  confirmed_2027: true
+  reg_on: '2027-01-05'
+  hint: 2027 Creative Arts Summer Camp registration opens January 5, 2027 at noon.
+  source: https://kirklandartscenter.org/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: village-theatre-kidstage-issaquah
+  name: Village Theatre KIDSTAGE summer camps
+  town: issaquah
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Village Theatre, Issaquah
+  hint: Musical theater, acting, and production camps in downtown Issaquah. 2027 dates not posted yet.
+  source: https://villagetheatre.org/classes-camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: youth-theatre-northwest-mi
+  name: Youth Theatre Northwest summer camps
+  town: mercer-island
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Mercer Island
+  hint: Drama, musical theater, and improv summer camps. 2027 dates coming soon.
+  source: https://youththeatre.org/classes-and-camps/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: bellevue-arts-museum
+  name: Bellevue Arts Museum youth programs
+  town: bellevue
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  location: Bellevue Arts Museum, Downtown Bellevue
+  hint: Watch the museum's public programs page for 2027 summer art camps.
+  source: https://www.bellevuearts.org/public-programs-and-events
+  source_label: Museum page
+  last_verified: '2026-12-27'
+- id: redmond-academy-theatre-arts
+  name: Redmond Academy of Theatre Arts
+  town: redmond
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Redmond
+  hint: Musical theater and acting programs in Redmond. 2027 summer dates not posted yet.
+  source: https://www.redmondacademy.org/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: school-of-rock-bellevue
+  name: School of Rock Bellevue music camps
+  town: bellevue
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 18
+  full_day: true
+  day_label: Full day
+  location: School of Rock, Bellevue
+  hint: Week-long rock band, songwriting, and instrument camps ending in a live show. 2027 summer dates not posted yet.
+  source: https://www.schoolofrock.com/locations/bellevue/music-camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: school-of-rock-issaquah
+  name: School of Rock Issaquah music camps
+  town: issaquah
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 18
+  full_day: true
+  day_label: Full day
+  location: School of Rock, Issaquah
+  hint: Band performance and music camps for beginners and experienced young musicians. 2027 summer dates not posted yet.
+  source: https://www.schoolofrock.com/locations/issaquah/music-camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: almost-famous-kirkland
+  name: Almost Famous Kirkland theater and music camps
+  town: kirkland
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Kirkland
+  hint: Theater and music camps including neurodiverse-friendly sessions. 2027 summer dates not posted yet.
+  source: https://almostfamouskirkland.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: nw-film-camp-kirkland
+  name: NW Film Camp (Kirkland)
+  town: kirkland
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 8 to 17
+  full_day: true
+  day_label: Full day
+  location: Kirkland
+  confirmed_2027: true
+  hint: 2027 filmmaking, acting for camera, and video production camps include Kirkland.
+  source: https://nwfilmcamp.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: emerald-ballet-bellevue
+  name: Emerald Ballet Academy summer dance camps
+  town: bellevue
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  location: Bellevue
+  hint: Ballet and creative movement summer camps. 2027 dates not posted yet.
+  source: https://emeraldballetacademy.com/
+  source_label: Studio site
+  last_verified: '2026-12-27'
+- id: pnb-school-bellevue
+  name: Pacific Northwest Ballet School Summer Day Program
+  town: bellevue
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Francia Russell Center, Bellevue
+  hint: Summer ballet and dance day program at PNB's Bellevue studios. Check for 2027 dates.
+  source: https://www.pnb.org/school/summer/day-program/
+  source_label: PNB School
+  last_verified: '2026-12-27'
+- id: evergreen-city-ballet-renton
+  name: Evergreen City Ballet summer programs
+  town: renton
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Renton
+  hint: Summer ballet workshops and intensives in Renton. 2027 dates not posted yet.
+  source: https://www.evergreencityballet.org/ballet-summer-intensive
+  source_label: Studio site
+  last_verified: '2026-12-27'
+- id: music-works-nw-bellevue
+  name: Music Works Northwest summer camps
+  town: bellevue
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue
+  confirmed_2027: true
+  hint: 2027 summer music camp enrollment opens in early January 2027.
+  source: https://www.musicworksnw.org/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: splashing-cat-studio-kenmore
+  name: Splashing Cat Studio art camps
+  town: kenmore
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  location: Kenmore
+  hint: Visual art and painting summer camps. 2027 announcements expected in December or January.
+  source: https://splashingcatstudio.com/summer-camps
+  source_label: Studio site
+  last_verified: '2026-12-27'
+- id: issaquah-dance-theatre
+  name: Issaquah Dance Theatre summer dance camps
+  town: issaquah
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  location: Issaquah
+  hint: Summer dance camps. Studio says to check back in March 2027.
+  source: https://www.issaquahdance.com/summerdancecamp
+  source_label: Studio site
+  last_verified: '2026-12-27'
+- id: renton-civic-theatre
+  name: Renton Civic Theatre youth summer camps
+  town: renton
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Downtown Renton
+  hint: Youth theater summer camps at Renton Civic Theatre. Watch the homepage for 2027 dates.
+  source: https://www.rentoncivictheatre.org/
+  source_label: Theatre site
+  last_verified: '2026-12-27'
+- id: froglegs-kirkland
+  name: FrogLegs Cooking School summer camps (Kirkland)
+  town: kirkland
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 13
+  day_label: Half or full day
+  full_day: true
+  location: Market St, Kirkland
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 hands-on cooking and baking summer camps are open for registration now.
+  source: https://froglegskca.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: froglegs-redmond
+  name: FrogLegs Cooking School summer camps (Redmond)
+  town: redmond
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 13
+  day_label: Half or full day
+  full_day: true
+  location: Redmond
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 hands-on cooking and baking summer camps are open for registration now.
+  source: https://froglegskca.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: gymnastics-connection-kirkland
+  name: The Gymnastics Connection summer camps
+  town: kirkland
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Kirkland
+  hint: Gymnastics and mini camps in Kirkland. Site still lists 2026 weeks; 2027 dates not posted yet.
+  source: https://gymnasticsconnection.com/summer-camps-1
+  source_label: Gym site
+  last_verified: '2026-12-27'
+- id: arena-sports-redmond
+  name: Arena Sports Redmond summer camp
+  town: redmond
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Arena Sports, Redmond
+  confirmed_2027: true
+  hint: Indoor soccer, field games, and inflatables. Summer 2027 dates TBD.
+  source: https://www.arenasports.net/locations/redmond/camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: sno-king-kirkland
+  name: Sno-King Ice Arenas summer skating camps (Kirkland)
+  town: kirkland
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Sno-King Ice Arena, Kirkland
+  hint: Leap Into Summer and Learn to Skate ice camps. 2027 dates not posted yet.
+  source: https://www.snokingicearenas.com/program/leap-into-summer-camp/
+  source_label: Arena site
+  last_verified: '2026-12-27'
+- id: sno-king-renton
+  name: Sno-King Ice Arenas summer skating camps (Renton)
+  town: renton
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Sno-King Ice Arena, Renton
+  hint: Ice skating and off-ice games summer camps. 2027 dates not posted yet.
+  source: https://www.snokingicearenas.com/program/leap-into-summer-camp/
+  source_label: Arena site
+  last_verified: '2026-12-27'
+- id: pedalheads-issaquah
+  name: Pedalheads bike camps (Issaquah)
+  town: issaquah
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Issaquah
+  hint: Learn-to-ride bike camps for beginners through trail riders. 2027 dates not posted yet.
+  source: https://pedalheads.com/en/washington
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: pedalheads-kirkland
+  name: Pedalheads bike camps (Kirkland)
+  town: kirkland
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Kirkland
+  hint: Learn-to-ride bike camps in Kirkland. 2027 dates not posted yet.
+  source: https://pedalheads.com/en/washington
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: pedalheads-mercer-island
+  name: Pedalheads bike camps (Mercer Island)
+  town: mercer-island
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Mercer Island
+  hint: Learn-to-ride bike camps on Mercer Island. 2027 dates not posted yet.
+  source: https://pedalheads.com/en/washington
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: pedalheads-renton
+  name: Pedalheads bike camps (Renton)
+  town: renton
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Renton
+  hint: Learn-to-ride bike camps in Renton. 2027 dates not posted yet.
+  source: https://pedalheads.com/en/washington
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: pedalheads-sammamish
+  name: Pedalheads bike camps (Sammamish)
+  town: sammamish
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Sammamish
+  hint: Learn-to-ride bike camps in Sammamish. 2027 dates not posted yet.
+  source: https://pedalheads.com/en/washington
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: bay-club-bellevue
+  name: Bay Club Bellevue kids summer camps
+  town: bellevue
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Bay Club Bellevue (formerly PRO Club)
+  hint: Multi-sport, swim, and day camps at Bay Club Bellevue. 2027 dates not posted yet.
+  source: https://bayclubs.com/amenity/kids-camps
+  source_label: Club site
+  last_verified: '2026-12-27'
+- id: samena-swim-bellevue
+  name: Samena Swim & Recreation Club summer camps
+  town: bellevue
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 14
+  full_day: true
+  day_label: Full day
+  location: Samena Club, Lake Hills, Bellevue
+  confirmed_2027: true
+  hint: Summer 2027 camp brochure is posted on the Samena Club site.
+  source: https://samena.com/summer-camps/
+  source_label: Club site
+  last_verified: '2026-12-27'
+- id: gymnastics-east-bellevue
+  name: Gymnastics East summer camps (Bellevue)
+  town: bellevue
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  location: Bellevue
+  hint: Gymnastics camps for kids in Bellevue. 2027 dates not posted yet.
+  source: https://www.gymeast.com/
+  source_label: Gym site
+  last_verified: '2026-12-27'
+- id: gymnastics-east-issaquah
+  name: Gymnastics East summer camps (Issaquah)
+  town: issaquah
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  location: Issaquah
+  hint: Gymnastics camps for kids in Issaquah. 2027 dates not posted yet.
+  source: https://www.gymeast.com/
+  source_label: Gym site
+  last_verified: '2026-12-27'
+- id: edgeworks-climbing-bellevue
+  name: Edgeworks Climbing summer camps
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 15
+  day_label: Half or full day
+  full_day: true
+  location: Edgeworks Climbing, Bellevue
+  hint: Indoor rock climbing and bouldering camps. 2027 dates not posted yet.
+  source: https://edgeworksclimbing.com/bellevue/camps.html
+  source_label: Gym site
+  last_verified: '2026-12-27'
+- id: advantage-gymnastics-woodinville
+  name: Advantage Gymnastics Academy camps
+  town: woodinville
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  day_label: Half or full day
+  full_day: true
+  location: Woodinville
+  hint: Gymnastics and ninja-style movement camps in Woodinville. 2027 summer dates not posted yet.
+  source: https://www.advantagegym.com/camps
+  source_label: Gym site
+  last_verified: '2026-12-27'
+- id: woodinville-sports-club
+  name: Woodinville Sports Club Adventure Club camps
+  town: woodinville
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Woodinville Sports Club
+  hint: Multi-sport Adventure Club summer camps in Woodinville. 2027 dates not posted yet.
+  source: https://www.woodinvillesportsclub.com/summer-camps-adventureclub
+  source_label: Club site
+  last_verified: '2026-12-27'
+- id: kidstrong-bothell
+  name: KidStrong Bothell summer camps
+  town: bothell
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 4 to 9
+  full_day: true
+  day_label: Full day
+  location: Bothell
+  hint: Active fitness, confidence, and teamwork camps. 2027 dates not posted yet.
+  source: https://www.kidstrong.com/locations/bothell/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: kidstrong-issaquah
+  name: KidStrong Issaquah summer camps
+  town: issaquah
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 4 to 9
+  full_day: true
+  day_label: Full day
+  location: Issaquah
+  hint: Active fitness and teamwork camps for ages 4 to 9. 2027 dates not posted yet.
+  source: https://www.kidstrong.com/locations/issaquah/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: tops-kirkland-sports
+  name: TOPS Kirkland youth summer camps
+  town: kirkland
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  location: Kirkland
+  hint: Youth sports and fitness summer camps in Kirkland. 2027 dates not posted yet.
+  source: https://www.topskirkland.org/summercamps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: 425-kids-tennis-bellevue
+  name: 425 Kids Tennis summer camps
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  location: Bellevue and Sammamish courts
+  hint: Youth tennis camps and clinics. 2027 dates not posted yet.
+  source: https://www.425kidstennis.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: adidas-tennis-bellevue
+  name: adidas Tennis Camp at Bellevue High School
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 8 to 18
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue High School
+  weeks: First 2027 session July 12 to 15, 2027
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 tennis camp dates are posted and open for registration.
+  source: https://tenniscamper.com/camps/washington/bellevue-high-school/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: nike-soccer-redmond
+  name: Nike Soccer Camp in Redmond
+  town: redmond
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Redmond
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 Nike Soccer Camp sessions in Redmond are posted.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-redmond
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-baseball-bothell
+  name: Nike Baseball Camp in Bothell
+  town: bothell
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 7 to 13
+  day_label: Half or full day
+  full_day: true
+  location: Bothell
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 Nike Baseball Camp sessions in Bothell are posted.
+  source: https://www.ussportscamps.com/baseball/nike/baseball-camp-bothell
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: eastside-fc-soccer
+  name: Eastside FC summer soccer camps
+  town: issaquah
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Preston Athletic Fields and Eastside sites
+  hint: Youth soccer skills and striker camps. 2027 dates not posted yet.
+  source: https://www.eastsidefc.org/program/camps
+  source_label: Club site
+  last_verified: '2026-12-27'
+- id: kempo-martial-arts-bellevue
+  name: Academy of Kempo Martial Arts summer camp
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Bellevue
+  hint: Martial arts, games, and field trip summer camps. 2027 dates not posted yet.
+  source: https://martialartswa.com/programs/just-4-kids/summer-program
+  source_label: Studio site
+  last_verified: '2026-12-27'
+- id: fairwood-martial-arts-renton
+  name: Fairwood Martial Arts summer camp
+  town: renton
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Fairwood, Renton
+  hint: Martial arts and active day camps in Renton. 2027 dates not posted yet.
+  source: https://fairwoodmartialarts.com/summer-camp/
+  source_label: Studio site
+  last_verified: '2026-12-27'
+- id: kenmore-community-rowing
+  name: Kenmore Community Rowing Club junior camps
+  town: kenmore
+  type: sports
+  age_groups:
+  - tweens
+  - teens
+  age_label: Ages 12 to 18
+  location: Kenmore waterfront, Lake Washington
+  hint: Junior learn-to-row summer camps on the Kenmore waterfront. 2027 dates not posted yet.
+  source: https://kenmorerowing.org/
+  source_label: Club site
+  last_verified: '2026-12-27'
+- id: wilderness-awareness-duvall
+  name: Wilderness Awareness School summer camps (Duvall)
+  town: duvall
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 18
+  full_day: true
+  day_label: Full day
+  location: Duvall and Eastside parks
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 registration is open now for nature adventure, tracking, and survival day camps.
+  source: https://wildernessawareness.org/youth-programs/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: wilderness-awareness-kenmore
+  name: Wilderness Awareness School at Saint Edward State Park
+  town: kenmore
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  full_day: true
+  day_label: Full day
+  location: Saint Edward State Park, Kenmore
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 registration is open now for forest and nature day camps.
+  source: https://wildernessawareness.org/youth-programs/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: heartwood-nature-kenmore
+  name: Heartwood Nature Programs summer camp
+  town: kenmore
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 11
+  day_label: Half or full day
+  full_day: true
+  location: Saint Edward State Park (Kenmore) and Kirkland/Bothell sites
+  confirmed_2027: true
+  reg_on: '2027-01-21'
+  hint: 2027 forest and nature camp registration opens January 21, 2027.
+  source: https://www.heartwoodnatureprograms.org/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: enchanted-farms-duvall
+  name: Enchanted Farms summer animal camp
+  town: duvall
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  location: Duvall
+  confirmed_2027: true
+  hint: Farm animal care and outdoor camp in Duvall. 2027 dates coming soon; waitlist available.
+  source: https://www.enchantedfarmsduvall.com/summer-camp
+  source_label: Farm site
+  last_verified: '2026-12-27'
+- id: phoenix-farm-woodinville
+  name: Phoenix Farm horse summer camp
+  town: woodinville
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  location: Woodinville
+  confirmed_2027: true
+  hint: Horseback riding and barn care camp in Woodinville. 2027 dates and rates announced in early 2027.
+  source: https://www.phoenixfarm.com/summer-camp.html
+  source_label: Farm site
+  last_verified: '2026-12-27'
+- id: legacy-horse-camp-woodinville
+  name: Legacy Horse Camp
+  town: woodinville
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: Woodinville
+  hint: Hunter/jumper horseback riding and horsemanship summer camp in Woodinville. 2027 dates not posted yet.
+  source: https://www.legacyhorsecamp.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: red-gate-farm-sammamish
+  name: Red Gate Farm Day Camp
+  town: sammamish
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Sammamish
+  weeks: 2027 sessions start June 14, 2027
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 farm and outdoor day camp sessions starting June 14, 2027 are open for registration.
+  source: https://redgatefarmdaycamp.com/
+  source_label: Farm site
+  last_verified: '2026-12-27'
+- id: sammamish-animal-sanctuary-renton
+  name: Sammamish Animal Sanctuary summer camp
+  town: renton
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  location: Renton
+  hint: Hands-on farm animal sanctuary summer camp. 2027 dates not posted yet.
+  source: https://sammamishanimalsanctuary.org/camp
+  source_label: Sanctuary site
+  last_verified: '2026-12-27'
+- id: cougar-mountain-zoo-issaquah
+  name: Cougar Mountain Zoo summer camps
+  town: issaquah
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  location: Cougar Mountain Zoo, Issaquah
+  hint: Wildlife and zookeeper day camps at Cougar Mountain Zoo. 2027 dates not posted yet.
+  source: https://www.cougarmountainzoo.org/camps/
+  source_label: Zoo site
+  last_verified: '2026-12-27'
+- id: wolf-camp-lake-sammamish
+  name: Wolf Camp at Lake Sammamish
+  town: issaquah
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 15
+  full_day: true
+  day_label: Full day
+  location: Lake Sammamish State Park, Issaquah
+  weeks: 2027 sessions start June 21, 2027
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 wildlife tracking, survival, and outdoor science camp schedule is posted.
+  source: https://wolfcamp.org/youth/summer-day-camps-for-kids/lake-sammamish-issaquah-redmond-bellevue-seattle/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: trackers-earth-kirkland
+  name: Trackers Earth outdoor adventure camps (Kirkland)
+  town: kirkland
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades K to 12
+  full_day: true
+  day_label: Full day
+  location: Kirkland and Eastside parks
+  confirmed_2027: true
+  hint: 2027 outdoor craft, archery, wildlife, and wilderness survival camps. Registration opens soon.
+  source: https://trackersearth.com/blog/kirkland-summer-camps-2027/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: mountaineers-foothills-issaquah
+  name: The Mountaineers Foothills summer camps
+  town: issaquah
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  full_day: true
+  day_label: Full day
+  location: Issaquah area trails and parks
+  hint: Hiking, outdoor skills, and trail adventure camps. 2027 dates not posted yet.
+  source: https://www.mountaineers.org/youth/programs-by-location/foothills/foothills-summer-camps
+  source_label: Mountaineers
+  last_verified: '2026-12-27'
+- id: little-green-acres-redmond
+  name: Little Green Acres farm camp
+  town: redmond
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  location: Redmond area
+  hint: Small-group farm and garden summer camp. 2027 dates not posted yet.
+  source: https://littlegreenacres.com/summer-2026
+  source_label: Farm site
+  last_verified: '2026-12-27'
+- id: totem-outdoor-school-carnation
+  name: Totem Outdoor School summer camps
+  town: carnation
+  type: outdoor
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 13
+  day_label: Full day (Tue-Thu)
+  full_day: true
+  location: Carnation
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 forest and outdoor school summer camps posted for ages 3 to 13 in Carnation.
+  source: https://totemoutdoorschool.com/class-schedule-pricing/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: oxbow-farm-carnation
+  name: Oxbow Farm & Conservation Center summer camp
+  town: carnation
+  type: outdoor
+  age_groups:
+  - kids
+  age_label: Ages 5 to 11
+  full_day: true
+  day_label: Full day
+  location: Oxbow Farm, Carnation
+  hint: Organic farm, river, and conservation day camp in the Snoqualmie Valley. 2027 dates not posted yet.
+  source: https://www.oxbow.org/education/summercamp/
+  source_label: Farm site
+  last_verified: '2026-12-27'
+- id: nature-vision-redmond
+  name: Nature Vision summer day camps
+  town: redmond
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  full_day: true
+  day_label: Full day
+  location: Redmond parks
+  confirmed_2027: true
+  hint: Environmental science and nature day camps in Redmond. Check back in January 2027 for dates.
+  source: https://naturevision.org/day-camp-programs-and-summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: compass-outdoor-north-bend
+  name: Compass Outdoor Adventures
+  town: north-bend
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades 2 to 8
+  full_day: true
+  day_label: Full day, 9 a.m. to 3 or 4 p.m.
+  location: North Bend and Snoqualmie Valley
+  confirmed_2027: true
+  signup_open: true
+  hint: Summer 2027 mountain biking, hiking, geocaching, and river adventure camps in Snoqualmie Valley.
+  source: https://www.compassoutdooradventures.com/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: steve-and-kates-redmond
+  name: Steve & Kate's Camp (Redmond)
+  town: redmond
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  full_day: true
+  day_label: Full day, 8 a.m. to 6 p.m.
+  location: Redmond
+  confirmed_2027: true
+  hint: Flexible drop-in day camp with coding, sewing, baking, film, and sports. 2027 spring specials coming soon.
+  source: https://steveandkatescamp.com/redmond/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: steve-and-kates-bellevue
+  name: Steve & Kate's Camp (Bellevue)
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  full_day: true
+  day_label: Full day, 8 a.m. to 6 p.m.
+  location: Bellevue
+  confirmed_2027: true
+  hint: Flexible drop-in day camp in Bellevue. 2027 spring specials coming soon.
+  source: https://steveandkatescamp.com/bellevue-north/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: stroum-jcc-summer-j-camp
+  name: Stroum JCC Summer J Camp
+  town: mercer-island
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Grades K to 8
+  full_day: true
+  day_label: Full day
+  location: Stroum Jewish Community Center, Mercer Island
+  hint: Traditional and specialty day camps open to all families on Mercer Island. 2027 dates not posted yet.
+  source: https://sjcc.org/programs/j-kids/summer-j-camp/summer-camp-basics/
+  source_label: SJCC site
+  last_verified: '2026-12-27'
+- id: ke-camps-snoqualmie-ridge
+  name: KE Camps at The Club at Snoqualmie Ridge
+  town: snoqualmie
+  type: general
+  age_groups:
+  - kids
+  age_label: Ages 5 to 11
+  full_day: true
+  day_label: Full day
+  location: The Club at Snoqualmie Ridge, Snoqualmie
+  weeks: June 14 to August 6, 2027
+  confirmed_2027: true
+  reg_on: '2027-01-04'
+  hint: 2027 registration opens January 4, 2027 for club members and guests of members.
+  source: https://kecamps.com/camps/the-club-at-snoqualmie-ridge
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: champions-uw-bothell
+  name: Champions Great Outdoors at UW Bothell
+  town: bothell
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  full_day: true
+  day_label: Full day
+  location: UW Bothell Campus, Bothell
+  confirmed_2027: true
+  signup_open: true
+  hint: Summer 2027 day camp for ages 5 to 12 on the UW Bothell campus.
+  source: https://www.discoverchampions.com/landing-pages/bothell-summer-break
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: overlake-school-redmond
+  name: The Overlake School summer programs
+  town: redmond
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  location: The Overlake School, Redmond
+  hint: Academic, arts, and sports summer camps on the Overlake campus. 2027 dates not posted yet.
+  source: https://www.overlake.org/summer
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: bear-creek-school-redmond
+  name: The Bear Creek School summer camp
+  town: redmond
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  location: The Bear Creek School, Redmond
+  hint: Open to the public for arts, STEM, and sports camps. 2027 dates not posted yet.
+  source: https://www.tbcs.org/community/summer-camp
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: forest-ridge-futuremakers-bellevue
+  name: Forest Ridge FutureMakers Camp on the Ridge
+  town: bellevue
+  type: stem
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades 5 to 8
+  full_day: true
+  day_label: Full day, 9 a.m. to 3 p.m.
+  location: Forest Ridge School, Bellevue
+  hint: Coed STEM and maker camp for students entering grades 5 to 8. Check site for 2027 dates.
+  source: https://www.forestridge.org/student-experience/futuremakers-camp-on-the-ridge
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: open-window-school-bellevue
+  name: Open Window School summer camps
+  town: bellevue
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  age_label: Grades K to 8
+  full_day: true
+  day_label: Full day
+  location: Open Window School, Cougar Mountain, Bellevue
+  hint: Open to the public for grades K to 8. 2027 dates not posted yet.
+  source: https://www.openwindowschool.org/summer-offerings
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: kirkland-childrens-school
+  name: Kirkland Children's School summer camp
+  town: kirkland
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  full_day: true
+  day_label: Full day
+  location: Kirkland
+  hint: Early childhood and elementary summer day camp. 2027 dates not posted yet.
+  source: https://www.kirklandschool.com/programs/summer-camp
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: the-attic-woodinville
+  name: The Attic Learning Center summer camps
+  town: woodinville
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  location: Woodinville
+  confirmed_2027: true
+  hint: Enrichment, arts, and nature camps in Woodinville. 2027 descriptions and registration coming soon.
+  source: https://the-attic.org/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: woodinville-montessori-camps
+  name: Woodinville Montessori School camps
+  town: woodinville
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  location: Woodinville
+  hint: School-break and summer camp programs in Woodinville. 2027 summer dates not posted yet.
+  source: https://www.woodinvillemontessori.org/school-life/camps
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: adventure-kids-woodinville
+  name: Adventure Kids Academy summer camp
+  town: woodinville
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  full_day: true
+  day_label: Full day
+  location: Woodinville
+  hint: Weekly themed summer day camps in Woodinville. 2027 dates not posted yet.
+  source: https://www.adventurekidsacademy.com/summer-camp-onseason
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: eastside-community-school-issaquah
+  name: Eastside Community School summer camp
+  town: issaquah
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  location: Issaquah
+  hint: Waldorf-inspired arts, nature, and play summer camp in Issaquah. 2027 dates not posted yet.
+  source: https://eastsidecommunityschool.org/summer-camp
+  source_label: School site
+  last_verified: '2026-12-27'
+- id: maple-valley-day-camp
+  name: Maple Valley Day Camp
+  town: maple-valley
+  type: outdoor
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  full_day: true
+  day_label: Full day
+  location: Maple Valley
+  hint: Volunteer-run Girl Scout outdoor day camp for girls. 2027 dates not posted yet.
+  source: https://www.maplevalleydaycamp.org/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: kiddie-academy-renton-campventures
+  name: Kiddie Academy of Renton CampVentures
+  town: renton
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 to 12
+  full_day: true
+  day_label: Full day
+  location: Renton
+  hint: Full-day themed summer camp program for ages 2 to 12. 2027 dates not posted yet.
+  source: https://kiddieacademy.com/academies/renton/programs/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: primrose-west-bellevue
+  name: Primrose School of West Bellevue summer adventure
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  full_day: true
+  day_label: Full day
+  location: West Bellevue
+  hint: Full-day summer adventure club for preschool and elementary kids. 2027 dates not posted yet.
+  source: https://primrosewestbellevue.com/
+  source_label: School site
+  last_verified: '2026-12-27'
