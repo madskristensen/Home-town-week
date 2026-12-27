@@ -1,12 +1,10 @@
-# Home-page picks for Friday Dec 25 through Sunday Dec 27, 2026 (refreshed Mon Dec 21).
+# Home-page picks for Friday Dec 25 through Sunday Dec 27, 2026 (refreshed Mon Dec 21; Lake Hills Greenbelt Ranger Walk dropped Sun Dec 27 after its last walk).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Garden d'Lights
 - city: bellevue
   name: Bellevue Downtown Ice Rink
-- city: bellevue
-  name: Lake Hills Greenbelt Ranger Walk
 - city: kirkland
   name: The Amazing Bubble Man
 - city: renton
