@@ -37,7 +37,7 @@ module EastsideCalendar
       today = EventCalendar.pacific_today(site.time)
       year = season_year(today)
       names = city_names(site.data["cities"])
-      sanitize_sponsors(site, names)
+      sanitize_sponsors(site, names, today, year)
       rows = Array(site.data["summer_camps"]).select { |row| row.is_a?(Hash) }
       camps = []
       rows.each do |row|
@@ -45,34 +45,135 @@ module EastsideCalendar
         camps << camp if camp
       end
       directory = camps.select { |camp| camp["in_directory"] }
-      towns = group_towns(directory, names)
+      reconciled = reconcile_sponsors(site, directory, names)
+      directory = reconciled["directory"]
+      listings = reconciled["listings"]
+      towns = group_towns(directory, listings, names)
       confirmed = camps.count { |camp| camp["confirmed_#{year}"] }
+      town_index = {}
       towns.each_with_index do |town, index|
+        town_index[town["id"]] = index
         town["camps"].each { |camp| camp["town_order"] = index }
       end
-      Jekyll.logger.info("Summer camps:", "#{directory.size} in the directory, #{confirmed} with #{year} info")
+      listings.each do |listing|
+        listing["town_order"] = town_index[listing["town"]] || listing["town_order"]
+      end
+      Jekyll.logger.info("Summer camps:", "#{directory.size + listings.size} in the directory, #{confirmed} with #{year} info")
       {
         "camps" => camps,
         "towns" => towns,
-        "confirmed" => confirmed
+        "total" => directory.size + listings.size,
+        "confirmed" => confirmed,
+        "types" => TYPES.map { |id, label| { "id" => id, "label" => label } },
+        "ages" => AGES.map { |id, label| { "id" => id, "label" => label } }
       }
     end
 
-    def group_towns(camps, names)
+    def normalize_url(url)
+      url.to_s.strip.downcase.sub(%r{\Ahttps?://(?:www\.)?}, "").sub(%r{/+\z}, "")
+    end
+
+    # Link paid listings to existing free rows so a camp never appears twice,
+    # inherit full filter/group metadata, and cap at 1 sponsored listing per city.
+    def reconcile_sponsors(site, directory, names)
+      raw = site.data["sponsors"]
+      return { "directory" => directory, "listings" => [] } unless raw.is_a?(Hash)
+
+      listings = Array(raw["listings"])
+      return { "directory" => directory, "listings" => [] } if listings.empty?
+
+      by_id = {}
+      by_url = {}
+      directory.each do |camp|
+        by_id[camp["id"]] = camp
+        by_url[normalize_url(camp["source"])] = camp
+      end
+
+      kept = []
+      replaced_ids = {}
+      per_town = Hash.new(0)
+
+      listings.each do |listing|
+        match = nil
+        match = by_id[listing["camp_id"]] if !listing["camp_id"].to_s.empty?
+        match ||= by_id[listing["id"]]
+        match ||= by_url[normalize_url(listing["url"])]
+
+        town = match ? match["town_id"] : listing["town"]
+        if per_town[town] >= 1
+          Jekyll.logger.warn("Sponsors:", "skipping extra sponsored listing #{listing["name"]} in #{town} (max 1 per city)")
+          next
+        end
+        per_town[town] += 1
+
+        if match
+          replaced_ids[match["id"]] = true
+          listing["dom_id"] = match["id"]
+          listing["replaces_camp_id"] = match["id"]
+          listing["town"] = match["town_id"]
+          listing["town_name"] = match["town_name"]
+          unless listing["has_own_type"]
+            listing["type"] = match["type"]
+            listing["type_label"] = match["type_label"]
+            listing["type_order"] = match["type_order"].to_s
+          end
+          listing["ages"] = match["age_groups"] if Array(listing["ages"]).empty?
+          listing["full_day"] = match["full_day"] if listing["full_day"].nil?
+          listing["lat"] = match["lat"] if listing["lat"].nil?
+          listing["lng"] = match["lng"] if listing["lng"].nil?
+          if listing["has_own_signup"] != true
+            listing["signup"] = match["signup_group"]
+            listing["signup_label"] = match["signup_label"]
+            listing["signup_order"] = match["signup_order"]
+            listing["signup_sort"] = match["signup_sort"]
+            listing["signup_text"] = match["signup"]
+            listing["reg_status"] = match["reg_status"]
+          end
+          listing["meta"] = match["meta"] if listing["meta"].to_s.empty?
+          listing["blurb"] = match["blurb"] if listing["blurb"].to_s.empty?
+          listing["search_text"] = [listing["search_text"], match["search_text"]].reject(&:empty?).join(" ")
+        else
+          listing["dom_id"] = "sponsor-#{listing["id"]}"
+        end
+
+        kept << listing
+      end
+
+      raw["listings"] = kept
+      remaining = directory.reject { |camp| replaced_ids[camp["id"]] }
+      { "directory" => remaining, "listings" => kept }
+    end
+
+    def group_towns(camps, listings, names)
       order = names.keys + EXTRAS.keys
       groups = camps.group_by { |camp| camp["town_id"] }
+      sponsor_groups = listings.group_by { |listing| listing["town"] }
       order.filter_map do |town|
-        rows = groups[town]
-        next if rows.nil? || rows.empty?
+        rows = groups[town] || []
+        ads = sponsor_groups[town] || []
+        next if rows.empty? && ads.empty?
 
         rows = rows.sort_by { |camp| camp["group_sort"] }
+        town_name = rows.first ? rows.first["town_name"] : ads.first["town_name"]
         {
           "id" => town,
-          "name" => rows.first["town_name"],
+          "name" => town_name,
           "count" => rows.size,
+          "total_count" => rows.size + ads.size,
           "camps" => rows
         }
       end
+    end
+
+    def reg_status_for(bucket)
+      return "open" if bucket["id"] == "open"
+      return "dated" if bucket["id"].to_s.start_with?("date-")
+
+      "tba"
+    end
+
+    def build_search_text(*parts)
+      parts.map { |part| squash(part).downcase }.reject(&:empty?).uniq.join(" ")
     end
 
     def build(row, names, today, year, site)
@@ -111,7 +212,7 @@ module EastsideCalendar
         return nil
       end
       text = [name, row["blurb"], row["hint"], row["signup"], row["weeks"], row["price"], row["location"]].join(" ")
-      if text.include?("\u2014")
+      if text.include?("—")
         Jekyll.logger.error("Summer camps:", "em dash in #{name}")
         return nil
       end
@@ -127,6 +228,7 @@ module EastsideCalendar
         "lat" => row["lat"].is_a?(Numeric) ? row["lat"] : nil,
         "lng" => row["lng"].is_a?(Numeric) ? row["lng"] : nil,
         "name" => name,
+        "name_sort" => name.downcase,
         "town_id" => town,
         "town" => town_name,
         "town_name" => town_name,
@@ -150,6 +252,8 @@ module EastsideCalendar
         "signup_group" => bucket["id"],
         "signup_label" => bucket["label"],
         "signup_order" => bucket["order"],
+        "reg_status" => reg_status_for(bucket),
+        "search_text" => build_search_text(type_label, row["location"], row["blurb"], row["hint"], row["weeks"]),
         "audiences" => audiences(row, today),
         "blurb" => squash(row["blurb"]),
         "card_when" => card_when(row, status, year)
@@ -180,7 +284,7 @@ module EastsideCalendar
       if image.empty? || alt.empty? || credit.empty? || !source.match?(%r{\Ahttps://\S+\z})
         return missing_photo(name)
       end
-      if alt.include?("\u2014") || credit.include?("\u2014")
+      if alt.include?("—") || credit.include?("—")
         Jekyll.logger.error("Summer camps:", "em dash in the photo for #{name}")
         return nil
       end
@@ -340,7 +444,7 @@ module EastsideCalendar
       nil
     end
 
-    def sanitize_sponsors(site, names)
+    def sanitize_sponsors(site, names, today, year)
       raw = site.data["sponsors"]
       return unless raw.is_a?(Hash)
 
@@ -362,11 +466,11 @@ module EastsideCalendar
       cards["cities"] = cities
       raw["cards"] = cards
 
-      raw["listings"] = Array(raw["listings"]).filter_map { |row| clean_listing(row, names, site) }
+      raw["listings"] = Array(raw["listings"]).filter_map { |row| clean_listing(row, names, site, today, year) }
 
       email = raw["email"].is_a?(Hash) ? raw["email"] : {}
       clean_sponsor_line(email, "email")
-      if email["line"].to_s.include?("\u2014")
+      if email["line"].to_s.include?("—")
         Jekyll.logger.error("Sponsors:", "em dash in the email line")
         email["line"] = ""
       else
@@ -378,7 +482,7 @@ module EastsideCalendar
     def clean_sponsor_line(row, label)
       name = squash(row["name"])
       url = row["url"].to_s.strip
-      if name.include?("\u2014")
+      if name.include?("—")
         Jekyll.logger.error("Sponsors:", "em dash in #{label}")
         row["name"] = ""
         return
@@ -402,7 +506,7 @@ module EastsideCalendar
       title = squash(card["title"])
       href = card["href"].to_s.strip
       text = [title, card["blurb"], card["when"], card["place"], card["town"], card["alt"], card["credit"]].join(" ")
-      if title.empty? || text.include?("\u2014")
+      if title.empty? || text.include?("—")
         Jekyll.logger.error("Sponsors:", "bad card for #{label}")
         return nil
       end
@@ -418,14 +522,14 @@ module EastsideCalendar
       card
     end
 
-    def clean_listing(row, names, site)
+    def clean_listing(row, names, site, today, year)
       return nil unless row.is_a?(Hash)
 
       name = squash(row["name"])
       url = row["url"].to_s.strip
       town = squash(row["town"])
-      text = [name, row["blurb"], row["meta"], row["alt"], row["credit"]].join(" ")
-      if name.empty? || text.include?("\u2014")
+      text = [name, row["blurb"], row["meta"], row["alt"], row["credit"], row["signup"]].join(" ")
+      if name.empty? || text.include?("—")
         Jekyll.logger.error("Sponsors:", "bad camp listing #{name}")
         return nil
       end
@@ -439,18 +543,16 @@ module EastsideCalendar
         return nil
       end
 
-      type = squash(row["type"])
-      type_label = ""
-      type_order = ""
-      unless type.empty?
-        found = TYPES.each_with_index.find { |pair, _index| pair[0] == type }
-        if found.nil?
-          Jekyll.logger.error("Sponsors:", "bad type #{type} on #{name}")
-          return nil
-        end
-        type_label = found[0][1]
-        type_order = found[1].to_s
+      raw_type = squash(row["type"])
+      has_own_type = !raw_type.empty?
+      type = has_own_type ? raw_type : "general"
+      found = TYPES.each_with_index.find { |pair, _index| pair[0] == type }
+      if found.nil?
+        Jekyll.logger.error("Sponsors:", "bad type #{type} on #{name}")
+        return nil
       end
+      type_label = found[0][1]
+      type_order = found[1].to_s
 
       ages = Array(row["ages"]).map { |value| value.to_s.strip }.reject(&:empty?)
       unknown = ages.reject { |key| AGES.any? { |pair| pair[0] == key } }
@@ -462,22 +564,43 @@ module EastsideCalendar
       photo = listing_photo(row, name, site)
       return nil if photo.nil?
 
+      has_own_signup = row["signup_open"] == true || !squash(row["reg_on"]).empty?
+      bucket = signup_bucket(row, today)
+      signup_text = squash(row["signup"])
+      signup_text = skim_signup(row, today, year) if signup_text.empty? && has_own_signup
+
       id = squash(row["id"])
       id = name.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-|-\z/, "") if id.empty?
       order = (names.keys + EXTRAS.keys).index(town) || 0
       {
         "id" => id,
+        "dom_id" => "sponsor-#{id}",
+        "camp_id" => squash(row["camp_id"]),
         "name" => name,
+        "name_sort" => name.downcase,
         "url" => url,
         "town" => town,
         "town_name" => town_name,
         "town_order" => order,
+        "has_own_type" => has_own_type,
         "type" => type,
         "type_label" => type_label,
         "type_order" => type_order,
         "ages" => ages,
+        "full_day" => row.key?("full_day") ? (row["full_day"] == true) : nil,
+        "lat" => row["lat"].is_a?(Numeric) ? row["lat"] : nil,
+        "lng" => row["lng"].is_a?(Numeric) ? row["lng"] : nil,
+        "has_own_signup" => has_own_signup,
+        "signup" => bucket["id"],
+        "signup_label" => bucket["label"],
+        "signup_order" => bucket["order"],
+        "signup_sort" => signup_sort(row, today),
+        "signup_text" => signup_text,
+        "reg_status" => reg_status_for(bucket),
+        "group_sort" => "0-#{name.downcase}",
         "meta" => squash(row["meta"]),
-        "blurb" => squash(row["blurb"])
+        "blurb" => squash(row["blurb"]),
+        "search_text" => build_search_text(type_label, row["meta"], row["blurb"], town_name)
       }.merge(photo)
     end
 
@@ -490,7 +613,7 @@ module EastsideCalendar
       credit = squash(row["credit"])
       source = row["image_source"].to_s.strip
       path = File.join(site.source, image.sub(%r{\A/}, ""))
-      if alt.empty? || credit.empty? || alt.include?("\u2014") || credit.include?("\u2014") ||
+      if alt.empty? || credit.empty? || alt.include?("—") || credit.include?("—") ||
          !source.match?(%r{\Ahttps://\S+\z}) || !File.file?(path)
         Jekyll.logger.error("Sponsors:", "bad photo for #{name}")
         return nil

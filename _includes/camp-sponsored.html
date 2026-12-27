@@ -1,7 +1,7 @@
 {%- comment -%}
   One enhanced camp row. listing: name, url, town, meta, blurb, photo.
   The birthday page passes data (its own data attributes) and dom_id.
-  Sits at the top of its town. The Group by script moves it with the list.
+  Sits at the top of its group and carries full filter/group metadata.
 {%- endcomment -%}
 {%- assign listing = include.listing -%}
 {%- assign listing_name = listing.name | append: "" | strip -%}
@@ -10,7 +10,9 @@
 {%- if listing.data -%}
 <li class="camp-sponsored" id="{{ listing.dom_id | escape }}" {{ listing.data }}>
 {%- else -%}
-<li class="camp-sponsored" id="sponsor-{{ listing.id | escape }}" data-town="{{ listing.town | escape }}" data-town-name="{{ listing.town_name | escape }}" data-town-order="{{ listing.town_order }}" data-type="{{ listing.type | escape }}" data-type-label="{{ listing.type_label | escape }}" data-type-order="{{ listing.type_order }}" data-signup="{{ listing.signup | escape }}" data-signup-label="{{ listing.signup_label | escape }}" data-signup-order="{{ listing.signup_order | escape }}"{% for age in listing.ages %} data-{{ age }}="1"{% endfor %}>
+{%- assign sponsor_dom_id = listing.dom_id | default: "" -%}
+{%- if sponsor_dom_id == "" -%}{%- assign sponsor_dom_id = "sponsor-" | append: listing.id -%}{%- endif -%}
+<li class="camp-sponsored" id="{{ sponsor_dom_id | escape }}" data-town="{{ listing.town | escape }}" data-town-name="{{ listing.town_name | escape }}" data-town-order="{{ listing.town_order }}" data-type="{{ listing.type | escape }}" data-type-label="{{ listing.type_label | escape }}" data-type-order="{{ listing.type_order }}" data-sort="{{ listing.group_sort | default: listing.name_sort | escape }}" data-reg-sort="{{ listing.signup_sort | escape }}" data-name-sort="{{ listing.name_sort | escape }}" data-signup="{{ listing.signup | escape }}" data-signup-label="{{ listing.signup_label | escape }}" data-signup-order="{{ listing.signup_order | escape }}" data-reg-status="{{ listing.reg_status | default: 'tba' | escape }}"{% if listing.search_text.size > 0 %} data-search="{{ listing.search_text | escape }}"{% endif %}{% if listing.lat and listing.lng %} data-lat="{{ listing.lat }}" data-lng="{{ listing.lng }}"{% endif %}{% if listing.full_day %} data-full="1"{% endif %}{% for age in listing.ages %} data-{{ age }}="1"{% endfor %}>
 {%- endif -%}
   <p class="sponsor-mark">Sponsored</p>
   {%- assign listing_image = listing.image | append: "" | strip -%}
@@ -27,6 +29,10 @@
   {%- assign listing_meta = listing.meta | append: "" | strip -%}
   {%- if listing_meta.size > 0 -%}
   <p class="camp-meta">{{ listing_meta | escape }}</p>
+  {%- endif -%}
+  {%- assign listing_signup = listing.signup_text | append: "" | strip -%}
+  {%- if listing_signup.size > 0 -%}
+  <p class="camp-signup">{{ listing_signup | escape }}</p>
   {%- endif -%}
   {%- assign listing_blurb = listing.blurb | append: "" | strip -%}
   {%- if listing_blurb.size > 0 -%}

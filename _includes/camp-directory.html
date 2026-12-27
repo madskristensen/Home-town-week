@@ -1,30 +1,117 @@
 {%- comment -%}
   One list. Town groups are the HTML, so #bellevue works with no
-  JavaScript. The pills move these same rows into other groups.
-  An enhanced listing from sponsors.yml is pinned at the top of its town.
+  JavaScript. Controls search, filter, group, sort, and collapse groups.
+  An enhanced listing from sponsors.yml replaces its matching free row
+  and stays pinned at the top of its matching group.
 {%- endcomment -%}
 {%- assign camp_page = site.data.summer_camps_page -%}
 {%- assign camp_listings = site.data.sponsors.listings -%}
-<section class="camp-directory" data-no-address="No fixed address">
-  <div class="camp-group-row">
-    <span class="camp-group-label" id="camp-group-label">Group by</span>
-    <div class="camp-group-pills" role="group" aria-labelledby="camp-group-label">
-      <button type="button" class="camp-pill" data-group="town" aria-pressed="true">City</button>
-      <button type="button" class="camp-pill" data-group="type" aria-pressed="false">Type</button>
-      <button type="button" class="camp-pill" data-group="signup" aria-pressed="false">Sign-up</button>
-      <button type="button" class="camp-pill" data-group="ages" aria-pressed="false">Ages</button>
-      <button type="button" class="camp-pill" data-group="distance" aria-pressed="false">Distance</button>
+<section class="camp-directory" data-no-address="No fixed address" data-total="{{ camp_page.total }}">
+  <div class="camp-controls" aria-label="Search and filter summer camps">
+    <div class="camp-search-bar">
+      <label class="sr-only" for="camp-search">Search summer camps</label>
+      <input type="search" id="camp-search" class="camp-search-input" placeholder="Search camps, cities, or activities..." autocomplete="off" spellcheck="false">
+      <button type="button" class="camp-filter-toggle" id="camp-filter-toggle" aria-expanded="false" aria-controls="camp-filter-panel">
+        Filters<span class="camp-filter-badge" id="camp-filter-badge" hidden></span>
+      </button>
+    </div>
+
+    <div class="camp-filter-panel" id="camp-filter-panel">
+      <div class="camp-filter-grid">
+        <label class="camp-field">
+          <span class="camp-field-label">City</span>
+          <select id="camp-filter-town" class="camp-select">
+            <option value="">All cities ({{ camp_page.towns.size }})</option>
+            {%- for town in camp_page.towns -%}
+            <option value="{{ town.id }}">{{ town.name | escape }} ({{ town.total_count }})</option>
+            {%- endfor -%}
+          </select>
+        </label>
+
+        <label class="camp-field">
+          <span class="camp-field-label">Category</span>
+          <select id="camp-filter-type" class="camp-select">
+            <option value="">All categories</option>
+            {%- for t in camp_page.types -%}
+            <option value="{{ t.id }}">{{ t.label | escape }}</option>
+            {%- endfor -%}
+          </select>
+        </label>
+
+        <label class="camp-field">
+          <span class="camp-field-label">Age group</span>
+          <select id="camp-filter-age" class="camp-select">
+            <option value="">All ages</option>
+            {%- for a in camp_page.ages -%}
+            <option value="{{ a.id }}">{{ a.label | escape }}</option>
+            {%- endfor -%}
+          </select>
+        </label>
+
+        <label class="camp-field">
+          <span class="camp-field-label">Sign-up</span>
+          <select id="camp-filter-status" class="camp-select">
+            <option value="">Any status</option>
+            <option value="open">Open now</option>
+            <option value="dated">2027 date set</option>
+            <option value="tba">Not posted yet</option>
+          </select>
+        </label>
+
+        <label class="camp-field">
+          <span class="camp-field-label">Sort by</span>
+          <select id="camp-sort" class="camp-select">
+            <option value="signup">Sign-up date</option>
+            <option value="name">Name (A-Z)</option>
+          </select>
+        </label>
+
+        <label class="camp-check-field">
+          <input type="checkbox" id="camp-filter-fullday">
+          <span>Full-day only</span>
+        </label>
+      </div>
+
+      <div class="camp-group-row">
+        <span class="camp-group-label" id="camp-group-label">Group by</span>
+        <div class="camp-group-pills" role="group" aria-labelledby="camp-group-label">
+          <button type="button" class="camp-pill" data-group="town" aria-pressed="true">City</button>
+          <button type="button" class="camp-pill" data-group="type" aria-pressed="false">Category</button>
+          <button type="button" class="camp-pill" data-group="signup" aria-pressed="false">Sign-up</button>
+          <button type="button" class="camp-pill" data-group="ages" aria-pressed="false">Ages</button>
+          <button type="button" class="camp-pill" data-group="distance" aria-pressed="false">Distance</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="camp-status-bar">
+      <p class="camp-results-count" id="camp-results-count" role="status" aria-live="polite">
+        Showing {{ camp_page.total }} camps across {{ camp_page.towns.size }} areas
+      </p>
+      <div class="camp-status-actions">
+        <button type="button" class="camp-action-btn" id="camp-clear-filters" hidden>Clear filters</button>
+        <button type="button" class="camp-action-btn" id="camp-toggle-all" data-collapsed="0">Collapse all</button>
+      </div>
     </div>
   </div>
+
   <p class="camp-geo-note" role="status"></p>
+
+  <div class="camp-empty" id="camp-empty" hidden>
+    <p>No camps match those filters right now.</p>
+    <button type="button" class="camp-pill" id="camp-empty-reset">Reset filters</button>
+  </div>
+
   <div id="camp-groups">
     {%- for town in camp_page.towns -%}
-    {%- assign sponsor_count = 0 -%}
-    {%- for listing in camp_listings -%}
-    {%- if listing.town == town.id -%}{%- assign sponsor_count = sponsor_count | plus: 1 -%}{%- endif -%}
-    {%- endfor -%}
     <section class="camp-town" id="{{ town.id }}">
-      <h2 class="camp-town-title"><span class="camp-group-name">{{ town.name | escape }}</span> (<span class="camp-group-count">{{ town.count | plus: sponsor_count }}</span>)</h2>
+      <h2 class="camp-town-title">
+        <button type="button" class="camp-group-toggle" aria-expanded="true">
+          <span class="camp-group-name">{{ town.name | escape }}</span>
+          <span class="camp-group-count-wrap">(<span class="camp-group-count">{{ town.total_count }}</span>)</span>
+          <span class="camp-chevron" aria-hidden="true"></span>
+        </button>
+      </h2>
       <ul class="camp-list">
         {%- for listing in camp_listings -%}
         {%- if listing.town == town.id -%}
@@ -40,4 +127,4 @@
   </div>
   <div id="camp-sponsor-hold" hidden></div>
 </section>
-{%- include group-by-script.html -%}
+{%- include camp-directory-script.html -%}
