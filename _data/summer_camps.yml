@@ -2379,3 +2379,658 @@
   source: https://primrosewestbellevue.com/
   source_label: School site
   last_verified: '2026-12-27'
+- id: velocity-pickleball-redmond
+  name: Velocity Pickleball Club summer camp
+  town: redmond
+  type: sports
+  day_label: Half day
+  full_day: false
+  location: Velocity Pickleball Club, Redmond
+  hint: Indoor pickleball summer camp for kids. The club site still shows 2026 sessions; 2027 dates not posted yet.
+  source: https://portal.velocityredmond.com/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: bellevue-badminton-bellevue
+  name: Bellevue Badminton Club summer camp (Bellevue)
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 15
+  location: Bellevue
+  hint: Badminton. 2027 dates not posted yet.
+  source: https://www.bellevuebadminton.com/training/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: bellevue-badminton-redmond
+  name: Bellevue Badminton Club summer camp (Redmond)
+  town: redmond
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 15
+  location: Redmond
+  hint: Badminton. 2027 dates not posted yet.
+  source: https://www.bellevuebadminton.com/training/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: northwest-badminton-bellevue
+  name: Northwest Badminton Academy summer camp
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 16
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue
+  hint: Badminton. 2027 dates not posted yet.
+  source: https://www.northwestbadminton.com/summercamp
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: gorin-tennis-redmond
+  name: Gorin Tennis Academy summer camps (Redmond)
+  town: redmond
+  type: sports
+  location: Redmond
+  hint: Tennis. 2027 dates not posted yet.
+  source: https://www.gorintennis.com/tennis-summer-camps-washington-2026
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: gorin-tennis-bellevue
+  name: Gorin Tennis Academy summer camps (Bellevue)
+  town: bellevue
+  type: sports
+  location: Bellevue
+  hint: Tennis. 2027 dates not posted yet.
+  source: https://www.gorintennis.com/tennis-summer-camps-washington-2026
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: central-park-tennis-kirkland
+  name: Central Park Tennis Club summer camp
+  town: kirkland
+  type: sports
+  day_label: Half or full day
+  full_day: true
+  location: Central Park Tennis Club, Kirkland
+  hint: Junior tennis summer camp with swimming and other activities. 2027 dates not posted yet.
+  source: https://centralparktennisclub.com/-2026-summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: redmond-tennis-club
+  name: Redmond Tennis Club junior summer camps
+  town: redmond
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 18
+  location: Redmond Tennis Club
+  hint: Tennis. 2027 dates not posted yet.
+  source: https://redmondtennisclub.com/tennis-programs/junior-summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: mr-g-tennis-maple-valley
+  name: Mr. G's Tennis Camp
+  town: maple-valley
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 15
+  location: Tahoma High School, Maple Valley
+  hint: Tennis. 2027 dates not posted yet.
+  source: https://www.mrgstenniscamp.com/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: spttc-table-tennis-bellevue
+  name: Seattle Pacific Table Tennis Club summer camps
+  town: bellevue
+  type: sports
+  location: Seattle Pacific Table Tennis Club, Bellevue
+  hint: Table tennis. 2027 dates not posted yet.
+  source: https://spttc.net/camps.htm
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: rain-city-fencing-bellevue
+  name: Rain City Fencing Center summer camps
+  town: bellevue
+  type: sports
+  location: Rain City Fencing Center, Bellevue
+  hint: Fencing. 2027 dates not posted yet.
+  source: https://www.raincityfencing.com/start-fencing-now/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: kaizen-fencing-redmond
+  name: Kaizen Academy summer fencing camps
+  town: redmond
+  type: sports
+  location: Kaizen Academy, Redmond
+  confirmed_2027: true
+  hint: Beginner and intermediate fencing camps, July to August 2027. More details to come.
+  source: https://kaizenfencing.com/fencing-camps-clinics/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: mount-si-golf-snoqualmie
+  name: Mount Si Golf Course junior golf camps
+  town: snoqualmie
+  type: sports
+  day_label: Evening camp
+  location: Mount Si Golf Course, Snoqualmie
+  confirmed_2027: true
+  signup_open: true
+  hint: Junior golf camps for ages 5 and up. The 2027 schedule includes evening summer sessions.
+  source: https://mtsigolf.com/junior-golf/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 and up
+- id: crossfire-premier-redmond
+  name: Crossfire Premier summer soccer camps
+  town: redmond
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 13
+  day_label: Half or full day
+  full_day: true
+  location: 60 Acres Soccer Park, Redmond
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://crossfiresoccer.org/camps-and-academies
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: bellevue-united-soccer
+  name: Bellevue United FC summer soccer camps
+  town: bellevue
+  type: sports
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.bellevueunitedfc.org/summercamp
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: soccer-fun-camp-mercer-island
+  name: Soccer Fun Camp summer camps
+  town: mercer-island
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2.5 to 9
+  day_label: Half or full day
+  full_day: true
+  location: Mercer Island public fields
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://soccerfuncamp.com/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: northshore-soccer-woodinville
+  name: Northshore Youth Soccer Association summer camp
+  town: woodinville
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 11
+  location: Woodinville Sports Fields
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://northshoresoccer.ottosport.ai/programs/summer-camps-u7-u12
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: washington-rush-bothell
+  name: Washington Rush summer soccer camps
+  town: bothell
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 11
+  day_label: Half day
+  full_day: false
+  location: Tambark Creek Park, Bothell
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.washingtonrush.com/programs/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: life-is-a-kick-woodinville
+  name: Life is a Kick summer soccer camps
+  town: woodinville
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 4 to 10
+  location: Woodinville Sports Fields
+  hint: Scott's Soccer Tots summer soccer camps. The 2027 schedule is expected sometime in April.
+  source: https://lifeisakick.com/soccer/scotts-soccer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: baseball-positive-bellevue
+  name: Baseball Positive summer baseball camp (Bellevue)
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  day_label: Half day
+  full_day: false
+  location: Ivanhoe Sports Fields, Bellevue
+  hint: Baseball. 2027 dates not posted yet.
+  source: https://baseballpositive.com/summer-camps-2026-baseball-positive/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: baseball-positive-sammamish
+  name: Baseball Positive summer baseball camp (Sammamish)
+  town: sammamish
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  day_label: Half day
+  full_day: false
+  location: Beaver Lake Ball Fields, Sammamish
+  hint: Baseball. 2027 dates not posted yet.
+  source: https://baseballpositive.com/summer-camps-2026-baseball-positive/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: nxtgen-baseball-bellevue
+  name: NxtGen baseball and softball camp
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  location: Hidden Valley Sports Park, Bellevue
+  hint: Baseball and softball. 2027 dates not posted yet.
+  source: https://www.nxtgenbaseball.com/bellevue
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: elevate-baseball-woodinville
+  name: Elevate Northwest summer baseball camp
+  town: woodinville
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: 7U to 12U
+  location: Woodinville
+  hint: Baseball and softball. 2027 dates not posted yet.
+  source: https://www.elevate-northwest.com/training/camps-clinics/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: mariners-training-center-redmond
+  name: Mariners Training Center Diamond Camps
+  town: redmond
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 14
+  location: Mariners Training Center, Redmond
+  hint: Baseball and softball. 2027 dates not posted yet.
+  source: https://www.marinerstrainingcenter.com/redmond/programs/camps-clinics/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: ebc-basketball-kirkland
+  name: EBC summer basketball camps
+  town: kirkland
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: 3rd to 8th grade
+  day_label: Full day
+  full_day: true
+  location: EBC Training Centers, Kirkland
+  confirmed_2027: true
+  signup_open: true
+  hint: 2027 summer basketball camps for 3rd to 8th grade, Monday to Thursday in July and August.
+  source: https://www.ebconefamily.com/programs/camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: home-court-basketball-woodinville
+  name: Home Court summer basketball camps
+  town: woodinville
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: 1st to 8th grade
+  location: Home Court, Woodinville
+  hint: Basketball. 2027 dates not posted yet.
+  source: https://homecourtnw.org/programs/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: mcvander-hockey-bellevue
+  name: McVander Hockey summer camp (Bellevue)
+  town: bellevue
+  type: sports
+  day_label: Half or full day
+  full_day: true
+  location: Bellevue
+  hint: Street hockey summer camp. The organizer is building its 2027 schedule; 2027 dates not posted yet.
+  source: https://www.mcvanderhockey.com/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: mcvander-hockey-kirkland
+  name: McVander Hockey summer camp (Kirkland)
+  town: kirkland
+  type: sports
+  day_label: Half or full day
+  full_day: true
+  location: Kirkland
+  hint: Street hockey summer camp. The organizer is building its 2027 schedule; 2027 dates not posted yet.
+  source: https://www.mcvanderhockey.com/camps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: sammamish-rowing-redmond
+  name: Sammamish Rowing Association learn to row camp
+  town: redmond
+  type: sports
+  age_groups:
+  - teens
+  age_label: Grades 9 to 12
+  location: Sammamish Rowing Association, Redmond
+  hint: Rowing. 2027 dates not posted yet.
+  source: https://www.sammamishrowing.org/new-rowers-summer.html
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: true-martial-arts-redmond
+  name: True Martial Arts summer camps
+  town: redmond
+  type: sports
+  day_label: Half or full day
+  full_day: true
+  location: Redmond
+  hint: Martial arts. 2027 dates not posted yet.
+  source: https://www.truemartialartsredmond.com/summercamps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: premier-martial-arts-sammamish
+  name: Premier Martial Arts summer camps (Sammamish)
+  town: sammamish
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Sammamish
+  hint: Martial arts. 2027 dates not posted yet.
+  source: https://premiermartialarts.com/washington-sammamish/camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: premier-martial-arts-bothell
+  name: Premier Martial Arts summer camps (Bothell)
+  town: bothell
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Bothell
+  hint: Martial arts. 2027 dates not posted yet.
+  source: https://premiermartialarts.com/washington-bothell/camps/
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: taekwondo-way-bothell
+  name: Taekwondo Way summer camps
+  town: bothell
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Bothell
+  hint: Martial arts. 2027 dates not posted yet.
+  source: https://www.taekwondoway.com/bothell-camp
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: oom-yung-doe-kirkland
+  name: Oom Yung Doe youth summer camps
+  town: kirkland
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 14
+  location: Kirkland
+  hint: Martial arts. 2027 dates not posted yet.
+  source: https://www.oomyungdoe-nw.com/youthsummercamps
+  source_label: Camp site
+  last_verified: '2026-12-27'
+- id: nike-tennis-sammamish-high
+  name: Nike Tennis Camp at Sammamish High School
+  town: bellevue
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 16
+  day_label: Full day
+  full_day: true
+  location: Sammamish High School, Bellevue
+  confirmed_2027: true
+  signup_open: true
+  hint: Tennis. 2027 camp dates are posted.
+  source: https://www.ussportscamps.com/tennis/nike/sammamish-high-school-nike-tennis-camp
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-bellevue-college
+  name: Nike Soccer Camp at Bellevue College
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 14
+  location: Bellevue College
+  confirmed_2027: true
+  signup_open: true
+  hint: Soccer. 2027 camp dates are posted.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-bellevue-college
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-maple-valley
+  name: Nike Soccer Camp in Maple Valley
+  town: maple-valley
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 15
+  day_label: Half or full day
+  full_day: true
+  location: Summit Park, Maple Valley
+  confirmed_2027: true
+  signup_open: true
+  hint: Soccer. 2027 camp dates are posted.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-summit-park-maple-valley
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-lake-hills
+  name: Nike Soccer Camp in Lake Hills
+  town: bellevue
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Ivanhoe Sports Fields, Bellevue
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-seattle-university-lake-hills-bellevue
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-kirkland
+  name: Nike Soccer Camp in Kirkland
+  town: kirkland
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: 132nd Square Park, Kirkland
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-seattle-university-kirkland
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-issaquah
+  name: Nike Soccer Camp in Issaquah
+  town: issaquah
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Lake Sammamish State Park, Issaquah
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-seattle-university-issaquah
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-surf-issaquah
+  name: Nike Soccer Camp with Western Washington Surf
+  town: issaquah
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 16
+  location: Lake Sammamish State Park, Issaquah
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-western-washington-surf-issaquah
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-soccer-bothell
+  name: Nike Soccer Camp in Bothell
+  town: bothell
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Cedar Grove Park, Bothell
+  hint: Soccer. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-seattle-bothell
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-softball-marymoor
+  name: Nike Softball Camp at Marymoor Park
+  town: redmond
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Marymoor Park, Redmond
+  hint: Softball. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/softball/nike/softball-camp-marymoor-park
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-basketball-shoot360-kirkland
+  name: Nike Basketball Camp at Shoot 360
+  town: kirkland
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 8 to 18
+  location: Shoot 360, Kirkland
+  hint: Basketball. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-shoot360-kirkland-wa
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nike-volleyball-kenmore
+  name: Nike Volleyball Camp at Inglemoor High School
+  town: kenmore
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 10 to 15
+  location: Inglemoor High School, Kenmore
+  hint: Volleyball. 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/volleyball/nike/nike-volleyball-camp-inglemoor-high-school
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nbc-volleyball-kirkland
+  name: NBC Volleyball Camp in Kirkland
+  town: kirkland
+  type: sports
+  age_groups:
+  - tweens
+  - teens
+  age_label: Ages 11 to 15
+  location: Puget Sound Adventist Academy, Kirkland
+  hint: Volleyball day camp. NBC Camps plans to host it in 2027; 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/volleyball/nbc/nbc-volleyball-camp-krikland-wa-1
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
+- id: nbc-basketball-kirkland
+  name: NBC Basketball Camp in Kirkland
+  town: kirkland
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 8 to 14
+  location: Puget Sound Adventist Academy, Kirkland
+  hint: Basketball day camp. NBC Camps plans to host it in 2027; 2027 dates not posted yet.
+  source: https://www.ussportscamps.com/basketball/nbc/nbc-basketball-camp-kirkland-wa
+  source_label: US Sports Camps
+  last_verified: '2026-12-27'
