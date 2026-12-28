@@ -3034,3 +3034,899 @@
   source: https://www.ussportscamps.com/basketball/nbc/nbc-basketball-camp-kirkland-wa
   source_label: US Sports Camps
   last_verified: '2026-12-27'
+- id: bach-to-rock-redmond
+  name: Bach to Rock Redmond summer music camps
+  town: redmond
+  type: arts
+  location: Bach to Rock Redmond, Redmond
+  hint: Music camps for kids and teens. 2027 dates not posted yet.
+  source: https://www.bachtorock.com/redmond/music-camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: creative-hands-bothell
+  name: Creative Hands Studio art and pottery camps
+  town: bothell
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Creative Hands Studio, Bothell
+  hint: Art and pottery camps. 2027 dates not posted yet.
+  source: https://www.creativehandsstudio.net/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: paint-away-redmond
+  name: Paint Away! summer art camp
+  town: redmond
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 6 to 14
+  day_label: Half or full day
+  full_day: true
+  location: Paint Away!, Redmond Town Center
+  hint: Art and ceramics camps. 2027 dates not posted yet.
+  source: https://paintawaynow.com/kids-summer-art-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: aafa-bellevue
+  name: American Academy of Fine Arts summer art camp (Bellevue)
+  town: bellevue
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades K to 12
+  day_label: Half or full day
+  full_day: true
+  location: American Academy of Fine Arts, Bellevue
+  confirmed_2027: true
+  hint: Visual art camps. 2027 camp dates are posted.
+  source: https://aafawa.com/bellevue/camp-bellevue/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: June 24 through August 27 in 2027
+- id: aafa-sammamish
+  name: American Academy of Fine Arts summer art camp (Sammamish)
+  town: sammamish
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades K to 12
+  location: American Academy of Fine Arts, Sammamish
+  hint: Visual art camps. 2027 dates not posted yet.
+  source: https://aafawa.com/sammamish/camp-sammamish/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: do-re-mi-renton
+  name: Do Re Mi Academy summer music camps
+  town: renton
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 7
+  day_label: Half day
+  full_day: false
+  location: Do Re Mi Academy, Renton
+  hint: Music and movement camps. 2027 dates not posted yet.
+  source: https://drmacademy.com/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dance-redmond
+  name: Eastside Dance summer camps (Redmond)
+  town: redmond
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 6
+  day_label: Half day
+  full_day: false
+  location: Eastside Dance, Redmond
+  hint: Half-day dance camps. 2027 dates not posted yet.
+  source: https://eastside-dance.com/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dance-kirkland
+  name: Eastside Dance summer camps (Kirkland)
+  town: kirkland
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  day_label: Full day
+  full_day: true
+  location: Eastside Dance, Kirkland
+  hint: Full-day dance camps. 2027 dates not posted yet.
+  source: https://eastside-dance.com/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: iba-summer-dance-bellevue
+  name: International Ballet Academy summer dance programs
+  town: bellevue
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 and up
+  location: International Ballet Academy, Bellevue
+  hint: Summer dance programs and intensive. 2027 dates not posted yet.
+  source: https://www.ibt-iba.org/academy/summer
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: wise-camps-bellevue
+  name: WISE summer STEAM camps (Bellevue)
+  town: bellevue
+  type: stem
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 4 to 15
+  day_label: Full day
+  full_day: true
+  location: Newport High School and Chinook Middle School, Bellevue
+  hint: STEAM summer camps. 2027 dates not posted yet.
+  source: https://bellevuesummercamps.com/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: uwb-bioimpact-bothell
+  name: UW Bothell BioImpact summer camps
+  town: bothell
+  type: stem
+  age_groups:
+  - teens
+  age_label: High school
+  day_label: Full day
+  full_day: true
+  location: University of Washington Bothell
+  confirmed_2027: true
+  hint: Biomedical science and biotechnology camps begin July 2027. Registration opens January 2027.
+  source: https://www.uwb.edu/stem/research/cbit/bioimpact-summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: apls-bellevue
+  name: Asia Pacific Language School summer language camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 2 and a half through 4th grade
+  day_label: Full day
+  full_day: true
+  location: Asia Pacific Language School, Bellevue
+  hint: Chinese and Japanese language and culture camp. 2027 dates not posted yet.
+  source: https://www.apls.org/summer-camp.html
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: nw-chinese-school-bellevue
+  name: Northwest Chinese School summer immersion camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  day_label: Full day
+  full_day: true
+  location: Northwest Chinese School, Bellevue
+  hint: Chinese immersion camp. 2027 dates not posted yet.
+  source: https://www.nwchinese.org/summercamp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: fasps-mercer-island
+  name: French American School of Puget Sound summer camps
+  town: mercer-island
+  type: general
+  location: French American School of Puget Sound, Mercer Island
+  hint: French and English bilingual summer camps. 2027 dates not posted yet.
+  source: https://www.fasps.org/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: belarts-ballet-bellevue
+  name: BelArts Ballet summer dance camps
+  town: bellevue
+  type: arts
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 11
+  location: BelArts Ballet, Bellevue
+  hint: Dance and art summer camps. 2027 dates not posted yet.
+  source: https://belartsballet.org/summer/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: rockory-kirkland
+  name: Rockory Music School summer camps
+  town: kirkland
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 8 to 15
+  location: Rockory Music School, Kirkland
+  hint: Performance-based band camps. 2027 dates not posted yet.
+  source: https://www.rockory.com/summercamps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: childrens-dance-theater-maple-valley
+  name: Children's Dance Theater summer camps
+  town: maple-valley
+  type: arts
+  location: Children's Dance Theater, Maple Valley
+  hint: Dance, acting, and creative camps. 2027 dates not posted yet.
+  source: https://www.childrensdancetheater.com/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: tutu-school-renton
+  name: Tutu School Renton summer ballet camp
+  town: renton
+  type: arts
+  location: Tutu School Renton, Renton
+  hint: Summer ballet camp. 2027 dates not posted yet.
+  source: https://tutuschool.com/renton/camp/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: sponge-bellevue
+  name: Sponge Spanish summer camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Pre-K to 2nd grade
+  day_label: Full day
+  full_day: true
+  location: Bellevue Montessori School, Bellevue
+  confirmed_2027: true
+  hint: Spanish immersion camp. 2027 camp dates are posted.
+  source: https://spongeschool.com/language-summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: June 22 through July 30 in 2027
+- id: climb-debate-bellevue
+  name: Climb speech and debate summer camps (Bellevue)
+  town: bellevue
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Grades 3 to 12
+  location: Bellevue
+  confirmed_2027: true
+  hint: Speech and debate camps. 2027 camp dates are posted.
+  source: https://climbthemountain.us/climb-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: climb-debate-redmond
+  name: Climb speech and debate summer camps (Redmond)
+  town: redmond
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Grades 3 to 12
+  location: Redmond
+  confirmed_2027: true
+  hint: Speech and debate camps. 2027 camp dates are posted.
+  source: https://climbthemountain.us/climb-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: August 9 through 13 in 2027
+- id: archimedes-redmond
+  name: Archimedes School summer programs
+  town: redmond
+  type: stem
+  location: Archimedes School, Redmond
+  confirmed_2027: true
+  hint: Small-group summer math, writing, and academic programs from late June through August 2027.
+  source: https://www.schoolarchimedes.com/2026-summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: best-brains-redmond
+  name: Best Brains Redmond Northeast summer camp
+  town: redmond
+  type: stem
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 5 to 14
+  location: Best Brains Redmond Northeast, Redmond
+  hint: STEM, coding, public speaking, and creative camps. 2027 dates not posted yet.
+  source: https://bestbrains.com/redmond-northeast/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: yuri-method-bellevue
+  name: Yuri Method summer science camps
+  town: bellevue
+  type: stem
+  location: Yuri Method, Bellevue
+  hint: Science summer camps. 2027 dates not posted yet.
+  source: https://www.yurimethod.com/summercamp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: curiosity-camps-mercer-island
+  name: Curiosity Camps on Mercer Island
+  town: mercer-island
+  type: stem
+  location: Mercer Island
+  hint: Science, art, and outdoor play camps. The 2027 schedule and registration are expected in early spring 2027.
+  source: http://www.activeartandscience.com/cucaonmeissu.html
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: mapleleaf-movement-maple-valley
+  name: Mapleleaf Movement summer camps
+  town: maple-valley
+  type: general
+  location: Mapleleaf Movement, Maple Valley
+  confirmed_2027: true
+  hint: Art, nature, music, and movement day camps, plus a middle school camp. 2027 registration will open in spring 2027.
+  source: https://www.mapleleafmovement.com/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: kiddie-academy-kenmore
+  name: Kiddie Academy of Kenmore CampVentures
+  town: kenmore
+  type: general
+  location: Kiddie Academy of Kenmore, Kenmore
+  hint: Summer program for preschool through elementary school. 2027 dates not posted yet.
+  source: https://kiddieacademy.com/academies/kenmore/programs/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: pixie-hill-mercer-island
+  name: Camp Pixie at Pixie Hill Preschool
+  town: mercer-island
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 6
+  location: Pixie Hill Preschool, Mercer Island
+  hint: Play-based camp open to all children. 2027 dates not posted yet.
+  source: https://www.pixiehillpreschool.com/programs/camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: sammamish-childrens-school
+  name: Sammamish Children's School summer camp
+  town: sammamish
+  type: general
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 11
+  location: Sammamish Children's School, Sammamish
+  hint: Summer camp with field trips and outdoor activities. 2027 dates not posted yet.
+  source: https://www.sammamishschool.com/programs/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: living-montessori-bellevue
+  name: Living Montessori summer camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 10
+  location: Living Montessori, Bellevue
+  hint: Hands-on Montessori summer camp. 2027 dates not posted yet.
+  source: https://livingmontessori.com/programs/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: shamrock-montessori-bellevue
+  name: Shamrock Montessori summer camp
+  town: bellevue
+  type: general
+  location: Shamrock Montessori, Bellevue
+  hint: Montessori summer camp. 2027 dates not posted yet.
+  source: https://www.shamrockmh.com/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: skate-journeys-bellevue
+  name: Skate Journeys summer skate camps (Bellevue)
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  day_label: Full day
+  full_day: true
+  location: Eastside Christian School, Bellevue
+  confirmed_2027: true
+  hint: Inline skating camps in July and August 2027. Registration coming in February 2027.
+  source: https://skatejourneys.org/skatecamps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: skate-journeys-issaquah
+  name: Skate Journeys summer skate camp (Issaquah)
+  town: issaquah
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  day_label: Full day
+  full_day: true
+  location: Rock and Roll rink, Issaquah
+  confirmed_2027: true
+  hint: Inline skating camp August 9 through 13, 2027. Registration coming in February 2027.
+  source: https://skatejourneys.org/skatecamps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: August 9 through 13 in 2027
+- id: ninja-quest-issaquah
+  name: Ninja Quest Adventures summer camps
+  town: issaquah
+  type: sports
+  location: Ninja Quest Adventures, Issaquah
+  hint: Ninja skills and obstacle course camps. 2027 dates not posted yet.
+  source: https://www.ninjaquestadventures.com/services
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: victory-rhythmic-redmond
+  name: Victory Rhythmic Gymnastics summer camp
+  town: redmond
+  type: sports
+  location: Victory Rhythmic Gymnastics, Redmond
+  hint: Rhythmic gymnastics camp for beginners and competitive gymnasts. 2027 dates not posted yet.
+  source: https://victoryrhytmic.com/summercamp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dream-elite-kirkland
+  name: Eastside Dream Elite summer cheer camps (Kirkland)
+  town: kirkland
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  location: Kirkland
+  hint: Cheer camps. Check back in February 2027 for summer camp dates.
+  source: https://www.eastsidedreamelite.com/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dream-elite-issaquah
+  name: Eastside Dream Elite summer cheer camps (Issaquah)
+  town: issaquah
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  location: Issaquah
+  hint: Cheer camps. Check back in February 2027 for summer camp dates.
+  source: https://www.eastsidedreamelite.com/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dream-elite-bellevue
+  name: Eastside Dream Elite summer cheer camps (Bellevue)
+  town: bellevue
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  location: Bellevue
+  hint: Cheer camps. Check back in February 2027 for summer camp dates.
+  source: https://www.eastsidedreamelite.com/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dream-elite-renton
+  name: Eastside Dream Elite summer cheer camps (Renton)
+  town: renton
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  location: Renton
+  hint: Cheer camps. Check back in February 2027 for summer camp dates.
+  source: https://www.eastsidedreamelite.com/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-dream-elite-redmond
+  name: Eastside Dream Elite summer cheer camps (Redmond)
+  town: redmond
+  type: sports
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 5 to 12
+  location: Redmond
+  hint: Cheer camps. Check back in February 2027 for summer camp dates.
+  source: https://www.eastsidedreamelite.com/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: timberlake-kids-redmond
+  name: Timberlake Church kids summer camp
+  town: redmond
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Incoming kindergarten to 5th grade
+  location: Timberlake Church, Redmond
+  confirmed_2027: true
+  hint: Christian kids summer camp. 2027 camp dates are posted.
+  source: https://www.timberlakechurch.com/camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: July 12 through 16 in 2027
+- id: al-art-studio-kirkland
+  name: AL Art Studio summer art camp (Kirkland)
+  town: kirkland
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  location: AL Art Studio, Kirkland
+  hint: Youth art and craft camps. 2027 dates not posted yet.
+  source: https://alstudioart.com/summer-camp-kirkland/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: al-art-studio-bellevue
+  name: AL Art Studio summer art camp (Bellevue)
+  town: bellevue
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  location: AL Art Studio, Bellevue
+  hint: Youth art and craft camps. 2027 dates not posted yet.
+  source: https://alstudioart.com/summer-camp-bellevue/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: al-art-studio-renton
+  name: AL Art Studio summer art camp (Renton)
+  town: renton
+  type: arts
+  age_groups:
+  - kids
+  - tweens
+  age_label: Ages 6 to 12
+  location: AL Art Studio, Renton
+  hint: Youth art and craft camps. 2027 dates not posted yet.
+  source: https://alstudioart.com/summer-camp-renton/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: washington-school-dance-bothell
+  name: Washington School of Dance summer camps
+  town: bothell
+  type: arts
+  location: Washington School of Dance, Bothell
+  hint: Dance and musical theater camps. 2027 dates not posted yet.
+  source: https://www.washingtonschoolofdance.com/summer/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: kettleworks-renton
+  name: Kettleworks Performing Arts summer camps
+  town: renton
+  type: arts
+  location: Kettleworks Performing Arts, East Renton Highlands
+  hint: Acting and musical theater camps. 2027 dates not posted yet.
+  source: https://www.kettleworksperformingarts.com/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: cascade-dance-snoqualmie
+  name: Cascade Dance Academy summer camps
+  town: snoqualmie
+  type: arts
+  location: Cascade Dance Academy, Snoqualmie
+  hint: Summer dance camps. 2027 dates not posted yet.
+  source: https://cascadedance.com/summer
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: abc-german-bellevue
+  name: ABC German School summer immersion camps
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 8
+  location: ABC German School, Bellevue
+  hint: German language immersion camps. 2027 dates not posted yet.
+  source: https://abcgermanschool.com/programs/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: aster-montessori-sammamish
+  name: Aster Montessori summer camp (Sammamish)
+  town: sammamish
+  type: general
+  location: Aster Montessori, Beaver Lake, Sammamish
+  hint: Themed Montessori summer camps. 2027 dates not posted yet.
+  source: https://astermontessori.com/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: aster-montessori-issaquah
+  name: Aster Montessori summer camp (Issaquah)
+  town: issaquah
+  type: general
+  location: Aster Montessori, Issaquah Highlands
+  hint: Themed Montessori summer camps. 2027 dates not posted yet.
+  source: https://astermontessori.com/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: meydenbauer-sailing-bellevue
+  name: Meydenbauer Bay Yacht Club youth sailing camps
+  town: bellevue
+  type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 8 to 18
+  day_label: Full day
+  full_day: true
+  location: Meydenbauer Bay Yacht Club, Bellevue
+  hint: Youth sailing camps on Lake Washington, no membership required. 2027 dates not posted yet.
+  source: https://mbycwa.org/youth-sailing
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: peers-play-kirkland
+  name: Peers Play summer social skills camps
+  town: kirkland
+  type: general
+  day_label: Two hours a day
+  location: Peers Play, Kirkland
+  hint: Small-group social skills camps led by therapists. 2027 dates not posted yet.
+  source: https://www.peersplay.com/summercamps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: radiance-learning-bellevue
+  name: Radiance Learning summer camps (Bellevue)
+  town: bellevue
+  type: stem
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 1 to 10
+  location: Radiance Learning, Bellevue
+  confirmed_2027: true
+  hint: STEM and early learning summer camps. 2027 camp dates are posted.
+  source: https://radiancelearning.org/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: June 21 through August 27 in 2027
+- id: radiance-learning-redmond
+  name: Radiance Learning summer camps (Redmond)
+  town: redmond
+  type: stem
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 1 to 10
+  location: Radiance Learning, Redmond Ridge
+  confirmed_2027: true
+  hint: STEM and early learning summer camps. 2027 camp dates are posted.
+  source: https://radiancelearning.org/summer-camps
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: June 21 through August 27 in 2027
+- id: camp-galileo-snoqualmie
+  name: Camp Galileo innovation camps (Snoqualmie)
+  town: snoqualmie
+  type: stem
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Grades K to 8
+  day_label: Full day
+  full_day: true
+  location: St. Joseph Parish School, Snoqualmie
+  confirmed_2027: true
+  signup_open: true
+  hint: STEAM and outdoor innovation camps. 2027 camp dates are posted.
+  source: https://galileo-camps.com/our-camps/locations/snoqualmie-cg/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+  weeks: June 28 through August 6 in 2027
+- id: icode-bellevue
+  name: iCode Bellevue summer coding camps
+  town: bellevue
+  type: stem
+  location: iCode Bellevue, Bellevue
+  hint: Coding and STEM camps. 2027 dates not posted yet.
+  source: https://icodeschool.com/bellevue119/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: icode-renton
+  name: iCode Renton summer coding camps
+  town: renton
+  type: stem
+  location: iCode Renton, Renton
+  hint: Coding and STEM camps. 2027 dates not posted yet.
+  source: https://icodeschool.com/renton-wa/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: icode-sammamish
+  name: iCode Sammamish summer coding camps
+  town: sammamish
+  type: stem
+  location: iCode Sammamish, Sammamish
+  hint: Coding and STEM camps. 2027 dates not posted yet.
+  source: https://icodeschool.com/sammamish/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: challenge-island-redmond
+  name: Challenge Island summer STEM camps (Redmond)
+  town: redmond
+  type: stem
+  location: Redmond Art Studio at Grass Lawn Park, Redmond
+  hint: Hands-on STEAM camps. 2027 dates not posted yet.
+  source: https://challenge-island.com/greater-seattle/program/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: challenge-island-sammamish
+  name: Challenge Island summer STEM camps (Sammamish)
+  town: sammamish
+  type: stem
+  location: East Sammamish Park, Sammamish
+  hint: Hands-on STEAM camps. 2027 dates not posted yet.
+  source: https://challenge-island.com/greater-seattle/program/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: challenge-island-mercer-island
+  name: Challenge Island summer STEM camps (Mercer Island)
+  town: mercer-island
+  type: stem
+  location: Mercer Island Community & Event Center, Mercer Island
+  hint: Hands-on STEAM camps. 2027 dates not posted yet.
+  source: https://challenge-island.com/greater-seattle/program/camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: olympia-therapy-bellevue
+  name: Olympia Therapy neuroaffirming summer day camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Grades K to 6
+  day_label: Half or full day
+  full_day: true
+  location: Olympia Therapy, Bellevue
+  hint: Neuroaffirming day camp led by therapists. 2027 dates not posted yet.
+  source: https://www.olympiatherapy.com/summer-programming
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: basis-independent-bothell
+  name: BASIS Independent Bothell summer camps
+  town: bothell
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  - teens
+  age_label: Rising kindergarten to grade 8
+  location: BASIS Independent Bothell, Bothell
+  hint: Day camps and specialty camps. 2027 dates not posted yet.
+  source: https://basisindependent.com/bothell/summer-programs
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: heritage-christian-bothell
+  name: Heritage Christian Academy summer camp
+  town: bothell
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 3 to 12
+  day_label: Half or full day
+  full_day: true
+  location: Heritage Christian Academy, Bothell
+  hint: Summer camp open to school and non-school students. 2027 dates not posted yet.
+  source: https://www.hcabothell.org/summercamp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: eastside-christian-bellevue
+  name: Eastside Christian School summer camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Preschool through grade 5
+  location: Eastside Christian School, Bellevue
+  hint: Christ-centered summer camp. 2027 dates not posted yet.
+  source: https://www.ecswa.org/summer-camp/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: mipc-mercer-island
+  name: Mercer Island Presbyterian Church summer camp
+  town: mercer-island
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  age_label: Ages 3 to 10
+  day_label: Half or full day
+  full_day: true
+  location: Mercer Island Presbyterian Church, Mercer Island
+  confirmed_2027: true
+  hint: Church summer day camp. 2027 registration opens in March 2027.
+  source: https://www.mipc.org/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: new-life-renton
+  name: New Life Church kids summer camp
+  town: renton
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Kindergarten to 5th grade
+  day_label: Half day
+  full_day: false
+  location: New Life Church Renton, Renton
+  hint: Christian kids summer camp. 2027 dates not posted yet.
+  source: https://www.nlchurch.com/kids-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: maple-valley-church
+  name: Maple Valley Church summer day camp
+  town: maple-valley
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Ages 4 to 12
+  location: Maple Valley Church, Maple Valley
+  hint: Christian summer day camp and vacation Bible school. 2027 dates not posted yet.
+  source: https://www.maplevalleychurch.org/connect/children/summer-camps/
+  source_label: Camp site
+  last_verified: '2026-12-28'
+- id: st-thomas-church-bellevue
+  name: St. Thomas Episcopal Church summer camp
+  town: bellevue
+  type: general
+  age_groups:
+  - preschool
+  - kids
+  - tweens
+  age_label: Entering kindergarten to 5th grade
+  location: St. Thomas Episcopal Church, Medina
+  hint: Christian summer camp with games, nature walks, and Bible stories. 2027 dates not posted yet.
+  source: https://www.stthomasmedina.org/summer-camp
+  source_label: Camp site
+  last_verified: '2026-12-28'
