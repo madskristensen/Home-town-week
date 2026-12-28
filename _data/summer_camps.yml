@@ -3369,15 +3369,6 @@
   source: https://www.yurimethod.com/summercamp
   source_label: Camp site
   last_verified: '2026-12-28'
-- id: curiosity-camps-mercer-island
-  name: Curiosity Camps on Mercer Island
-  town: mercer-island
-  type: stem
-  location: Mercer Island
-  hint: Science, art, and outdoor play camps. The 2027 schedule and registration are expected in early spring 2027.
-  source: http://www.activeartandscience.com/cucaonmeissu.html
-  source_label: Camp site
-  last_verified: '2026-12-28'
 - id: mapleleaf-movement-maple-valley
   name: Mapleleaf Movement summer camps
   town: maple-valley
