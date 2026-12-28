@@ -1,6 +1,7 @@
 ---
 layout: seasonal
 title: Kid-friendly restaurants, breweries, and cafes on the Eastside
+seo_title: "Kid-Friendly Restaurants on the Eastside with Play Areas"
 permalink: /kid-friendly-restaurants/
 description: Breweries, restaurants, and play cafes in the 15 Eastside cities whose own pages say kids are welcome, with each place's kids rule and a Play area filter.
 intro: Places to eat out where nobody minds a loud kid. Every brewery, restaurant, and play cafe here says on its own page that kids are welcome, and the line under each name tells you the house rule. Hours for minors change, so check the link before you go.
