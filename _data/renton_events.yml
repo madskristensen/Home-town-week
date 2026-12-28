@@ -358,3 +358,70 @@
   links:
   - href: "https://www.envsciencecenter.org/events"
     label: "Environmental Science Center"
+- name: Winter Science Story Adventures at Renton Library
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - story time
+  - science
+  organizer: Environmental Science Center
+  organizer_url: https://www.envsciencecenter.org/
+  start: '2027-02-25T10:30:00-08:00'
+  end: '2027-02-25T11:30:00-08:00'
+  place: Renton Library, 100 Mill Ave S, Renton
+  same_as: https://www.envsciencecenter.org/event-details/winter-science-story-adventures-1
+  card: esc-winter-science-story-adventures-feb-25
+  heading_id: esc-winter-science-story-adventures-feb-25
+  when: Thu Feb 25 · 10:30–11:30 a.m.
+  blurbs:
+  - The Environmental Science Center reads a winter story and leads hands-on science activities about
+    the season at Renton Library. Made for ages 2 to 5 with a caregiver. Free, no registration, just
+    stop by.
+  links:
+  - href: https://www.envsciencecenter.org/event-details/winter-science-story-adventures-1
+    label: Winter Science Story Adventures
+  photo:
+    src: /assets/images/renton/esc-winter-science-story-adventures.jpg
+    alt: Close-up of frost crystals on a snowflake in soft winter light.
+    credit: 'Image: Environmental Science Center'
+    source: https://www.envsciencecenter.org/event-details/winter-science-story-adventures-1
+    license: organizer
+  description: The Environmental Science Center reads a winter story and leads hands-on science activities
+    about the season at Renton Library. Made for ages 2 to 5 with a caregiver. Free, no registration,
+    just stop by.
+  hub_blurb: Winter story and hands-on science for ages 2 to 5 at Renton Library.
+- name: Chemistry Exploration at Renton Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - stem
+  - science
+  organizer: Environmental Science Center
+  organizer_url: https://www.envsciencecenter.org/
+  start: '2027-03-15T16:00:00-08:00'
+  end: '2027-03-15T17:30:00-08:00'
+  place: Renton Library, 100 Mill Ave S, Renton
+  same_as: https://www.envsciencecenter.org/event-details/chemistry-exploration
+  card: esc-chemistry-exploration-mar-15
+  heading_id: esc-chemistry-exploration-mar-15
+  when: Mon Mar 15 · 4:00–5:30 p.m.
+  blurbs:
+  - Drop in after school at Renton Library for hands-on chemistry with the Environmental Science Center.
+    Mix ingredients, make chemical reactions, and try science crafts. Free for all ages, no registration.
+  links:
+  - href: https://www.envsciencecenter.org/event-details/chemistry-exploration
+    label: Chemistry Exploration
+  photo:
+    src: /assets/images/renton/esc-chemistry-exploration.jpg
+    alt: Colorful liquids in glass laboratory flasks with the word Chemistry.
+    credit: 'Image: Environmental Science Center'
+    source: https://www.envsciencecenter.org/event-details/chemistry-exploration
+    license: organizer
+  description: Drop in after school at Renton Library for hands-on chemistry with the Environmental Science
+    Center. Mix ingredients, make chemical reactions, and try science crafts. Free for all ages, no
+    registration.
+  hub_blurb: Free drop-in chemistry experiments and crafts at Renton Library.

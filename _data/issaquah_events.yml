@@ -24,31 +24,6 @@
     10:30 a.m.–3:30 p.m. without Santa. Members do not need to buy ahead for Dec 20–23 and Dec 26–30.
   hub_blurb: A reindeer festival for families at Cougar Mountain Zoo, with admission at the gate and Santa
     photos for an extra donation.
-- name: Come From Away
-  cost: $33
-  signup: true
-  setting: Indoor
-  start: '2026-11-10T19:30:00-08:00'
-  end: '2026-12-27'
-  place: Village Theatre, Francis J. Gaudette Theatre, 303 Front St N
-  same_as: https://villagetheatre.org/mainstage/comefromaway/
-  card: come-from-away
-  heading_id: come-from-away
-  when: Tue Nov 10 through Sun Dec 27
-  blurbs:
-  - Village Theatre's Tony-winning musical about the town of Gander welcoming stranded travelers after
-    9/11. The tone is hopeful, and it runs about 1 hour 40 minutes with no intermission. Tickets start
-    at $42, or $33 for Lucky Draw seats.
-  - Opening night is Fri Nov 13. Evening shows are at 7:30 p.m., with 2:00 p.m. matinees. The ASL show
-    is Sat Nov 28 at 2:00 p.m., and the captioned show is Sat Dec 12 at 2:00 p.m.
-  links:
-  - href: https://villagetheatre.org/mainstage/comefromaway/
-    label: Come From Away
-  description: Village Theatre's Tony-winning musical about the town of Gander welcoming stranded travelers
-    after 9/11. The tone is hopeful, and it runs about 1 hour 40 minutes with no intermission. Tickets
-    start at $42, or $33 for Lucky Draw seats.
-  hub_blurb: Village Theatre's hopeful Tony-winning musical about Gander welcoming stranded travelers
-    after 9/11.
 - name: Wednesday Morning Meetup
   cost: $22
   ages: Toddlers
@@ -327,3 +302,34 @@
   description: Kids, teens, and adults can learn chess strategies and play mini-matches with three-time
     regional champion Chouchan Airpetian at the Issaquah Library. Free.
   hub_blurb: Free all-ages chess club and strategy practice at Issaquah Library.
+- name: Winter Puzzle Swap at Issaquah Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - games
+  start: '2027-01-30T15:00:00-08:00'
+  end: '2027-01-30T16:30:00-08:00'
+  place: Issaquah Library, 10 W Sunset Way, Issaquah
+  same_as: https://kcls.bibliocommons.com/events/6b0f120b8a070502e5856550
+  card: issaquah-winter-puzzle-swap-jan-30
+  heading_id: issaquah-winter-puzzle-swap-jan-30
+  when: Sat Jan 30 · 3:00–4:30 p.m.
+  blurbs:
+  - Bring your finished jigsaw puzzles to the Issaquah Library on a winter afternoon and trade them for
+    new ones. You get a swap ticket for each complete puzzle in good condition that you donate. Free,
+    no registration.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b0f120b8a070502e5856550
+    label: Winter Puzzle Swap
+  photo:
+    src: /assets/images/issaquah/issaquah-library.webp
+    alt: Issaquah Library, a low building with a broad glass front and a covered walkway.
+    credit: 'Photo: King County Library System'
+    source: https://kcls.org/locations/issaquah/
+    license: organizer
+  description: Bring your finished jigsaw puzzles to the Issaquah Library on a winter afternoon and trade
+    them for new ones. You get a swap ticket for each complete puzzle in good condition that you donate.
+    Free, no registration.
+  hub_blurb: Trade finished jigsaw puzzles for new ones at Issaquah Library.

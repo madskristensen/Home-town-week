@@ -1,29 +1,3 @@
-- name: Curious Creators at North Bend Art and Industry
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - crafts
-  - art
-  organizer: North Bend Art and Industry
-  organizer_url: https://www.northbendartandindustry.org/
-  start: '2026-11-29T14:00:00-08:00'
-  end: '2026-12-27T16:00:00-08:00'
-  place: Center for Creativity, 1533 Bendigo Blvd N, North Bend
-  same_as: https://www.northbendartandindustry.org/curious-creators
-  card: nbai-curious-creators
-  heading_id: nbai-curious-creators
-  when: Sundays through Dec 27 · 2:00–4:00 p.m.
-  blurbs:
-  - Kids 6 to 10 and their grown-up drop in to try drawing, painting, and other hands-on art projects
-    that change each week. Free, and you can come and go anytime between 2 and 4.
-  links:
-  - href: https://www.northbendartandindustry.org/curious-creators
-    label: Curious Creators
-  description: Kids 6 to 10 and their grown-up drop in to try drawing, painting, and other hands-on art
-    projects that change each week. Free, and you can come and go anytime between 2 and 4.
-  hub_blurb: Free Sunday drop-in art projects for kids 6 to 10 and a grown-up.
 - name: Teen Maker Thursday at North Bend Art and Industry
   cost: Free
   ages: Teens
@@ -123,39 +97,6 @@
     jump into free play if you already know the rules. Open to tweens, teens, and adults. Free, no registration
     required.
   hub_blurb: Free Go lessons and open play with Seattle Go Center volunteers.
-- name: 'Accessibility Screening: Avengers: Doomsday'
-  cost: $8–$10
-  ages: Teens
-  setting: Indoor
-  signup: true
-  tags:
-  - movies
-  organizer: North Bend Theatre
-  organizer_url: https://tix.northbendtheatre.com/
-  start: '2026-12-27T15:00:00-08:00'
-  end: '2026-12-27T17:30:00-08:00'
-  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
-  same_as: https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm
-  card: nbt-avengers-doomsday-acc-dec-27
-  heading_id: nbt-avengers-doomsday-acc-dec-27
-  when: Sun Dec 27 · 3:00–5:30 p.m.
-  blurbs:
-  - 'An afternoon accessibility screening of Avengers: Doomsday (PG-13) at North Bend Theatre with open
-    captions on screen plus adjusted lighting and sound levels. Tickets are $8 for youth ages 3 to 11
-    and $10 general.'
-  links:
-  - href: https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm
-    label: North Bend Theatre tickets
-  photo:
-    src: /assets/images/north-bend/nbt-avengers-doomsday.jpg
-    alt: 'Promotional poster for Avengers: Doomsday at North Bend Theatre.'
-    credit: 'Image: North Bend Theatre'
-    source: https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm
-    license: organizer
-  description: 'An afternoon accessibility screening of Avengers: Doomsday (PG-13) at North Bend Theatre
-    with open captions on screen plus adjusted lighting and sound levels. Tickets are $8 for youth ages
-    3 to 11 and $10 general.'
-  hub_blurb: Open-captioned accessibility screening with adjusted lights and sound at North Bend Theatre.
 - name: 'Free Community Matinee: Rise of the Guardians'
   cost: Free
   ages: Kids

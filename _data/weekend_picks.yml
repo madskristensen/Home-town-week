@@ -1,25 +1,21 @@
-# Home-page picks for Friday Dec 25 through Sunday Dec 27, 2026 (refreshed Mon Dec 21; Lake Hills Greenbelt Ranger Walk dropped Sun Dec 27 after its last walk).
+# Home-page picks for Friday Jan 1 through Sunday Jan 3, 2027 (set Mon Dec 28; New Year's Day is Fri Jan 1).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Garden d'Lights
 - city: bellevue
   name: Bellevue Downtown Ice Rink
-- city: kirkland
-  name: The Amazing Bubble Man
 - city: renton
   name: Clam Lights
-- city: issaquah
-  name: Issaquah Reindeer Festival
-- city: issaquah
-  name: Come From Away
-- city: north-bend
-  name: Curious Creators at North Bend Art and Industry
 - city: snoqualmie
   name: Snoqualmie Winter Lights
-- city: snoqualmie
-  name: Brilliant Blvd
-- city: duvall
-  name: Game On! at Duvall Library
-- city: redmond
-  name: Painting with Prerna at Redmond Library
+- city: issaquah
+  name: Polar Plunge at Lake Sammamish State Park
+- city: renton
+  name: Polar Bear Double Dip
+- city: north-bend
+  name: "Free Community Matinee: Rise of the Guardians"
+- city: kirkland
+  name: Reading with Rover at Kingsgate Library
+- city: sammamish
+  name: Lego Club for Elementary Kids at Sammamish Library
