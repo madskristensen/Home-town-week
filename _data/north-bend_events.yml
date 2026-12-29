@@ -215,3 +215,33 @@
     live music, and a soda fountain booth at Si View Community Center. Tickets required ($40 residents,
     $48 non-residents per couple).
   hub_blurb: 1950s-themed Lindy Hop dance with live music for ages 4 and older at Si View.
+- name: Valentine's Cookie Decorating at North Bend Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - crafts
+  start: '2027-02-12T16:00:00-08:00'
+  end: '2027-02-12T17:30:00-08:00'
+  place: North Bend Library, 115 E 4th Street, North Bend
+  same_as: https://kcls.bibliocommons.com/events/6b22eece4d82b54a1618200a
+  card: north-bend-valentines-cookies-feb-12
+  heading_id: north-bend-valentines-cookies-feb-12
+  when: Fri Feb 12 · 4:00–5:30 p.m.
+  blurbs:
+  - Decorate cookies with frosting and sprinkles alongside the Mount Si High School baking instructor
+    and teen bakers. Free for all ages while supplies last; registering ahead is recommended.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b22eece4d82b54a1618200a
+    label: Frost Your Heart Out
+  photo:
+    src: /assets/images/north-bend/north-bend-valentines-cookies-feb-12.jpg
+    alt: Heart-shaped Valentine cookies decorated with pink and white frosting.
+    credit: 'Image: King County Library System'
+    source: https://kcls.bibliocommons.com/events/6b22eece4d82b54a1618200a
+    license: organizer
+  description: Decorate cookies with frosting and sprinkles alongside the Mount Si High School baking
+    instructor and teen bakers. Free for all ages while supplies last; registering ahead is recommended.
+  hub_blurb: Decorate cookies with frosting and sprinkles alongside the Mount Si High School baking instructor
+    and teen bakers.

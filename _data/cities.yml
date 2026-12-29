@@ -525,7 +525,9 @@
     - name: "Issaquah Farmers Market"
       url: "https://www.issaquahwa.gov/778/Farmers-Market"
       type: market
-      notes: "Saturday market at Pickering Barn."
+      format: html
+      feed_url: "https://wa-issaquah2.civicplus.com/778/Farmers-Market"
+      notes: "Saturday market at Pickering Barn. The public page returns 403; read the same page on the CivicPlus host (Dec 29, 2026)."
     - name: "Friends of Lake Sammamish State Park"
       url: "https://www.lakesammamishfriends.org/events"
       type: nature

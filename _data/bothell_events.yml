@@ -94,3 +94,66 @@
     at the former Wayne Golf Course, with blackberry removal and tree planting. Free with supplies provided;
     advance sign-up is recommended.
   hub_blurb: Outdoor MLK Day tree planting and habitat restoration at Wayne Open Space in Bothell.
+- name: Korean Lunar New Year Games at Bothell Library
+  cost: Free
+  ages: All ages
+  setting: Indoor
+  tags:
+  - free
+  - games
+  - lunar-new-year
+  - cultural
+  start: '2027-01-31T14:00:00-08:00'
+  end: '2027-01-31T15:30:00-08:00'
+  place: Bothell Library, 18215 98th Avenue NE, Bothell
+  same_as: https://kcls.bibliocommons.com/events/6b24da7012cb5700450f9202
+  card: bothell-korean-lunar-new-year-games-jan-31
+  heading_id: bothell-korean-lunar-new-year-games-jan-31
+  when: Sun Jan 31 · 2:00–3:30 p.m.
+  blurbs:
+  - Students from North Creek High School's Korean Culture Club host traditional Korean games for Lunar
+    New Year. Free for all ages, drop in anytime; no registration needed.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b24da7012cb5700450f9202
+    label: Korean Lunar New Year Games
+  photo:
+    src: /assets/images/bothell/bothell-library.webp
+    alt: Bothell Library, a modern building with a glass and wood front and a tall entry.
+    credit: 'Photo: SmartAn01, CC BY-SA 4.0'
+    source: https://commons.wikimedia.org/wiki/File:Bothell_Library.jpg
+    license: CC BY-SA 4.0
+  description: Students from North Creek High School's Korean Culture Club host traditional Korean games
+    for Lunar New Year. Free for all ages, drop in anytime; no registration needed.
+  hub_blurb: Students from North Creek High School's Korean Culture Club host traditional Korean games
+    for Lunar New Year.
+- name: Fly For Freedom at Bothell Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - theater
+  - cultural
+  start: '2027-02-27T14:00:00-08:00'
+  end: '2027-02-27T15:00:00-08:00'
+  place: Bothell Library, 18215 98th Avenue NE, Bothell
+  same_as: https://kcls.bibliocommons.com/events/6b2b19ea4fc05a4fbf48bcfd
+  card: bothell-fly-for-freedom-feb-27
+  heading_id: bothell-fly-for-freedom-feb-27
+  when: Sat Feb 27 · 2:00–3:00 p.m.
+  blurbs:
+  - Living Voices combines a live performance and archival film to tell the story of a young Black woman
+    pilot in World War II. Free for ages 9 and up and adults; walk-ins welcome.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b2b19ea4fc05a4fbf48bcfd
+    label: Fly For Freedom
+  photo:
+    src: /assets/images/bothell/bothell-library.webp
+    alt: Bothell Library, a modern building with a glass and wood front and a tall entry.
+    credit: 'Photo: SmartAn01, CC BY-SA 4.0'
+    source: https://commons.wikimedia.org/wiki/File:Bothell_Library.jpg
+    license: CC BY-SA 4.0
+  description: Living Voices combines a live performance and archival film to tell the story of a young
+    Black woman pilot in World War II. Free for ages 9 and up and adults; walk-ins welcome.
+  hub_blurb: Living Voices combines a live performance and archival film to tell the story of a young
+    Black woman pilot in World War II.
