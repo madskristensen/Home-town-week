@@ -640,9 +640,9 @@
     - name: "Kirkland Arts Center"
       url: "https://kirklandartscenter.org/"
       type: venue
-      format: json
-      feed_url: "https://kirklandartscenter.org/wp-json/tribe/events/v1/events"
-      notes: "Classes, exhibits, and family workshops. Tribe JSON was empty for this six-week window."
+      format: ical
+      feed_url: "https://kirklandartscenter.org/events/list/?ical=1"
+      notes: "Classes, exhibits, and family workshops. Tribe JSON returned 403 across daily runs; switched to the official iCal feed Dec 30, 2026. The events page is https://kirklandartscenter.org/events/."
     - name: "Kirkland Library"
       url: "https://kcls.org/locations/kirkland/"
       type: library

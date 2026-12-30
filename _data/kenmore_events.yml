@@ -114,3 +114,35 @@
     Sign Language at Kenmore Library, followed by 30 minutes of play time with an interpreter. Free, no
     registration required.
   hub_blurb: Free American Sign Language story time with Sam Sanders and play time afterward.
+- name: The Art of Pysanky at Kenmore Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - art
+  - cultural
+  start: '2027-03-06T14:00:00-08:00'
+  end: '2027-03-06T15:00:00-08:00'
+  place: Kenmore Library, 6531 NE 181st Street, Kenmore
+  same_as: https://kcls.bibliocommons.com/events/6b349fd4821b6e002c160e01
+  card: kenmore-art-of-pysanky-mar-6
+  heading_id: kenmore-art-of-pysanky-mar-6
+  when: Sat Mar 6 · 2:00–3:00 p.m.
+  blurbs:
+  - Ukrainian folk artist Pamela Miles demonstrates how wax and dyes turn eggshells into traditional pysanky.
+    Free, and open to tweens, teens, and adults.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b349fd4821b6e002c160e01
+    label: 'The Art of Pysanky: Writing Stories on Eggshells'
+  photo:
+    src: /assets/images/kenmore/kenmore-art-of-pysanky-mar-6.jpg
+    alt: Close-up of a decorated Ukrainian pysanky egg.
+    credit: 'Image: King County Library System'
+    source: https://kcls.bibliocommons.com/events/6b349fd4821b6e002c160e01
+    license: organizer
+  description: Ukrainian folk artist Pamela Miles demonstrates how wax and dyes turn eggshells into traditional
+    pysanky. Free, and open to tweens, teens, and adults.
+  hub_blurb: Ukrainian folk artist Pamela Miles demonstrates how wax and dyes turn eggshells into traditional
+    pysanky.
+  performer: Pamela Miles

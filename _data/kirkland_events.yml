@@ -195,30 +195,6 @@
   description: Studio East's family musical for a cast in grades 1 through 8. James and a crew of oversized
     insects ride a magic peach across the ocean.
   hub_blurb: Studio East's family musical for a cast in grades 1 through 8.
-- name: LEGO Brick Party at Kingsgate Library
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - lego
-  - winter-break
-  start: '2026-12-29T13:00:00-08:00'
-  end: '2026-12-29T14:30:00-08:00'
-  place: Kingsgate Library, 12315 NE 143rd St, Kirkland
-  same_as: https://kcls.bibliocommons.com/events/6af245c59dbc2b002c948506
-  card: lego-brick-party-kingsgate-dec-29
-  heading_id: lego-brick-party-kingsgate-dec-29
-  when: Tue Dec 29 · 1:00–2:30 p.m.
-  blurbs:
-  - A winter break open build at Kingsgate Library. The library brings the bricks, kids bring the ideas,
-    and you can stay the whole time or pop in. Ages 3 and up. Free, no registration.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6af245c59dbc2b002c948506
-    label: LEGO Brick Party
-  description: A winter break open build at Kingsgate Library. The library brings the bricks, kids bring
-    the ideas, and you can stay the whole time or pop in. Ages 3 and up. Free, no registration.
-  hub_blurb: A free winter break LEGO open build at Kingsgate Library in Kirkland.
 - name: Create with Cubelets at Kingsgate Library
   cost: Free
   ages: Kids
@@ -645,3 +621,35 @@
   description: Welcome the Lunar New Year by making sheep art with paint, cotton balls, and craft sticks.
     Free, best for ages 5 and up with an adult; first come, first served.
   hub_blurb: Welcome the Lunar New Year by making sheep art with paint, cotton balls, and craft sticks.
+- name: Lunar New Year at Kirkland Urban
+  cost: Free
+  ages: All ages
+  setting: "Outdoor"
+  tags:
+  - free
+  - lunar-new-year
+  - cultural
+  - festival
+  start: '2027-02-05T17:00:00-08:00'
+  end: '2027-02-05T19:00:00-08:00'
+  place: Kirkland Urban, 425 Urban Plaza, Kirkland
+  same_as: https://kirklandurban.com/2026/12/29/lny_goat2027/
+  card: kirkland-urban-lunar-new-year-feb-5
+  heading_id: kirkland-urban-lunar-new-year-feb-5
+  when: Fri Feb 5 · 5:00–7:00 p.m.
+  blurbs:
+  - Celebrate Lunar New Year's Eve with a lion dance, fan dance, calligraphy, traditional games, and crafts.
+    Free for all ages.
+  links:
+  - href: https://kirklandurban.com/2026/12/29/lny_goat2027/
+    label: Kirkland Urban
+  photo:
+    src: /assets/images/kirkland/kirkland-urban-lunar-new-year-feb-5.png
+    alt: Red poster for the free Lunar New Year 2027 celebration at Kirkland Urban.
+    credit: 'Image: Kirkland Urban'
+    source: https://kirklandurban.com/2026/12/29/lny_goat2027/
+    license: organizer
+  description: Celebrate Lunar New Year's Eve with a lion dance, fan dance, calligraphy, traditional games,
+    and crafts. Free for all ages.
+  hub_blurb: Celebrate Lunar New Year's Eve with a lion dance, fan dance, calligraphy, traditional games,
+    and crafts.

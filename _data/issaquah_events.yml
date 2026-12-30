@@ -333,3 +333,33 @@
     them for new ones. You get a swap ticket for each complete puzzle in good condition that you donate.
     Free, no registration.
   hub_blurb: Trade finished jigsaw puzzles for new ones at Issaquah Library.
+- name: 1990's Sing-Along at Issaquah Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - music
+  - teens
+  start: '2027-03-14T16:00:00-07:00'
+  end: '2027-03-14T17:00:00-07:00'
+  place: Issaquah Library, 10 W Sunset Way, Issaquah
+  same_as: https://kcls.bibliocommons.com/events/6b34a0a0821b6e002c160e19
+  card: issaquah-1990s-sing-along-mar-14
+  heading_id: issaquah-1990s-sing-along-mar-14
+  when: Sun Mar 14 · 4:00–5:00 p.m.
+  blurbs:
+  - Teens and adults can sing along to 1990s pop and grunge songs or join in on provided percussion. Free,
+    and no registration is needed.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b34a0a0821b6e002c160e19
+    label: 1990's Sing-Along!
+  photo:
+    src: /assets/images/issaquah/issaquah-library.webp
+    alt: Issaquah Library, a low building with a broad glass front and a covered walkway.
+    credit: 'Photo: King County Library System.'
+    source: https://kcls.org/locations/issaquah/
+    license: organizer
+  description: Teens and adults can sing along to 1990s pop and grunge songs or join in on provided percussion.
+    Free, and no registration is needed.
+  hub_blurb: Teens and adults can sing along to 1990s pop and grunge songs or join in on provided percussion.

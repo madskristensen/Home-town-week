@@ -286,30 +286,6 @@
   description: Kids ages 6 and older and adults learn how to draw woven Celtic knots using a simple grid
     foundation at the Fairwood Library. Supplies provided. Free, registration requested.
   hub_blurb: Free guided Celtic knot drawing workshop for ages 6 and older.
-- name: Chess Club at Renton Highlands Library
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - chess
-  - games
-  start: '2026-12-29T18:00:00-08:00'
-  end: '2026-12-29T19:30:00-08:00'
-  place: Renton Highlands Library, 2801 NE 10th St, Renton
-  same_as: https://kcls.bibliocommons.com/events/6a6ce9f1e9de6536001f967c
-  card: renton-highlands-chess-club-dec-29
-  heading_id: renton-highlands-chess-club-dec-29
-  when: Tue Dec 29 · 6:00–7:30 p.m.
-  blurbs:
-  - Kids and teens ages 6 and older of all skill levels can drop in to play chess and learn from high
-    school volunteer mentors at Renton Highlands Library. Free, no registration required.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6a6ce9f1e9de6536001f967c
-    label: Chess Club
-  description: Kids and teens ages 6 and older of all skill levels can drop in to play chess and learn
-    from high school volunteer mentors at Renton Highlands Library. Free, no registration required.
-  hub_blurb: Free drop-in chess with high school volunteer mentors for ages 6 and older.
 - name: Foosball Night for Teens at Renton Highlands Library
   cost: Free
   ages: Teens
@@ -456,3 +432,62 @@
   hub_blurb: Blue Moon Jazz plays a family-friendly mix of winter songs and classic swing, with vocals
     and live instruments.
   performer: Blue Moon Jazz
+- name: Community Puzzle Swap & Sale at Renton Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - games
+  - community
+  start: '2027-02-03T15:30:00-08:00'
+  end: '2027-02-03T18:30:00-08:00'
+  place: Renton Library, 100 Mill Avenue S, Renton
+  same_as: https://kcls.bibliocommons.com/events/6b348f13bc2a2300335ac33c
+  card: renton-puzzle-swap-feb-3
+  heading_id: renton-puzzle-swap-feb-3
+  when: Wed Feb 3 · 3:30–6:30 p.m.
+  blurbs:
+  - Trade puzzles and browse ones for sale at Renton Library. Purchases support the Friends of the Renton
+    Libraries and benefit library programs.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b348f13bc2a2300335ac33c
+    label: Community Puzzle Swap & Sale
+  photo:
+    src: /assets/images/renton/renton-puzzle-swap-feb-3.jpg
+    alt: Colorful jigsaw puzzle pieces scattered on a pink background.
+    credit: 'Image: King County Library System'
+    source: https://kcls.bibliocommons.com/events/6b348f13bc2a2300335ac33c
+    license: organizer
+  description: Trade puzzles and browse ones for sale at Renton Library. Purchases support the Friends
+    of the Renton Libraries and benefit library programs.
+  hub_blurb: Trade puzzles and browse ones for sale at Renton Library.
+- name: Intro to Birding at Renton Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - nature
+  start: '2027-02-17T18:00:00-08:00'
+  end: '2027-02-17T19:30:00-08:00'
+  place: Renton Library, 100 Mill Avenue S, Renton
+  same_as: https://kcls.bibliocommons.com/events/6b349614a2cc91003a5a02d2
+  card: renton-intro-to-birding-feb-17
+  heading_id: renton-intro-to-birding-feb-17
+  when: Wed Feb 17 · 6:00–7:30 p.m.
+  blurbs:
+  - The Environmental Science Center introduces local birds and basic identification in an indoor talk.
+    Free, best for ages 13 and up.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b349614a2cc91003a5a02d2
+    label: Intro to Birding
+  photo:
+    src: /assets/images/renton/cedar-river.webp
+    alt: The Cedar River, seen from the Renton public library.
+    credit: 'Photo: Joe Mabel, CC BY-SA 3.0'
+    source: https://commons.wikimedia.org/wiki/File:Looking_downstream_on_Cedar_River_from_Renton,_WA_public_library.jpg
+    license: CC BY-SA 3.0
+  description: The Environmental Science Center introduces local birds and basic identification in an
+    indoor talk. Free, best for ages 13 and up.
+  hub_blurb: The Environmental Science Center introduces local birds and basic identification in an indoor
+    talk.

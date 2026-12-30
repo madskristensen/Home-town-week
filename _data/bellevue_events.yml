@@ -604,3 +604,64 @@
   description: Come build with library LEGO bricks for a few minutes or stay the whole afternoon. Free
     for ages 4 and older, just drop in.
   hub_blurb: Come build with library LEGO bricks for a few minutes or stay the whole afternoon.
+- name: When Winter Was Magic
+  cost: $25+
+  ages: All ages
+  setting: Indoor
+  signup: true
+  tags:
+  - theater
+  - music
+  start: '2027-01-22'
+  end: '2027-01-24'
+  place: Theatre33, 13243 NE 20th St
+  same_as: https://www.theatre33wa.org/productions/%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9-%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%87%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE
+  card: theatre33-when-winter-was-magic-jan-22
+  heading_id: theatre33-when-winter-was-magic-jan-22
+  when: Fri Jan 22 through Sun Jan 24, 2027
+  blurbs:
+  - A Russian-language family show turns Tchaikovsky's Children's Album into stories through music and
+    movement. Tickets from $25.
+  links:
+  - href: https://www.theatre33wa.org/productions/%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9-%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%87%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE
+    label: Theatre33
+  photo:
+    src: /assets/images/bellevue/theatre33-when-winter-was-magic-jan-22.jpg
+    alt: Illustrated poster for When Winter Was Magic showing children watching a stage performance.
+    credit: 'Image: Theatre33'
+    source: https://www.theatre33wa.org/productions/%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9-%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%87%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE
+    license: organizer
+  description: A Russian-language family show turns Tchaikovsky's Children's Album into stories through
+    music and movement. Tickets from $25.
+  hub_blurb: A Russian-language family show turns Tchaikovsky's Children's Album into stories through
+    music and movement.
+- name: Seussical Jr.
+  cost: $15+
+  ages: All ages
+  setting: Indoor
+  signup: true
+  tags:
+  - theater
+  - music
+  start: '2027-05-21'
+  end: '2027-05-23'
+  place: Theatre33, 13243 NE 20th St
+  same_as: https://www.theatre33wa.org/productions/seussical-jr.
+  card: theatre33-seussical-jr-may-21
+  heading_id: theatre33-seussical-jr-may-21
+  when: Fri May 21 through Sun May 23, 2027
+  blurbs:
+  - A youth cast performs this Dr. Seuss musical, featuring Horton the Elephant, the Cat in the Hat, and
+    the tiny town of Whoville. Tickets from $15.
+  links:
+  - href: https://www.theatre33wa.org/productions/seussical-jr.
+    label: Theatre33
+  photo:
+    src: /assets/images/bellevue/theatre33-seussical-jr-may-21.jpg
+    alt: Colorful Seussical Jr. poster with the Cat in the Hat and Truffula trees.
+    credit: 'Image: Theatre33'
+    source: https://www.theatre33wa.org/productions/seussical-jr.
+    license: organizer
+  description: A youth cast performs this Dr. Seuss musical, featuring Horton the Elephant, the Cat in
+    the Hat, and the tiny town of Whoville. Tickets from $15.
+  hub_blurb: A youth cast performs this Dr.
