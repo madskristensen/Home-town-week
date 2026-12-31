@@ -2383,13 +2383,18 @@
   name: Velocity Pickleball Club summer camp
   town: redmond
   type: sports
+  age_groups:
+  - kids
+  - tweens
+  - teens
+  age_label: Ages 7 to 17
   day_label: Half day
   full_day: false
   location: Velocity Pickleball Club, Redmond
-  hint: Indoor pickleball summer camp for kids. The club site still shows 2026 sessions; 2027 dates not posted yet.
+  hint: Indoor pickleball summer camp, weekdays 9 AM to noon. 2026 ran weekly sessions from late July to late August at $299 a week. 2027 dates not posted yet.
   source: https://portal.velocityredmond.com/camps
   source_label: Camp site
-  last_verified: '2026-12-27'
+  last_verified: '2026-12-31'
 - id: bellevue-badminton-bellevue
   name: Bellevue Badminton Club summer camp (Bellevue)
   town: bellevue
