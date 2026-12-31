@@ -94,27 +94,6 @@
     label: January Parents Night Out
   description: Drop the kids at the SJCC for four hours of swimming, dinner, and games while you take the evening. $62 to $69, register ahead.
   hub_blurb: Swimming, dinner, and games for the kids while you take the evening.
-- name: Craft with Clay at Mercer Island Library
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - crafts
-  start: '2026-12-30T15:00:00-08:00'
-  end: '2026-12-30T16:00:00-08:00'
-  place: Mercer Island Library, 4400 88th Ave SE
-  same_as: https://kcls.bibliocommons.com/events/6afdf42922b92c0041aaba4e
-  card: craft-with-clay-mercer-island-dec-30
-  heading_id: craft-with-clay-mercer-island-dec-30
-  when: Wed Dec 30 · 3:00–4:00 p.m.
-  blurbs:
-  - Kids 3 and up sculpt with air-dry clay and take their creations home. Ages 3 to 7 come with an adult. Free, no registration.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6afdf42922b92c0041aaba4e
-    label: Craft with Clay
-  description: Kids 3 and up sculpt with air-dry clay and take their creations home. Ages 3 to 7 come with an adult. Free, no registration.
-  hub_blurb: Air-dry clay sculpting for kids 3 and up during winter break.
 - name: Pioneer Park Planting Work Party
   cost: Free
   setting: Outdoor

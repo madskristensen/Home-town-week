@@ -22,6 +22,38 @@
   description: A morning New Year's party for ages 6 months to 10 years, with games, dancing and gym free
     play, then a noon countdown, a balloon drop and an apple juice toast. $35, and spots fill fast.
   hub_blurb: A noon countdown and balloon drop for little kids.
+- name: Nation of Poets at Redmond Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - writing
+  - teens
+  start: '2027-01-28T16:15:00-08:00'
+  end: '2027-01-28T17:30:00-08:00'
+  place: Redmond Library, 15990 NE 85th Street, Redmond
+  same_as: https://kcls.bibliocommons.com/events/6b18849a81a48c1d779a2db7
+  card: redmond-nation-of-poets-jan-28
+  heading_id: redmond-nation-of-poets-jan-28
+  when: Thu Jan 28 · 4:15–5:30 p.m.
+  blurbs:
+  - Spoken word artist Najib Abbi helps teens write poems and stories and practice performing them with
+    other young writers. Free.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b18849a81a48c1d779a2db7
+    label: Nation of Poets
+  photo:
+    src: /assets/images/redmond/redmond-library.webp
+    alt: Redmond Library, a modern building with a glass front and a covered walkway.
+    credit: 'Photo: King County Library System.'
+    source: https://kcls.org/locations/redmond/
+    license: organizer
+  description: Spoken word artist Najib Abbi helps teens write poems and stories and practice performing
+    them with other young writers. Free.
+  hub_blurb: Spoken word artist Najib Abbi helps teens write poems and stories and practice performing
+    them with other young writers.
+  performer: Najib Abbi
 - name: Redmond's Got Talent
   cost: Free
   ages: Teens

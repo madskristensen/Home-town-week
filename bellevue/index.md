@@ -4,7 +4,7 @@ title: Bellevue
 city: bellevue
 state: wa
 description: Upcoming family events in Bellevue on the Eastside.
-hook: "Garden d'Lights glows at the Botanical Garden through Jan 3, and the downtown ice rink stays open through Jan 18. Winter break brings LEGO Brick Builders Dec 30, and Old Bellevue hosts a New Year's Eve Night Market Dec 31."
+hook: "Garden d'Lights glows at the Botanical Garden through Jan 3, and the downtown ice rink stays open through Jan 18. Old Bellevue hosts a New Year's Eve Night Market Dec 31, and Newport Way Library opens January with Art Cart on Jan 6."
 ---
 
 

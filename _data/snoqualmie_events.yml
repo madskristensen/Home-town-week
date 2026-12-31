@@ -52,30 +52,6 @@
   description: Lit trees along Snoqualmie Parkway in Snoqualmie Ridge. The city pairs this drive with
     the downtown light walk, and it runs from Thanksgiving through New Year's.
   hub_blurb: Lit trees along Snoqualmie Parkway in Snoqualmie Ridge.
-- name: LEGO Builders at Snoqualmie Library
-  cost: Free
-  ages: All ages
-  setting: Indoor
-  tags:
-  - free
-  - lego
-  - winter-break
-  start: '2026-12-30T15:00:00-08:00'
-  end: '2026-12-30T16:30:00-08:00'
-  place: Snoqualmie Library, 7824 Center Blvd SE
-  same_as: https://kcls.bibliocommons.com/events/6af37cf8f018c30033439449
-  card: lego-builders-snoqualmie-dec-30
-  heading_id: lego-builders-snoqualmie-dec-30
-  when: Wed Dec 30 · 3:00–4:30 p.m.
-  blurbs:
-  - A winter break open building session with LEGO and other construction toys. Stay for all of it or
-    pop in for a few minutes. All ages. Free, no registration.
-  links:
-  - href: https://kcls.bibliocommons.com/events/6af37cf8f018c30033439449
-    label: LEGO Builders
-  description: A winter break open building session with LEGO and other construction toys. Stay for all
-    of it or pop in for a few minutes. All ages. Free, no registration.
-  hub_blurb: Open LEGO building for all ages over winter break at Snoqualmie Library.
 - name: After School Hangout at Fall City Library
   cost: Free
   ages: Kids
@@ -123,31 +99,37 @@
   description: The library supplies the bricks for an open building session. Stay the whole time or drop
     in for a few minutes. Ages 4 and up, free, no registration.
   hub_blurb: Drop-in LEGO building at the Fall City Library, ages 4 and up.
-- name: Dungeons & Dragons Winter Break Campaign at Fall City Library
+- name: Dungeons & Dragons at Fall City Library
   cost: Free
-  ages: Teens
+  ages: Kids
   setting: Indoor
   signup: true
   tags:
   - free
   - games
-  - winter-break
-  start: '2026-12-28T13:00:00-08:00'
-  end: '2026-12-30T14:30:00-08:00'
-  place: Fall City Library, 33415 SE 42nd Pl, Fall City
-  same_as: https://kcls.bibliocommons.com/events/6ada8280e06996003a8556be
-  card: dnd-winter-break-fall-city-2026
-  heading_id: dnd-winter-break-fall-city-2026
-  when: Mon Dec 28 to Wed Dec 30 · 1:00–2:30 p.m.
+  - teens
+  start: '2027-01-11T16:00:00-08:00'
+  end: '2027-01-11T17:30:00-08:00'
+  place: Fall City Library, 33415 SE 42nd Place, Fall City
+  same_as: https://kcls.bibliocommons.com/events/6b03cc210f200f185986d439
+  card: fall-city-dnd-jan-11
+  heading_id: fall-city-dnd-jan-11
+  when: Mon Jan 11 · 4:00–5:30 p.m.
   blurbs:
-  - Library volunteers run a three-day Dungeons & Dragons story over winter break, and each session builds
-    on the last. Ages 10 to 16, free. Register, with drop-ins as space allows.
+  - Players ages 10 to 16 begin a four-session Dungeons & Dragons campaign with library volunteers. Free
+    supplies are provided; please register.
   links:
-  - href: https://kcls.bibliocommons.com/events/6ada8280e06996003a8556be
-    label: D&D Winter Break Campaign
-  description: Library volunteers run a three-day Dungeons & Dragons story over winter break, and each
-    session builds on the last. Ages 10 to 16, free. Register, with drop-ins as space allows.
-  hub_blurb: A three-day D&D campaign at the Fall City Library, ages 10 to 16.
+  - href: https://kcls.bibliocommons.com/events/6b03cc210f200f185986d439
+    label: Dungeons & Dragons
+  photo:
+    src: /assets/images/snoqualmie/fall-city-dnd-jan-11.jpg
+    alt: Gaming dice on a wooden table.
+    credit: 'Photo: King County Library System'
+    source: https://kcls.bibliocommons.com/events/6b03cc210f200f185986d439
+    license: organizer
+  description: Players ages 10 to 16 begin a four-session Dungeons & Dragons campaign with library volunteers.
+    Free supplies are provided; please register.
+  hub_blurb: Players ages 10 to 16 begin a four-session Dungeons & Dragons campaign with library volunteers.
 - name: Paint Your Own Luminary at Snoqualmie Library
   cost: Free
   setting: Indoor

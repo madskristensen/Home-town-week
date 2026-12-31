@@ -5,7 +5,7 @@ city: mercer-island
 state: wa
 seo_title: Things to Do with Kids and Toddlers on Mercer Island This Week
 description: Toddler events and things to do with kids on Mercer Island this week, with free family and Mandarin story times at the library, Tot Shabbat at the SJCC, and youth theater.
-hook: "Mercer Island Library offers clay crafts Dec 30 and a Building Club Jan 6. A family planting work party follows at Pioneer Park Jan 23."
+hook: "Mercer Island Library starts the new year with Building Club and a teen debate on Jan 6. The J hosts a Parents Night Out Jan 9, and a family planting work party follows at Pioneer Park Jan 23."
 ---
 
 For toddlers, the Mercer Island Library has Family Story Time on Tuesdays at 10:15 a.m. and Sundays at 11:15 a.m., and Mandarin Story Time on Thursdays at 10:30 a.m. Tot Shabbat meets at the Stroum Jewish Community Center on Friday mornings. All are free.
