@@ -569,3 +569,347 @@
   description: A youth cast performs this Dr. Seuss musical, featuring Horton the Elephant, the Cat in
     the Hat, and the tiny town of Whoville. Tickets from $15.
   hub_blurb: A youth cast performs this Dr.
+- name: 'Tiny Trailblazers at Lake Hills Greenbelt'
+  cost: Free
+  ages: Toddlers
+  setting: Outdoor
+  signup: true
+  tags:
+  - free
+  - nature
+  - storytime
+  start: '2027-01-08T10:00:00-08:00'
+  end: '2027-01-08T10:45:00-08:00'
+  place: 'Lake Hills Greenbelt Ranger Station, 15416 SE 16th St, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: bellevue-tiny-trailblazers-jan-8
+  heading_id: bellevue-tiny-trailblazers-jan-8
+  when: 'Fri Jan 8 · 10:00–10:45 a.m.'
+  blurbs:
+  - 'A ranger-led outdoor morning for ages 2 to 5 with a story, a nature theme, and a take-home craft. Runs rain or shine, so dress for the weather. Free; preregister every child and adult (course 17407).'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A ranger-led outdoor morning for ages 2 to 5 with a story, a nature theme, and a take-home craft. Runs rain or shine, so dress for the weather. Free; preregister every child and adult (course 17407).'
+  hub_blurb: 'Free ranger stories and nature play for ages 2 to 5 at Lake Hills Greenbelt.'
+- name: 'Tiny Trailblazers at Lake Hills Greenbelt'
+  cost: Free
+  ages: Toddlers
+  setting: Outdoor
+  signup: true
+  tags:
+  - free
+  - nature
+  - storytime
+  start: '2027-02-05T10:00:00-08:00'
+  end: '2027-02-05T10:45:00-08:00'
+  place: 'Lake Hills Greenbelt Ranger Station, 15416 SE 16th St, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: bellevue-tiny-trailblazers-feb-5
+  heading_id: bellevue-tiny-trailblazers-feb-5
+  when: 'Fri Feb 5 · 10:00–10:45 a.m.'
+  blurbs:
+  - 'A ranger-led outdoor morning for ages 2 to 5 with a story, a nature theme, and a take-home craft. Runs rain or shine, so dress for the weather. Free; preregister every child and adult (course 17408).'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A ranger-led outdoor morning for ages 2 to 5 with a story, a nature theme, and a take-home craft. Runs rain or shine, so dress for the weather. Free; preregister every child and adult (course 17408).'
+  hub_blurb: 'Free ranger stories and nature play for ages 2 to 5 at Lake Hills Greenbelt.'
+- name: 'Drop-in Caretaker Talks at Kelsey Creek Farm'
+  cost: Free
+  setting: Outdoor
+  tags:
+  - free
+  - animals
+  - farm
+  start: '2027-01-07T10:00:00-08:00'
+  end: '2027-02-18T10:30:00-08:00'
+  place: 'Kelsey Creek Farm, 410 130th Pl SE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: kelsey-creek-caretaker-talks-winter-2027
+  heading_id: kelsey-creek-caretaker-talks-winter-2027
+  when: 'Thursdays, Jan 7 through Feb 18 · 10:00–10:30 a.m.'
+  blurbs:
+  - 'Farm staff and volunteers share how they care for a different animal each week: cats, sheep, bunnies, pigs, chickens, ducks, then goats. Free for all ages, no registration.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Farm staff and volunteers share how they care for a different animal each week: cats, sheep, bunnies, pigs, chickens, ducks, then goats. Free for all ages, no registration.'
+  hub_blurb: 'Free weekly animal care talks for all ages at Kelsey Creek Farm.'
+- name: 'Drop-in Play at Kelsey Creek Farm'
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - farm
+  - play
+  start: '2027-01-11T10:00:00-08:00'
+  end: '2027-01-11T11:30:00-08:00'
+  place: 'Kelsey Creek Farm, 410 130th Pl SE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: kelsey-creek-drop-in-play-jan-11
+  heading_id: kelsey-creek-drop-in-play-jan-11
+  when: 'Mon Jan 11 · 10:00–11:30 a.m.'
+  blurbs:
+  - 'Unstructured play for ages 2 to 5 and their grown-ups, with farm-themed toys, games, and hands-on stations in the program room. Come and go at your own pace. Free.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Unstructured play for ages 2 to 5 and their grown-ups, with farm-themed toys, games, and hands-on stations in the program room. Come and go at your own pace. Free.'
+  hub_blurb: 'Free farm-themed drop-in play for ages 2 to 5 at Kelsey Creek Farm.'
+- name: 'Drop-in Play at Kelsey Creek Farm'
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - farm
+  - play
+  start: '2027-02-08T10:00:00-08:00'
+  end: '2027-02-08T11:30:00-08:00'
+  place: 'Kelsey Creek Farm, 410 130th Pl SE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: kelsey-creek-drop-in-play-feb-8
+  heading_id: kelsey-creek-drop-in-play-feb-8
+  when: 'Mon Feb 8 · 10:00–11:30 a.m.'
+  blurbs:
+  - 'Unstructured play for ages 2 to 5 and their grown-ups, with farm-themed toys, games, and hands-on stations in the program room. Come and go at your own pace. Free.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Unstructured play for ages 2 to 5 and their grown-ups, with farm-themed toys, games, and hands-on stations in the program room. Come and go at your own pace. Free.'
+  hub_blurb: 'Free farm-themed drop-in play for ages 2 to 5 at Kelsey Creek Farm.'
+- name: 'Storytime at Kelsey Creek Farm'
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - storytime
+  - farm
+  start: '2027-01-20T10:00:00-08:00'
+  end: '2027-01-20T10:30:00-08:00'
+  place: 'Kelsey Creek Farm, 410 130th Pl SE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: kelsey-creek-storytime-jan-20
+  heading_id: kelsey-creek-storytime-jan-20
+  when: 'Wed Jan 20 · 10:00–10:30 a.m.'
+  blurbs:
+  - 'A short farm storytime for ages 2 to 5 at Bellevue''s barnyard park, a nice warm-up before visiting the animals. Free.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A short farm storytime for ages 2 to 5 at Bellevue''s barnyard park, a nice warm-up before visiting the animals. Free.'
+  hub_blurb: 'Free farm storytime for ages 2 to 5 at Kelsey Creek Farm.'
+- name: 'Storytime at Kelsey Creek Farm'
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - storytime
+  - farm
+  start: '2027-02-17T10:00:00-08:00'
+  end: '2027-02-17T10:30:00-08:00'
+  place: 'Kelsey Creek Farm, 410 130th Pl SE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: kelsey-creek-storytime-feb-17
+  heading_id: kelsey-creek-storytime-feb-17
+  when: 'Wed Feb 17 · 10:00–10:30 a.m.'
+  blurbs:
+  - 'A short farm storytime for ages 2 to 5 at Bellevue''s barnyard park, a nice warm-up before visiting the animals. Free.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A short farm storytime for ages 2 to 5 at Bellevue''s barnyard park, a nice warm-up before visiting the animals. Free.'
+  hub_blurb: 'Free farm storytime for ages 2 to 5 at Kelsey Creek Farm.'
+- name: 'Family Movie Night: Monsters, Inc. at North Bellevue Community Center'
+  cost: Free
+  setting: Indoor
+  tags:
+  - free
+  - movie
+  start: '2027-01-20T16:30:00-08:00'
+  end: '2027-01-20T20:00:00-08:00'
+  place: 'North Bellevue Community Center, 4063 148th Ave NE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: nbcc-family-movie-night-jan-20
+  heading_id: nbcc-family-movie-night-jan-20
+  when: 'Wed Jan 20 · 4:30–8:00 p.m.'
+  blurbs:
+  - 'Bring the whole family for a free screening of Monsters, Inc. at North Bellevue Community Center. Free for all ages.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Bring the whole family for a free screening of Monsters, Inc. at North Bellevue Community Center. Free for all ages.'
+  hub_blurb: 'Free Monsters, Inc. family movie night in Bellevue.'
+- name: 'Community Movie Night: Hoppers at Highland Community Center'
+  cost: Free
+  setting: Indoor
+  tags:
+  - free
+  - movie
+  start: '2027-01-22T18:30:00-08:00'
+  end: '2027-01-22T20:30:00-08:00'
+  place: 'Highland Community Center, 14224 Bel-Red Rd, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: highland-movie-night-jan-22
+  heading_id: highland-movie-night-jan-22
+  when: 'Fri Jan 22 · 6:30–8:30 p.m.'
+  blurbs:
+  - 'A cozy free movie night with popcorn, showing Hoppers. Doors open at 6 p.m. and the film starts at 6:30. Free for all ages.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A cozy free movie night with popcorn, showing Hoppers. Doors open at 6 p.m. and the film starts at 6:30. Free for all ages.'
+  hub_blurb: 'Free family movie night with popcorn at Highland Community Center.'
+- name: 'Community Movie Night: Elemental at Highland Community Center'
+  cost: Free
+  setting: Indoor
+  tags:
+  - free
+  - movie
+  start: '2027-02-12T18:30:00-08:00'
+  end: '2027-02-12T20:30:00-08:00'
+  place: 'Highland Community Center, 14224 Bel-Red Rd, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: highland-movie-night-feb-12
+  heading_id: highland-movie-night-feb-12
+  when: 'Fri Feb 12 · 6:30–8:30 p.m.'
+  blurbs:
+  - 'A cozy free movie night with popcorn, showing Elemental. Doors open at 6 p.m. and the film starts at 6:30. Free for all ages.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A cozy free movie night with popcorn, showing Elemental. Doors open at 6 p.m. and the film starts at 6:30. Free for all ages.'
+  hub_blurb: 'Free family movie night with popcorn at Highland Community Center.'
+- name: 'Parents'' Night Out at North Bellevue Community Center'
+  cost: '$10'
+  ages: Kids
+  setting: Indoor
+  drop_off: true
+  signup: true
+  tags:
+  - parents-night-out
+  start: '2027-01-27T18:00:00-08:00'
+  end: '2027-01-27T20:00:00-08:00'
+  place: 'North Bellevue Community Center, 4063 148th Ave NE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: nbcc-parents-night-out-jan-27
+  heading_id: nbcc-parents-night-out-jan-27
+  when: 'Wed Jan 27 · 6:00–8:00 p.m.'
+  blurbs:
+  - 'Kids 6 to 12 enjoy games, crafts, and themed activities with trained staff while parents get two hours off. Snack and supplies included. $10; register ahead (course 17011).'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Kids 6 to 12 enjoy games, crafts, and themed activities with trained staff while parents get two hours off. Snack and supplies included. $10; register ahead (course 17011).'
+  hub_blurb: 'A $10 parents'' night out for ages 6 to 12 in Bellevue.'
+- name: 'Family Storytime at Crossroads Community Center'
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  tags:
+  - free
+  - storytime
+  start: '2027-01-27T10:30:00-08:00'
+  end: '2027-03-10T11:30:00-08:00'
+  place: 'Crossroads Community Center, 16000 NE 10th St, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: crossroads-cc-family-storytime-winter-2027
+  heading_id: crossroads-cc-family-storytime-winter-2027
+  when: 'Wednesdays, Jan 27 through Mar 10 · 10:30–11:30 a.m.'
+  blurbs:
+  - 'A weekly family storytime for kids 5 and under and their grown-ups at Crossroads Community Center. Free.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A weekly family storytime for kids 5 and under and their grown-ups at Crossroads Community Center. Free.'
+  hub_blurb: 'Free weekly family storytime for ages 5 and under at Crossroads Community Center.'
+- name: 'World Wetlands Day at Mercer Slough'
+  cost: Free
+  tags:
+  - free
+  - nature
+  start: '2027-02-06T11:00:00-08:00'
+  end: '2027-02-06T14:00:00-08:00'
+  place: 'Mercer Slough Environmental Education Center, 1625 118th Ave SE, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: bellevue-world-wetlands-day-2027
+  heading_id: bellevue-world-wetlands-day-2027
+  when: 'Sat Feb 6 · 11:00 a.m.–2:00 p.m.'
+  blurbs:
+  - 'Hands-on activities, crafts, and guided nature walks to learn why wetlands matter, plus tables from local conservation groups. Free for all ages; no registration needed.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Hands-on activities, crafts, and guided nature walks to learn why wetlands matter, plus tables from local conservation groups. Free for all ages; no registration needed.'
+  hub_blurb: 'Free wetland crafts, activities, and guided walks at Mercer Slough.'
+- name: 'Valentine''s Crafts Community Night at Crossroads Community Center'
+  cost: Free
+  setting: Indoor
+  tags:
+  - free
+  - crafts
+  - valentines
+  start: '2027-02-12T18:00:00-08:00'
+  end: '2027-02-12T20:00:00-08:00'
+  place: 'Crossroads Community Center, 16000 NE 10th St, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: crossroads-cc-valentines-crafts-feb-12
+  heading_id: crossroads-cc-valentines-crafts-feb-12
+  when: 'Fri Feb 12 · 6:00–8:00 p.m.'
+  blurbs:
+  - 'A free Friday evening of Valentine crafts and creative fun for all ages at Crossroads Community Center.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A free Friday evening of Valentine crafts and creative fun for all ages at Crossroads Community Center.'
+  hub_blurb: 'Free Valentine crafts night for all ages at Crossroads Community Center.'
+- name: 'Resourceful Raccoons at Lake Hills Greenbelt'
+  cost: Free
+  ages: Kids
+  setting: Outdoor
+  signup: true
+  tags:
+  - free
+  - nature
+  - animals
+  start: '2027-02-13T10:00:00-08:00'
+  end: '2027-02-13T11:00:00-08:00'
+  place: 'Lake Hills Greenbelt Ranger Station, 15416 SE 16th St, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+  card: bellevue-resourceful-raccoons-feb-13
+  heading_id: bellevue-resourceful-raccoons-feb-13
+  when: 'Sat Feb 13 · 10:00–11:00 a.m.'
+  blurbs:
+  - 'Walk the trail with a ranger to learn how raccoons live in the neighborhood, then make a raccoon craft. Free for ages 4 to 13 with an adult; preregister (course 17403, or 17404 for Feb 20).'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'Walk the trail with a ranger to learn how raccoons live in the neighborhood, then make a raccoon craft. Free for ages 4 to 13 with an adult; preregister (course 17403, or 17404 for Feb 20).'
+  hub_blurb: 'Free ranger walk and raccoon craft for ages 4 to 13 at Lake Hills Greenbelt.'
+- name: 'The Pied Piper at Bellevue Youth Theatre'
+  cost: '$15'
+  setting: Indoor
+  signup: true
+  sensory: true
+  tags:
+  - theater
+  start: '2027-04-02'
+  end: '2027-04-11'
+  place: 'Bellevue Youth Theatre, 16051 NE 10th St, Bellevue'
+  same_as: https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre
+  card: byt-pied-piper-2027
+  heading_id: byt-pied-piper-2027
+  when: 'Fri Apr 2 through Sun Apr 11, 2027'
+  blurbs:
+  - 'A young cast brings the Pied Piper to life with music, dancing, and audience interaction, pitched at the youngest theatergoers. Sat Apr 3 at 5 p.m. is a sensory-friendly show. Tickets $15, on sale Jan 25 at noon.'
+  links:
+  - href: https://bellevuewa.gov/city-government/departments/parks/community-centers/bellevue-youth-theatre
+    label: Bellevue Youth Theatre
+  - href: https://bellevuewa.gov/city-government/departments/parks/activity-guide
+    label: Bellevue Parks activity guide
+  description: 'A young cast brings the Pied Piper to life with music, dancing, and audience interaction, pitched at the youngest theatergoers. Sat Apr 3 at 5 p.m. is a sensory-friendly show. Tickets $15, on sale Jan 25 at noon.'
+  hub_blurb: 'Family-friendly youth theater with a sensory-friendly show on Apr 3.'

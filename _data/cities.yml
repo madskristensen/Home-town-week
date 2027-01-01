@@ -144,12 +144,12 @@
       url: "https://bellevuewa.gov/city-government/departments/parks/nature-and-environment/visitor-centers-environmental-programs/lake-hills-greenbelt-visitor-center"
       type: nature
       notes: "15416 SE 16th St. Tiny Trailblazers, themed ranger programs, and Saturday ranger walks are in the fall activity guide. Skip adult master-gardener workshops."
-    - name: "Bellevue Parks fall activity guide"
+    - name: "Bellevue Parks activity guide"
       url: "https://bellevuewa.gov/city-government/departments/parks/activity-guide"
       type: parks
       format: html
-      feed_url: "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/pcs-26-80486-activity-book-fall-web.pdf"
-      notes: "September through December booklet. Farm workshops, ranger walks, and community-center festivals. Skip sports leagues and fitness classes."
+      feed_url: "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/pcs-26-92475-activity-book-winter-springweb.pdf"
+      notes: "Winter and spring 2027 booklet (January through June). Kelsey Creek Farm drop-in play, storytimes and caretaker talks, ranger programs, community movie nights, parents' night out, and Bellevue Youth Theatre shows. Swap in the fall booklet when it is posted. Skip sports leagues and fitness classes."
     - name: "Crossroads Bellevue"
       url: "https://crossroadsbellevue.com/events/"
       type: venue
