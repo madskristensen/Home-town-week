@@ -5,5 +5,5 @@ city: north-bend
 state: wa
 hook_first: true
 description: Upcoming family events in North Bend on the Eastside.
-hook: "North Bend Art and Industry hosts Teen Maker Thursday through Dec 31. Si View sponsors free morning matinees of Rise of the Guardians at North Bend Theatre Dec 31 and Jan 1, and a free family bingo night follows Jan 22."
+hook: "Teens get an Early Release Friday hangout at North Bend Library Jan 8, and Si View hosts a family bingo and game night Jan 22. The library teaches the ancient game of Go on Jan 23."
 ---

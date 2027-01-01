@@ -1,30 +1,3 @@
-- name: Teen Maker Thursday at North Bend Art and Industry
-  cost: Free
-  ages: Teens
-  setting: Indoor
-  tags:
-  - free
-  - crafts
-  - stem
-  - teens
-  organizer: North Bend Art and Industry
-  organizer_url: https://www.northbendartandindustry.org/
-  start: '2026-12-03T14:30:00-08:00'
-  end: '2026-12-31T17:30:00-08:00'
-  place: Center for Creativity, 1533 Bendigo Blvd N, North Bend
-  same_as: https://www.northbendartandindustry.org/teen-maker-thursday
-  card: nbai-teen-maker-thursday
-  heading_id: nbai-teen-maker-thursday
-  when: Thursdays through Dec 31 · 2:30–5:30 p.m.
-  blurbs:
-  - An after-school maker hangout for ages 11 to 18, with art, science, and tech projects to pick from
-    or your own work to bring. Free, and teens can arrive and leave when they like.
-  links:
-  - href: https://www.northbendartandindustry.org/teen-maker-thursday
-    label: Teen Maker Thursday
-  description: An after-school maker hangout for ages 11 to 18, with art, science, and tech projects to
-    pick from or your own work to bring. Free, and teens can arrive and leave when they like.
-  hub_blurb: A free after-school art and tech hangout for teens.
 - name: Early Release Friday Teen Hangout
   cost: Free
   ages: Teens
@@ -107,10 +80,10 @@
   - movies
   organizer: Si View Metro Parks
   organizer_url: https://www.siviewpark.org/
-  start: '2026-12-31T11:00:00-08:00'
-  end: '2026-12-31T12:45:00-08:00'
+  start: '2027-01-01T11:00:00-08:00'
+  end: '2027-01-01T12:45:00-08:00'
   place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
-  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-thursday-dec-31st-11am
+  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-friday-jan-1st-11am
   card: nbt-rise-of-the-guardians
   heading_id: nbt-rise-of-the-guardians
   when: Thu Dec 31 & Fri Jan 1 · 11:00 a.m.
@@ -127,21 +100,6 @@
     license: organizer
   description: Free winter break morning screenings of Rise of the Guardians (PG) at North Bend Theatre, sponsored by Si View Metro Parks. Reserve free tickets online in advance.
   hub_blurb: Free Si View holiday matinees of Rise of the Guardians (PG) at North Bend Theatre.
-- name: 'Free Community Matinee: Rise of the Guardians'
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  signup: true
-  tags:
-  - free
-  - movies
-  organizer: Si View Metro Parks
-  organizer_url: https://www.siviewpark.org/
-  start: '2027-01-01T11:00:00-08:00'
-  end: '2027-01-01T12:45:00-08:00'
-  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
-  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-friday-jan-1st-11am
-  card: nbt-rise-of-the-guardians
 - name: "Palentine's Day PJ Party at Si View"
   cost: "$20"
   ages: Kids

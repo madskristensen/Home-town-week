@@ -26,29 +26,6 @@
   description: Renton's free waterfront holiday lights at Gene Coulon Park, with lit walkways, trees,
     and reflections on Lake Washington. Lit nightly 4:00 to 9:00 p.m. from Dec 5 through Jan 3.
   hub_blurb: Free waterfront holiday lights at Gene Coulon Park, lit nightly through Jan 3.
-- name: Noon Year's Eve Celebration at Renton Library
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  tags:
-  - free
-  - new-years
-  start: '2026-12-31T11:00:00-08:00'
-  end: '2026-12-31T12:15:00-08:00'
-  place: Renton Library, 100 Mill Ave S
-  same_as: https://kcls.bibliocommons.com/v2/events/6ab2d4a9ab7a8e0037c3a355
-  card: renton-library-noon-years-eve
-  heading_id: renton-library-noon-years-eve
-  when: Thu Dec 31 · 11 a.m.–12:15 p.m.
-  blurbs:
-  - Count down to noon at the Renton Library with a craft or two and a farewell to 2026. Made for preschoolers
-    and kids ages 3 to 8. Free.
-  links:
-  - href: https://kcls.bibliocommons.com/v2/events/6ab2d4a9ab7a8e0037c3a355
-    label: Noon Year's Eve Celebration
-  description: Count down to noon at the Renton Library with a craft or two and a farewell to 2026. Made
-    for preschoolers and kids ages 3 to 8. Free.
-  hub_blurb: A free countdown to noon with crafts for preschool and early elementary kids.
 - name: Polar Bear Double Dip
   cost: Free
   setting: Outdoor
