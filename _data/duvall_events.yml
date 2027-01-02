@@ -186,3 +186,33 @@
     license: "organizer"
   description: "Teens ages 12 and up who love anime and manga can watch a show, try a mini Japanese lesson, make an anime-themed craft, and share snacks at Duvall Library. Free, no registration required."
   hub_blurb: "Anime, a mini Japanese lesson, crafts, and snacks for ages 12 and up."
+- name: Game On! for Teens at Duvall Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - games
+  - teens
+  start: '2027-02-28T13:00:00-08:00'
+  end: '2027-02-28T15:00:00-08:00'
+  place: Duvall Library, 15508 Main Street NE, Duvall
+  same_as: https://kcls.bibliocommons.com/events/6b1884558c670c22398eac48
+  card: duvall-game-on-feb-28
+  heading_id: duvall-game-on-feb-28
+  when: Sun Feb 28 · 1:00–3:00 p.m.
+  blurbs:
+  - Play Mario Kart, Super Smash Bros., Splatoon, or Mario Party on the library’s Nintendo Switch, or
+    bring your own console. Free for ages 11 to 18, drop in anytime.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b1884558c670c22398eac48
+    label: King County Library System
+  photo:
+    src: /assets/images/duvall/duvall-library.webp
+    alt: Duvall Library, a wood and glass building with a deep roof and a covered entry.
+    credit: 'Photo: King County Library System'
+    source: https://kcls.org/locations/duvall/
+    license: organizer
+  description: Play Mario Kart, Super Smash Bros., Splatoon, or Mario Party on the library’s Nintendo
+    Switch, or bring your own console. Free for ages 11 to 18, drop in anytime.
+  hub_blurb: Free Nintendo Switch gaming afternoon for ages 11 to 18.

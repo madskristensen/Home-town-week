@@ -318,3 +318,62 @@
     inspired by the stories at Covington Library. Copies are available to borrow if they want to finish
     reading. Free.
   hub_blurb: Free tween book club with first-chapter read-alouds and activities at Covington Library.
+- name: Gaming Afternoon at Maple Valley Library
+  cost: Free
+  ages: Teens
+  setting: Indoor
+  tags:
+  - free
+  - games
+  - teens
+  start: '2027-01-30T14:00:00-08:00'
+  end: '2027-01-30T16:00:00-08:00'
+  place: Maple Valley Library, 21844 SE 248th St, Maple Valley
+  same_as: https://kcls.bibliocommons.com/events/6b18849da2185f20a198e09e
+  card: maple-valley-gaming-afternoon-jan-30
+  heading_id: maple-valley-gaming-afternoon-jan-30
+  when: Sat Jan 30 · 2:00–4:00 p.m.
+  blurbs:
+  - Tweens and teens can drop in for board games and card games, or bring a favorite to share. Free for
+    ages 9 to 17, with snacks and no registration.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b18849da2185f20a198e09e
+    label: King County Library System
+  photo:
+    src: /assets/images/maple-valley/library.webp
+    alt: Maple Valley Library, a King County Library System branch with a glass and wood front.
+    credit: 'Photo: Joe Mabel, CC BY-SA 3.0'
+    source: https://commons.wikimedia.org/wiki/File:Maple_Valley,_WA_-_library_01.jpg
+    license: CC BY-SA 3.0
+  description: Tweens and teens can drop in for board games and card games, or bring a favorite to share.
+    Free for ages 9 to 17, with snacks and no registration.
+  hub_blurb: Free board and card games for ages 9 to 17.
+- name: Pokémon Day at Covington Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - games
+  start: '2027-02-23T17:00:00-08:00'
+  end: '2027-02-23T18:30:00-08:00'
+  place: Covington Library, 27100 164th Ave SE, Covington
+  same_as: https://kcls.bibliocommons.com/events/6b188426a2185f20a198e04d
+  card: covington-pokemon-day-feb-23
+  heading_id: covington-pokemon-day-feb-23
+  when: Tue Feb 23 · 5:00–6:30 p.m.
+  blurbs:
+  - Celebrate Pokémon Day with card battles, showing off cards, crafts, and coloring. Free for ages 7
+    and older, first come first served.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b188426a2185f20a198e04d
+    label: King County Library System
+  photo:
+    src: /assets/images/maple-valley/covington-library.webp
+    alt: Covington Library, a low King County Library System branch with a covered entry.
+    credit: 'Photo: Senapa, CC BY-SA 4.0'
+    source: https://commons.wikimedia.org/wiki/File:Covington,_WA_%E2%80%94_Covington_Library_(2021-08-23).jpg
+    license: CC BY-SA 4.0
+  description: Celebrate Pokémon Day with card battles, showing off cards, crafts, and coloring. Free
+    for ages 7 and older, first come first served.
+  hub_blurb: Free Pokémon Day card games, crafts, and snacks.

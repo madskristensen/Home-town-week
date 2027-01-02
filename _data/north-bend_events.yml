@@ -70,36 +70,6 @@
     jump into free play if you already know the rules. Open to tweens, teens, and adults. Free, no registration
     required.
   hub_blurb: Free Go lessons and open play with Seattle Go Center volunteers.
-- name: 'Free Community Matinee: Rise of the Guardians'
-  cost: Free
-  ages: Kids
-  setting: Indoor
-  signup: true
-  tags:
-  - free
-  - movies
-  organizer: Si View Metro Parks
-  organizer_url: https://www.siviewpark.org/
-  start: '2027-01-01T11:00:00-08:00'
-  end: '2027-01-01T12:45:00-08:00'
-  place: North Bend Theatre, 125 Bendigo Blvd N, North Bend
-  same_as: https://tix.northbendtheatre.com/event/rise-of-the-guardians-friday-jan-1st-11am
-  card: nbt-rise-of-the-guardians
-  heading_id: nbt-rise-of-the-guardians
-  when: Thu Dec 31 & Fri Jan 1 · 11:00 a.m.
-  blurbs:
-  - Free winter break morning screenings of Rise of the Guardians (PG) at North Bend Theatre, sponsored by Si View Metro Parks. Reserve free tickets online in advance.
-  links:
-  - href: https://tix.northbendtheatre.com/event/rise-of-the-guardians-thursday-dec-31st-11am
-    label: North Bend Theatre free tickets
-  photo:
-    src: /assets/images/north-bend/nbt-rise-of-the-guardians.jpg
-    alt: Promotional poster for Rise of the Guardians at North Bend Theatre.
-    credit: 'Image: North Bend Theatre'
-    source: https://tix.northbendtheatre.com/event/rise-of-the-guardians-thursday-dec-31st-11am
-    license: organizer
-  description: Free winter break morning screenings of Rise of the Guardians (PG) at North Bend Theatre, sponsored by Si View Metro Parks. Reserve free tickets online in advance.
-  hub_blurb: Free Si View holiday matinees of Rise of the Guardians (PG) at North Bend Theatre.
 - name: "Palentine's Day PJ Party at Si View"
   cost: "$20"
   ages: Kids

@@ -829,6 +829,7 @@
   hub_blurb: 'Free weekly family storytime for ages 5 and under at Crossroads Community Center.'
 - name: 'World Wetlands Day at Mercer Slough'
   cost: Free
+  setting: "Indoor"
   tags:
   - free
   - nature

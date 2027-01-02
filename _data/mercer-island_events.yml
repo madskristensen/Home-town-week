@@ -208,3 +208,65 @@
     label: First Hill Park work party
   description: Pull ivy and blackberry with a forest steward at First Hill, the little neighborhood park with big trees and a playground. All ages, gloves and tools provided. Free, sign up ahead, and kids 14 and under come with an adult.
   hub_blurb: Pull ivy and blackberry with a forest steward at First Hill Park.
+- name: All-Island Preschool Playdate at the J
+  cost: Free
+  ages: Toddlers
+  setting: Indoor
+  signup: true
+  tags:
+  - free
+  - play
+  start: '2027-01-24T10:00:00-08:00'
+  end: '2027-01-24T12:00:00-08:00'
+  place: Stroum Jewish Community Center, 3801 East Mercer Way, Mercer Island
+  same_as: https://sjcc.org/event/mercer-island-preschool-association-all-island-playdate/
+  card: mi-all-island-playdate-jan-24
+  heading_id: mi-all-island-playdate-jan-24
+  when: Sun Jan 24 · 10:00 a.m.–12:00 p.m.
+  blurbs:
+  - Meet other families with children from birth to age 6 over coffee and snacks, with a family day pass
+    to the J’s swimming pool included. Free with preregistration.
+  links:
+  - href: https://sjcc.org/event/mercer-island-preschool-association-all-island-playdate/
+    label: Stroum Jewish Community Center
+  photo:
+    src: /assets/images/mercer-island/stroum-jcc.webp
+    alt: The Stroum Jewish Community Center on Mercer Island, a brick building with a curved roof.
+    credit: 'Photo: Joe Mabel, CC BY-SA 3.0'
+    source: https://commons.wikimedia.org/wiki/File:Sam_and_Althea_Stroum_Jewish_Community_Center_of_Greater_Seattle_01.jpg
+    license: CC BY-SA 3.0
+  description: Meet other families with children from birth to age 6 over coffee and snacks, with a family
+    day pass to the J’s swimming pool included. Free with preregistration.
+  hub_blurb: Free playdate for families with children ages 0 to 6.
+- name: Tu B’Shevat Baby Jam Concert
+  cost: $5 to $10
+  ages: Toddlers
+  setting: Indoor
+  signup: true
+  tags:
+  - music
+  - cultural
+  start: '2027-01-24T11:00:00-08:00'
+  end: '2027-01-24T12:00:00-08:00'
+  place: Stroum Jewish Community Center, 3801 East Mercer Way, Mercer Island
+  same_as: https://sjcc.org/event/tu-bshevat-baby-jam-concert/
+  card: mi-baby-jam-jan-24
+  heading_id: mi-baby-jam-jan-24
+  when: Sun Jan 24 · 11:00 a.m.–12:00 p.m.
+  blurbs:
+  - Little ones ages 0 to 5 can join Baby Jam for live music celebrating the birthday of the trees, followed
+    by crafts and snacks. Tickets are $5 to $10; register separately from the morning playdate.
+  links:
+  - href: https://sjcc.org/event/tu-bshevat-baby-jam-concert/
+    label: Stroum Jewish Community Center
+  photo:
+    src: /assets/images/mercer-island/stroum-jcc.webp
+    alt: The Stroum Jewish Community Center on Mercer Island, a brick building with a curved roof.
+    credit: 'Photo: Joe Mabel, CC BY-SA 3.0'
+    source: https://commons.wikimedia.org/wiki/File:Sam_and_Althea_Stroum_Jewish_Community_Center_of_Greater_Seattle_01.jpg
+    license: CC BY-SA 3.0
+  description: Little ones ages 0 to 5 can join Baby Jam for live music celebrating the birthday of the
+    trees, followed by crafts and snacks. Tickets are $5 to $10; register separately from the morning
+    playdate.
+  hub_blurb: Interactive Baby Jam concert, crafts, and snacks for ages 0 to 5.
+  performer: Baby Jam

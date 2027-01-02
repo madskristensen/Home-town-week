@@ -1156,6 +1156,11 @@
       url: "https://www.argosycruises.com/christmas-ship-festival-schedule/"
       type: venue
       notes: "Late Nov to Dec 23. The 2026 public stop in Renton is Gene Coulon Memorial Beach Park, Dec 4, the same night Clam Lights opens. Skip private-event stops and onboard ticketed sailings."
+    - name: "IKEA Renton events"
+      url: "https://www.ikea.com/us/en/stores/events/ikea-renton-wa/"
+      type: venue
+      format: html
+      notes: "Free family movie nights and other store events at 601 SW 41st St. Some are for IKEA Family members only; note that requirement. Skip adult-only events. Page content may need a web fetch when plain curl returns only the shell."
     - name: "AllEvents Renton"
       url: "https://allevents.in/renton"
       type: allevents

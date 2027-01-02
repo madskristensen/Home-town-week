@@ -743,3 +743,32 @@
     and crafts. Free for all ages.
   hub_blurb: Celebrate Lunar New Year's Eve with a lion dance, fan dance, calligraphy, traditional games,
     and crafts.
+- name: Cubelets and 3D Pens at Kirkland Library
+  cost: Free
+  ages: Kids
+  setting: Indoor
+  tags:
+  - free
+  - stem
+  start: '2027-02-04T16:00:00-08:00'
+  end: '2027-02-04T17:15:00-08:00'
+  place: Kirkland Library, 308 Kirkland Avenue, Kirkland
+  same_as: https://kcls.bibliocommons.com/events/6b24dd3512cb5700450f9240
+  card: kirkland-cubelets-3d-pens-feb-4
+  heading_id: kirkland-cubelets-3d-pens-feb-4
+  when: Thu Feb 4 · 4:00–5:15 p.m.
+  blurbs:
+  - Snap together Cubelets robots that sense and move, then try making something with kid-safe 3D pens.
+    Free for ages 5 and older with an adult, no registration needed.
+  links:
+  - href: https://kcls.bibliocommons.com/events/6b24dd3512cb5700450f9240
+    label: King County Library System
+  photo:
+    src: /assets/images/kirkland/kirkland-cubelets-3d-pens.jpg
+    alt: A small robot built from black, green, and clear Cubelets blocks.
+    credit: 'Photo: King County Library System'
+    source: https://kcls.bibliocommons.com/events/6b24dd3512cb5700450f9240
+    license: organizer
+  description: Snap together Cubelets robots that sense and move, then try making something with kid-safe
+    3D pens. Free for ages 5 and older with an adult, no registration needed.
+  hub_blurb: Free robot building and 3D pen crafts for ages 5 and up.

@@ -140,3 +140,31 @@
     Black woman pilot in World War II. Free for ages 9 and up and adults; walk-ins welcome.
   hub_blurb: Living Voices combines a live performance and archival film to tell the story of a young
     Black woman pilot in World War II.
+- name: Lights at the Landing
+  cost: Free
+  setting: Outdoor
+  tags:
+  - free
+  - holiday-lights
+  start: '2026-12-01'
+  end: '2027-01-08'
+  place: Park at Bothell Landing, 9919 NE 180th St, Bothell
+  same_as: https://www.bothellwa.gov/calendar.aspx?EID=2821
+  card: bothell-lights-at-the-landing-2026
+  heading_id: bothell-lights-at-the-landing-2026
+  when: Daily through Fri Jan 8 · best after sunset
+  blurbs:
+  - Bundle up for an evening walk through warm white lights and holiday displays at the Park at Bothell
+    Landing. The display and parking are both free.
+  links:
+  - href: https://www.bothellwa.gov/calendar.aspx?EID=2821
+    label: City of Bothell
+  photo:
+    src: /assets/images/themes/lights-park-trees.webp
+    alt: Trees wrapped in white lights in a park at night.
+    credit: 'Photo: Jiří Sedláček, CC BY-SA 4.0'
+    source: https://commons.wikimedia.org/wiki/File:Overview_of_Christmas_lights_in_back_part_of_park_in_2024_at_Hr%C3%A1dek_street_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg
+    license: CC BY-SA 4.0
+  description: Bundle up for an evening walk through warm white lights and holiday displays at the Park
+    at Bothell Landing. The display and parking are both free.
+  hub_blurb: A free walk through holiday lights at the Park at Bothell Landing.

@@ -1,21 +1,19 @@
-# Home-page picks for Friday Jan 1 through Sunday Jan 3, 2027 (set Mon Dec 28; New Year's Day is Fri Jan 1).
+# Home-page picks for Friday Jan 1 through Sunday Jan 3, 2027 (updated Sat Jan 2).
 # The build skips a pick once it has ended.
 # Names match _data/{city}_events.yml.
 - city: bellevue
   name: Garden d'Lights
+- city: bothell
+  name: Lights at the Landing
+- city: woodinville
+  name: Woodinville Heritage Museum Open Afternoon
+- city: kirkland
+  name: Reading with Rover at Kingsgate Library
 - city: bellevue
   name: Bellevue Downtown Ice Rink
 - city: renton
   name: Clam Lights
-- city: snoqualmie
-  name: Snoqualmie Winter Lights
-- city: issaquah
-  name: Polar Plunge at Lake Sammamish State Park
-- city: renton
-  name: Polar Bear Double Dip
-- city: north-bend
-  name: "Free Community Matinee: Rise of the Guardians"
-- city: kirkland
-  name: Reading with Rover at Kingsgate Library
 - city: sammamish
-  name: Lego Club for Elementary Kids at Sammamish Library
+  name: Building Club for Elementary Kids at Sammamish Library
+- city: duvall
+  name: Dungeons & Dragons Club at Duvall Library
